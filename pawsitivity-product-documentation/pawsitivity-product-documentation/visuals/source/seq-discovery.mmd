@@ -1,0 +1,22 @@
+sequenceDiagram
+  autonumber
+  actor M as Member
+  participant A as App
+  participant P as Policy layer
+  participant D as Database
+  A->>P: Get area shapes for this city
+  P-->>A: Named areas, cached on phone
+  M->>A: Suggest my area
+  Note over A: Match GPS fix to a shape, then discard the fix
+  M->>A: Confirms Willow Ward
+  A->>P: Nearby people, area = Willow Ward
+  Note over P: Session, rate limit, area-change limit
+  P->>D: Members with current consent here (and in neighbors if widened)
+  D-->>P: Candidates
+  Note over P: Drop blocked, suspended, hidden, or under 7 days in area
+  alt Fewer than 5 remain in an area
+    P-->>A: Same empty answer as no members
+  else 5 or more
+    P-->>A: Cards with area name, order unrelated to position
+  end
+  Note over A,P: Latitude, longitude and distance are never sent in either direction

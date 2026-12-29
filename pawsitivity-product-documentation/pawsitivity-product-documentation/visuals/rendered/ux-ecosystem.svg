@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Product ecosystem</title><desc id="d">The pet parent is at the center. Everyone else is useful only if parents are active.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="560" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Product ecosystem</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">The pet parent is at the center. Everyone else is useful only if parents are active.</text>
+<rect x="370" y="205" width="260" height="140" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="500" y="258.1" font-size="20" font-weight="700" fill="#173B38" text-anchor="middle">Pet parent and pets</text>
+<text x="500" y="283" font-size="14" fill="#4E6260" text-anchor="middle">Posts daily life, asks neighbors, finds</text>
+<text x="500" y="301.9" font-size="14" fill="#4E6260" text-anchor="middle">local help</text>
+<rect x="40" y="120" width="240" height="86" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="144.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Nearby parents</text>
+<text x="52" y="166.8" font-size="13" fill="#4E6260" text-anchor="start">Replies, tips, familiar faces</text>
+<rect x="40" y="340" width="240" height="86" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="52" y="364.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Animal feeders</text>
+<text x="52" y="386.8" font-size="13" fill="#4E6260" text-anchor="start">Community welfare, opt-in only</text>
+<rect x="720" y="105" width="240" height="86" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="732" y="129.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Pet shops</text>
+<text x="732" y="151.8" font-size="13" fill="#4E6260" text-anchor="start">Correct hours and contact</text>
+<rect x="720" y="235" width="240" height="86" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="732" y="259.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Veterinarians</text>
+<text x="732" y="281.8" font-size="13" fill="#4E6260" text-anchor="start">Checked registration</text>
+<rect x="720" y="365" width="240" height="86" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="732" y="389.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Caretakers</text>
+<text x="732" y="411.8" font-size="13" fill="#4E6260" text-anchor="start">Service area and contact</text>
+<path d="M280 163 L368 235" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)" marker-start="url(#s)"/>
+<path d="M280 383 L368 320" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)" marker-start="url(#s)"/>
+<path d="M720 148 L632 225" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M720 278 L632 278" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M720 408 L632 325" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="480" width="920" height="54" rx="10" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="500" y="513" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Consent · visibility · block and report · moderation: the same rules for every role</text></svg>

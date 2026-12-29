@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Feed and social interaction</title><desc id="d">Access is checked on every read, not only when a post is published.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="560" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Feed and social interaction</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Access is checked on every read, not only when a post is published.</text>
+<rect x="40" y="115" width="150" height="76" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="136.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Write a post</text>
+<text x="49" y="157.75" font-size="12.5" fill="#4E6260" text-anchor="start">Pet, photo, caption</text>
+<path d="M310.0 98 L400 153.0 L310.0 208 L220 153.0Z" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="310" y="158" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">Checks pass?</text>
+<rect x="440" y="115" width="150" height="76" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="449" y="136.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Clean photos</text>
+<text x="449" y="157.75" font-size="12.5" fill="#4E6260" text-anchor="start">Location data</text>
+<text x="449" y="174.625" font-size="12.5" fill="#4E6260" text-anchor="start">removed</text>
+<rect x="630" y="115" width="150" height="76" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="639" y="136.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Published once</text>
+<text x="639" y="157.75" font-size="12.5" fill="#4E6260" text-anchor="start">Retries do not repeat</text>
+<text x="639" y="174.625" font-size="12.5" fill="#4E6260" text-anchor="start">it</text>
+<path d="M190 153 L218 153" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M400 153 L438 153" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="406.094" y="134" width="25.8123" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="419" y="146" font-size="12.5" fill="#173B38" text-anchor="middle">Yes</text>
+<path d="M590 153 L628 153" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="220" y="242" width="180" height="62" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="229" y="263.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Draft kept</text>
+<text x="229" y="284.75" font-size="12.5" fill="#4E6260" text-anchor="start">Reason shown</text>
+<path d="M310 208 L310 240" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="316.598" y="216" width="22.8041" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="328" y="228" font-size="12.5" fill="#173B38" text-anchor="middle">No</text>
+<path d="M885.0 98 L970 153.0 L885.0 208 L800 153.0Z" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="885" y="149.5" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">May this</text>
+<text x="885" y="166.5" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">person see it?</text>
+<path d="M780 153 L798 153" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="242" width="170" height="62" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="809" y="263.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Neutral message</text>
+<text x="809" y="284.75" font-size="12.5" fill="#4E6260" text-anchor="start">Never says why</text>
+<path d="M885 208 L885 240" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="891.598" y="216" width="22.8041" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="903" y="228" font-size="12.5" fill="#173B38" text-anchor="middle">No</text>
+<path d="M970 153 L984 153 L984 325 L705 325 L705 346" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="732.094" y="318" width="25.8123" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="745" y="330" font-size="12.5" fill="#173B38" text-anchor="middle">Yes</text>
+<rect x="630" y="348" width="150" height="76" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="639" y="369.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Read the post</text>
+<text x="639" y="390.75" font-size="12.5" fill="#4E6260" text-anchor="start">Feed or direct link</text>
+<rect x="380" y="348" width="190" height="76" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="389" y="369.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Comment or reply</text>
+<text x="389" y="390.75" font-size="12.5" fill="#4E6260" text-anchor="start">Counts toward the North Star</text>
+<path d="M630 386 L572 386" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="348" width="170" height="76" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="809" y="369.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Like or follow</text>
+<text x="809" y="390.75" font-size="12.5" fill="#4E6260" text-anchor="start">Supporting signal only</text>
+<path d="M780 386 L798 386" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="348" width="140" height="76" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="209" y="369.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Author notified</text>
+<text x="209" y="390.75" font-size="12.5" fill="#4E6260" text-anchor="start">In-app</text>
+<path d="M380 386 L342 386" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="348" width="120" height="76" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="369.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Author</text>
+<text x="49" y="387.45" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">returns</text>
+<text x="49" y="408.875" font-size="12.5" fill="#4E6260" text-anchor="start">Replies</text>
+<path d="M200 386 L162 386" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M100 424 L100 450 L475 450 L475 426" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="220.22" y="442" width="139.56" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="290" y="454" font-size="12.5" fill="#173B38" text-anchor="middle">conversation continues</text>
+<rect x="630" y="470" width="340" height="58" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="639" y="491.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Report or block</text>
+<text x="639" y="512.75" font-size="12.5" fill="#4E6260" text-anchor="start">On every post, comment and profile</text>
+<path d="M705 424 L705 468" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/></svg>

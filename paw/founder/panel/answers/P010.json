@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A NO because I have no travel lined up this month, and even when I travel I tend to ask a neighbour first. B NO because my cat has no routine appointment due and I would ask friends which clinic to call if needed (my fee answers are for A).",
+  "objection": "If the sitter cancels the night before my train, who will look after my cat?",
+  "would_change_my_mind": "A trip when my neighbours are unavailable and I can see a reliable sitter has accepted my dates with a backup arranged.",
+  "price_too_cheap": 10,
+  "price_cheap": 50,
+  "price_expensive": 100,
+  "price_too_expensive": 200
+}

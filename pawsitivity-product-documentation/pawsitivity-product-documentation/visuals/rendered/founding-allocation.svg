@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Founding-member allocation</title><desc id="d">One claim, one transaction, one permanent record.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="600" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Founding-member allocation</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">One claim, one transaction, one permanent record.</text>
+<rect x="40" y="110" width="172" height="120" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Offer active?</text>
+<text x="52" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Founder approved the</text>
+<text x="52" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">cap (50 or 500), terms</text>
+<text x="52" y="191.9" font-size="13" fill="#4E6260" text-anchor="start">and area</text>
+<path d="M212 170 L225 170" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="227" y="110" width="172" height="120" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="239" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Eligible?</text>
+<text x="239" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Adult, verified,</text>
+<text x="239" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">onboarding complete,</text>
+<text x="239" y="191.9" font-size="13" fill="#4E6260" text-anchor="start">one pet, not on hold</text>
+<path d="M399 170 L412 170" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="414" y="110" width="172" height="120" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="426" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Accepts terms</text>
+<text x="426" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Member reads the</text>
+<text x="426" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">benefit list and claims</text>
+<path d="M586 170 L599 170" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="601" y="110" width="172" height="120" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="613" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Atomic claim</text>
+<text x="613" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Lock offer, check no</text>
+<text x="613" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">prior grant, take next</text>
+<text x="613" y="191.9" font-size="13" fill="#4E6260" text-anchor="start">number</text>
+<path d="M773 170 L786 170" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="788" y="110" width="172" height="120" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="800" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Granted</text>
+<text x="800" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Number, terms version,</text>
+<text x="800" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">time recorded</text>
+<rect x="40" y="285" width="172" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="309.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Offer off or paused</text>
+<text x="52" y="331.8" font-size="13" fill="#4E6260" text-anchor="start">Free core as normal. No</text>
+<text x="52" y="349.35" font-size="13" fill="#4E6260" text-anchor="start">countdown.</text>
+<path d="M126 230 L126 283" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="227" y="285" width="172" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="239" y="309.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Not yet eligible</text>
+<text x="239" y="331.8" font-size="13" fill="#4E6260" text-anchor="start">Shows what is missing.</text>
+<text x="239" y="349.35" font-size="13" fill="#4E6260" text-anchor="start">No place is held.</text>
+<path d="M313 230 L313 283" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="414" y="285" width="172" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="426" y="309.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Already granted</text>
+<text x="426" y="331.8" font-size="13" fill="#4E6260" text-anchor="start">Same number returned.</text>
+<text x="426" y="349.35" font-size="13" fill="#4E6260" text-anchor="start">Nothing consumed.</text>
+<path d="M500 230 L500 283" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="601" y="285" width="172" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="613" y="309.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Cap reached</text>
+<text x="613" y="331.8" font-size="13" fill="#4E6260" text-anchor="start">Clear message. Free</text>
+<text x="613" y="349.35" font-size="13" fill="#4E6260" text-anchor="start">core as normal.</text>
+<path d="M687 230 L687 283" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="788" y="285" width="172" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="800" y="309.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Later changes</text>
+<text x="800" y="331.8" font-size="13" fill="#4E6260" text-anchor="start">Never reissued. Never</text>
+<text x="800" y="349.35" font-size="13" fill="#4E6260" text-anchor="start">transferred.</text>
+<path d="M874 230 L874 283" fill="none" stroke="#176B61" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="40" y="415" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">What happens to the grant afterwards</text>
+<rect x="40" y="432" width="172" height="92" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="455.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Deletes, returns by</text>
+<text x="52" y="473.4" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">day 14</text>
+<text x="52" y="495.05" font-size="13" fill="#4E6260" text-anchor="start">Same grant comes back</text>
+<rect x="227" y="432" width="172" height="92" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="239" y="455.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Deletes for good</text>
+<text x="239" y="477.55" font-size="13" fill="#4E6260" text-anchor="start">Grant ends, number</text>
+<text x="239" y="495.1" font-size="13" fill="#4E6260" text-anchor="start">stays used</text>
+<rect x="414" y="432" width="172" height="92" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="426" y="455.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Suspended</text>
+<text x="426" y="477.55" font-size="13" fill="#4E6260" text-anchor="start">Paused; back if appeal</text>
+<text x="426" y="495.1" font-size="13" fill="#4E6260" text-anchor="start">succeeds</text>
+<rect x="601" y="432" width="172" height="92" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="613" y="455.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Buys a paid plan</text>
+<text x="613" y="477.55" font-size="13" fill="#4E6260" text-anchor="start">Grant stays separate</text>
+<rect x="788" y="432" width="172" height="92" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="800" y="455.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Staff correction</text>
+<text x="800" y="477.55" font-size="13" fill="#4E6260" text-anchor="start">Two people, reason,</text>
+<text x="800" y="495.1" font-size="13" fill="#4E6260" text-anchor="start">within cap</text>
+<text x="40" y="565" font-size="14" fill="#4E6260" text-anchor="start">Rules: SR-16.01 to 16.08, 16.11 and 16.12. Provisional until the founder approves the cap and terms.</text></svg>

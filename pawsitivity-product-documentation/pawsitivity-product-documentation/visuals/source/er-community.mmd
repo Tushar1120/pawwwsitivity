@@ -1,0 +1,13 @@
+erDiagram
+  ACCOUNT ||--|| PROFILE : has
+  ACCOUNT ||--o{ PET : owns
+  ACCOUNT }o--o| AREA : browses
+  ACCOUNT ||--o{ POST : writes
+  ACCOUNT ||--o{ FOLLOW : makes
+  ACCOUNT ||--o{ BLOCK : makes
+  PET |o--o{ POST : "tagged in"
+  AREA ||--o{ POST : "shown in"
+  AREA ||--o{ AREA_NEIGHBOR : adjoins
+  POST ||--o{ MEDIA : includes
+  POST ||--o{ COMMENT : receives
+  POST ||--o{ REACTION : receives

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Feature architecture by release</title><desc id="d">Every capability is listed under the release that first needs it.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="640" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Feature architecture by release</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Every capability is listed under the release that first needs it.</text>
+<rect x="40" y="105" width="296" height="378" rx="10" fill="#F7F5EF" stroke="#C9D2CF" stroke-width="1.4"/>
+<text x="56" y="133" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">M1  Closed social beta</text>
+<rect x="54" y="150" width="268" height="72" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="66" y="174.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Identity</text>
+<text x="66" y="196.8" font-size="13" fill="#4E6260" text-anchor="start">Google sign-in, 18+, roles, multiple pets</text>
+<rect x="54" y="232" width="268" height="72" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="66" y="256.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Community</text>
+<text x="66" y="278.8" font-size="13" fill="#4E6260" text-anchor="start">Feed, posts, comments, likes, follows</text>
+<rect x="54" y="314" width="268" height="72" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="66" y="338.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Nearby</text>
+<text x="66" y="360.8" font-size="13" fill="#4E6260" text-anchor="start">Named areas, list and map, search</text>
+<rect x="54" y="396" width="268" height="72" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="66" y="420.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Activity</text>
+<text x="66" y="442.8" font-size="13" fill="#4E6260" text-anchor="start">In-app notifications</text>
+<rect x="352" y="105" width="296" height="378" rx="10" fill="#F7F5EF" stroke="#C9D2CF" stroke-width="1.4"/>
+<text x="368" y="133" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">M2  Directory and founders</text>
+<rect x="366" y="150" width="268" height="72" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="174.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Shops</text>
+<text x="378" y="196.8" font-size="13" fill="#4E6260" text-anchor="start">Reviewed listing and contact</text>
+<rect x="366" y="232" width="268" height="72" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="256.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Veterinarians</text>
+<text x="378" y="278.8" font-size="13" fill="#4E6260" text-anchor="start">Registration check before listing</text>
+<rect x="366" y="314" width="268" height="72" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="338.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Caretakers</text>
+<text x="378" y="360.8" font-size="13" fill="#4E6260" text-anchor="start">Service area, home address hidden</text>
+<rect x="366" y="396" width="268" height="72" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="420.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Founding offer</text>
+<text x="378" y="442.8" font-size="13" fill="#4E6260" text-anchor="start">Capped, audited grants</text>
+<rect x="664" y="105" width="296" height="378" rx="10" fill="#F7F5EF" stroke="#C9D2CF" stroke-width="1.4"/>
+<text x="680" y="133" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">Gated: needs its own decision</text>
+<rect x="678" y="150" width="268" height="72" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="690" y="174.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Feeder discovery</text>
+<text x="690" y="196.8" font-size="13" fill="#4E6260" text-anchor="start">Off until legal and welfare review</text>
+<rect x="678" y="232" width="268" height="72" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="690" y="256.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Paid benefits (M3)</text>
+<text x="690" y="278.8" font-size="13" fill="#4E6260" text-anchor="start">After retention and price evidence</text>
+<rect x="678" y="314" width="268" height="72" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="690" y="338.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">iOS login option</text>
+<text x="690" y="360.8" font-size="13" fill="#4E6260" text-anchor="start">Depends on platform decision</text>
+<rect x="40" y="498" width="920" height="76" rx="10" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="56" y="525" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Safety foundation, live before any public surface</text>
+<text x="56" y="552" font-size="14" fill="#FFFFFF" text-anchor="start">Consent and visibility · block and report · moderation and appeals · admin roles and audit · deletion · analytics without location</text>
+<text x="40" y="608" font-size="14" font-weight="700" fill="#A32232" text-anchor="start">Not planned: bookings, payments for care, direct messages, breeding or animal sales, diagnosis, live location.</text></svg>

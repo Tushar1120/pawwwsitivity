@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Why named areas resist position tracking</title><desc id="d">The same attacker, two designs. Based on the attack described in evidence E31.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="600" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Why named areas resist position tracking</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">The same attacker, two designs. Based on the attack described in evidence E31.</text>
+<rect x="40" y="105" width="445" height="390" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="60" y="134" font-size="16" font-weight="700" fill="#A32232" text-anchor="start">Common design: distance shown or sorted</text>
+<clipPath id="c140"><rect x="42" y="145" width="441" height="348"/></clipPath><circle cx="140" cy="225" r="145.8" fill="none" stroke="#A32232" stroke-width="1.6" stroke-dasharray="5 4" clip-path="url(#c140)"/>
+<circle cx="140" cy="225" r="7" fill="#173B38" stroke="none" stroke-width="1.4"/>
+<clipPath id="c385"><rect x="42" y="145" width="441" height="348"/></clipPath><circle cx="385" cy="235" r="136.5" fill="none" stroke="#A32232" stroke-width="1.6" stroke-dasharray="5 4" clip-path="url(#c385)"/>
+<circle cx="385" cy="235" r="7" fill="#173B38" stroke="none" stroke-width="1.4"/>
+<clipPath id="c250"><rect x="42" y="145" width="441" height="348"/></clipPath><circle cx="250" cy="430" r="130.9" fill="none" stroke="#A32232" stroke-width="1.6" stroke-dasharray="5 4" clip-path="url(#c250)"/>
+<circle cx="250" cy="430" r="7" fill="#173B38" stroke="none" stroke-width="1.4"/>
+<circle cx="265" cy="300" r="9" fill="#A32232" stroke="none" stroke-width="1.4"/>
+<rect x="290" y="322" width="180" height="62" rx="10" fill="#FFFFFF" stroke="#A32232" stroke-width="1.4"/>
+<text x="302" y="345.9" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Home found</text>
+<text x="302" y="367.125" font-size="12.5" fill="#4E6260" text-anchor="start">Three circles meet here</text>
+<rect x="54" y="464" width="330" height="24" rx="3" fill="#F8E4E4" stroke="#F8E4E4" stroke-width="0"/>
+<text x="60" y="480" font-size="13" fill="#4E6260" text-anchor="start">Black dots: positions the attacker pretends to be at</text>
+<rect x="515" y="105" width="445" height="390" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="535" y="134" font-size="16" font-weight="700" fill="#176B61" text-anchor="start">Pawsitivity: named area only</text>
+<rect x="535" y="155" width="195" height="145" rx="4" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="547" y="179" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<rect x="735" y="155" width="205" height="145" rx="4" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="747" y="179" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Lake End</text>
+<rect x="535" y="305" width="195" height="145" rx="4" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="547" y="329" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Station Side</text>
+<rect x="735" y="305" width="205" height="145" rx="4" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="747" y="329" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Old Market</text>
+<text x="547" y="205" font-size="13" fill="#4E6260" text-anchor="start">10+ members agreed to</text>
+<text x="547" y="222.55" font-size="13" fill="#4E6260" text-anchor="start">appear. No position inside</text>
+<text x="547" y="240.1" font-size="13" fill="#4E6260" text-anchor="start">the area is given.</text>
+<text x="747" y="355" font-size="13" fill="#4E6260" text-anchor="start">Has 3 members, but looks the</text>
+<text x="747" y="372.55" font-size="13" fill="#4E6260" text-anchor="start">same as an empty area.</text>
+<text x="535" y="480" font-size="13" fill="#4E6260" text-anchor="start">Moving inside an area changes nothing on screen</text>
+<rect x="40" y="508" width="920" height="82" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="52" y="532.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">What this does not solve</text>
+<text x="52" y="554.8" font-size="13" fill="#4E6260" text-anchor="start">A member can still reveal a home in a photo or caption. Patient fake accounts could fill a quiet area to expose one person. Neighbors may recognize</text>
+<text x="52" y="572.35" font-size="13" fill="#4E6260" text-anchor="start">each other in the street.</text></svg>

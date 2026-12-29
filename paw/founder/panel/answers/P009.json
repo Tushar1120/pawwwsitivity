@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A NO, I have no trips planned, and B NO, my dog is healthy and I already know which clinic to call. My four fee answers are for option B if I ever need help finding another clinic.",
+  "objection": "Why spend another ₹99 just to arrange an appointment when I can call the clinic myself?",
+  "would_change_my_mind": "If my dog needed a visit and this service could get me an affordable appointment I couldn't arrange through my usual contacts.",
+  "price_too_cheap": 5,
+  "price_cheap": 20,
+  "price_expensive": 50,
+  "price_too_expensive": 100
+}

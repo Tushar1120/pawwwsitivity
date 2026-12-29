@@ -1,0 +1,10 @@
+erDiagram
+  ACCOUNT ||--o{ CONSENT_EVENT : records
+  ACCOUNT ||--o| LISTING : maintains
+  LISTING ||--o{ VERIFICATION : "reviewed by"
+  ACCOUNT ||--o{ REPORT : files
+  REPORT }o--|| MOD_CASE : "grouped in"
+  MOD_CASE ||--o{ MOD_ACTION : "leads to"
+  ACCOUNT ||--o| FOUNDING_GRANT : holds
+  FOUNDING_OFFER ||--o{ FOUNDING_GRANT : issues
+  ACCOUNT ||--o| DELETION_REQUEST : opens

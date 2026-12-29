@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Omar",
+  "age": 20,
+  "segment": "Rajahmundry — higher personal income",
+  "income": 1130000,
+  "behaviour": "Budget-first",
+  "behaviour_how": "Compares full charges, asks family or local contacts first and prefers direct or lower-cost care when appropriate. Extra intermediary fees need clear value.",
+  "objection": "Will the clinic really accept that time, or will I still have to wait or make a wasted trip?",
+  "habit": "you plan family trips well ahead and have used a boarding facility for your dog before"
+ },
+ {
+  "id": "P002",
+  "name": "Raj",
+  "age": 38,
+  "segment": "Rajahmundry — higher personal income",
+  "income": 505000,
+  "behaviour": "Open to discovering a new provider",
+  "behaviour_how": "Sometimes needs to find a new provider, uses Maps, existing apps, calls or referrals, and considers a new service only if it improves the outcome.",
+  "objection": "I do not need either service often enough to pay for one this month.",
+  "habit": "you have a cat and prefer to ask neighbors or friends for both sitter and clinic recommendations"
+ },
+ {
+  "id": "P003",
+  "name": "Emil",
+  "age": 59,
+  "segment": "Rajahmundry — modest personal income",
+  "income": 335000,
+  "behaviour": "Careful comparer",
+  "behaviour_how": "Checks reviews, credentials, suitability and local recommendations; compares alternatives and may visit a facility before deciding. May choose an existing service.",
+  "objection": "Will the clinic really accept that time, or will I still have to wait or make a wasted trip?",
+  "habit": "you adopted your first cat recently and are still learning how to find an appropriate nearby clinic"
+ },
+ {
+  "id": "P004",
+  "name": "Owen",
+  "age": 49,
+  "segment": "Rajahmundry — higher personal income",
+  "income": 1669000,
+  "behaviour": "Budget-first",
+  "behaviour_how": "Compares full charges, asks family or local contacts first and prefers direct or lower-cost care when appropriate. Extra intermediary fees need clear value.",
+  "objection": "I do not need either service often enough to pay for one this month.",
+  "habit": "you have a healthy adult dog, seldom need to find a new clinic and have no imminent travel plans"
+ },
+ {
+  "id": "P005",
+  "name": "Sana",
+  "age": 45,
+  "segment": "Indore — higher personal income",
+  "income": 1012000,
+  "behaviour": "Loyal to known providers",
+  "behaviour_how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory.",
+  "objection": "Can I resolve a complaint with a responsible person, and keep my contact and pet information private?",
+  "habit": "you have a healthy adult dog, seldom need to find a new clinic and have no imminent travel plans"
+ },
+ {
+  "id": "P006",
+  "name": "Maya",
+  "age": 23,
+  "segment": "Indore — higher personal income",
+  "income": 748000,
+  "behaviour": "Budget-first",
+  "behaviour_how": "Compares full charges, asks family or local contacts first and prefers direct or lower-cost care when appropriate. Extra intermediary fees need clear value.",
+  "objection": "Can I check the caretaker's experience and see the facility before leaving my pet?",
+  "habit": "you recently relocated with your pet dog, travel back to your hometown regularly and have limited local provider relationships"
+ },
+ {
+  "id": "P007",
+  "name": "Selin",
+  "age": 30,
+  "segment": "Rajahmundry — higher personal income",
+  "income": 643000,
+  "behaviour": "Time-constrained planner",
+  "behaviour_how": "Plans care around fixed work and travel commitments; prefers dependable arrangements and considers paying only for a material reduction in effort or risk.",
+  "objection": "I already have a vet or caretaker I trust; why change?",
+  "habit": "you have two indoor cats and prefer someone to care for them at home when travelling"
+ },
+ {
+  "id": "P008",
+  "name": "Ruby",
+  "age": 20,
+  "segment": "Indore — modest personal income",
+  "income": 335000,
+  "behaviour": "Careful comparer",
+  "behaviour_how": "Checks reviews, credentials, suitability and local recommendations; compares alternatives and may visit a facility before deciding. May choose an existing service.",
+  "objection": "Why pay a separate coordination fee when I can call directly or use a directory?",
+  "habit": "you have a cat and prefer to ask neighbors or friends for both sitter and clinic recommendations"
+ },
+ {
+  "id": "P009",
+  "name": "Nora",
+  "age": 59,
+  "segment": "Rajahmundry — modest personal income",
+  "income": 130000,
+  "behaviour": "Budget-first",
+  "behaviour_how": "Compares full charges, asks family or local contacts first and prefers direct or lower-cost care when appropriate. Extra intermediary fees need clear value.",
+  "objection": "Can I check the caretaker's experience and see the facility before leaving my pet?",
+  "habit": "you have a healthy adult dog, seldom need to find a new clinic and have no imminent travel plans"
+ },
+ {
+  "id": "P010",
+  "name": "Fatima",
+  "age": 29,
+  "segment": "Indore — modest personal income",
+  "income": 361000,
+  "behaviour": "Infrequent, practical user",
+  "behaviour_how": "Does not routinely search for providers; uses paid care only when there is a genuine need. May have informal help or no forthcoming trip.",
+  "objection": "What if care falls through when my travel dates are fixed?",
+  "habit": "you have a cat and prefer to ask neighbors or friends for both sitter and clinic recommendations"
+ },
+ {
+  "id": "P011",
+  "name": "Tariq",
+  "age": 50,
+  "segment": "Indore — higher personal income",
+  "income": 660000,
+  "behaviour": "Loyal to known providers",
+  "behaviour_how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory.",
+  "objection": "Can I resolve a complaint with a responsible person, and keep my contact and pet information private?",
+  "habit": "you recently relocated with your pet dog, travel back to your hometown regularly and have limited local provider relationships"
+ },
+ {
+  "id": "P012",
+  "name": "Felix",
+  "age": 50,
+  "segment": "Indore — higher personal income",
+  "income": 1129000,
+  "behaviour": "Infrequent, practical user",
+  "behaviour_how": "Does not routinely search for providers; uses paid care only when there is a genuine need. May have informal help or no forthcoming trip.",
+  "objection": "Why pay a separate coordination fee when I can call directly or use a directory?",
+  "habit": "you share a home with relatives who can often look after your dog while you are away"
+ },
+ {
+  "id": "P013",
+  "name": "Zoe",
+  "age": 26,
+  "segment": "Rajahmundry — higher personal income",
+  "income": 1475000,
+  "behaviour": "Open to discovering a new provider",
+  "behaviour_how": "Sometimes needs to find a new provider, uses Maps, existing apps, calls or referrals, and considers a new service only if it improves the outcome.",
+  "objection": "What exactly is included in the quote, and who handles unexpected charges or cancellations?",
+  "habit": "you have an older cat with regular follow-up visits to an established vet and usually arrange them by phone"
+ },
+ {
+  "id": "P014",
+  "name": "Dev",
+  "age": 64,
+  "segment": "Indore — higher personal income",
+  "income": 710000,
+  "behaviour": "Infrequent, practical user",
+  "behaviour_how": "Does not routinely search for providers; uses paid care only when there is a genuine need. May have informal help or no forthcoming trip.",
+  "objection": "I already have a vet or caretaker I trust; why change?",
+  "habit": "you have a young dog needing routine care and your work shifts make visit timing hard to arrange"
+ },
+ {
+  "id": "P015",
+  "name": "Yusuf",
+  "age": 53,
+  "segment": "Rajahmundry — modest personal income",
+  "income": 257000,
+  "behaviour": "Time-constrained planner",
+  "behaviour_how": "Plans care around fixed work and travel commitments; prefers dependable arrangements and considers paying only for a material reduction in effort or risk.",
+  "objection": "I already have a vet or caretaker I trust; why change?",
+  "habit": "you have a rescued dog with particular care requirements and prefer to meet a potential sitter in advance"
+ },
+ {
+  "id": "P016",
+  "name": "Theo",
+  "age": 61,
+  "segment": "Indore — modest personal income",
+  "income": 448000,
+  "behaviour": "Loyal to known providers",
+  "behaviour_how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory.",
+  "objection": "What exactly is included in the quote, and who handles unexpected charges or cancellations?",
+  "habit": "you have a cat and prefer to ask neighbors or friends for both sitter and clinic recommendations"
+ },
+ {
+  "id": "P017",
+  "name": "Alma",
+  "age": 30,
+  "segment": "Indore — modest personal income",
+  "income": 255000,
+  "behaviour": "Loyal to known providers",
+  "behaviour_how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory.",
+  "objection": "Can I check the caretaker's experience and see the facility before leaving my pet?",
+  "habit": "you own a dog and a cat, and your household compares spending carefully before paying for outside care"
+ },
+ {
+  "id": "P018",
+  "name": "Freya",
+  "age": 60,
+  "segment": "Rajahmundry — modest personal income",
+  "income": 205000,
+  "behaviour": "Careful comparer",
+  "behaviour_how": "Checks reviews, credentials, suitability and local recommendations; compares alternatives and may visit a facility before deciding. May choose an existing service.",
+  "objection": "Can I check the caretaker's experience and see the facility before leaving my pet?",
+  "habit": "you have an adult cat that dislikes travel and you rarely board it"
+ },
+ {
+  "id": "P019",
+  "name": "Harper",
+  "age": 45,
+  "segment": "Indore — modest personal income",
+  "income": 401000,
+  "behaviour": "Time-constrained planner",
+  "behaviour_how": "Plans care around fixed work and travel commitments; prefers dependable arrangements and considers paying only for a material reduction in effort or risk.",
+  "objection": "Can I check the caretaker's experience and see the facility before leaving my pet?",
+  "habit": "you have a young dog needing routine care and your work shifts make visit timing hard to arrange"
+ },
+ {
+  "id": "P020",
+  "name": "Emma",
+  "age": 53,
+  "segment": "Rajahmundry — modest personal income",
+  "income": 307000,
+  "behaviour": "Loyal to known providers",
+  "behaviour_how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory.",
+  "objection": "I already have a vet or caretaker I trust; why change?",
+  "habit": "you have a dog that you have cared for for years, travel rarely and usually arrange family help"
+ }
+]

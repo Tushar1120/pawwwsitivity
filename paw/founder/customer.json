@@ -1,0 +1,51 @@
+{
+  "business": "Pawsitivity — 20-buyer synthetic quick panel, offer hypotheses A and B",
+  "target": "Adult dog and/or cat owners and household care decision-makers in Indore or Rajahmundry, including satisfied users of existing care routes, infrequent users and people who sometimes need a new provider (synthetic buyer, all income and fee numbers are INR, including any template dollar sign).",
+  "where": "Indore and Rajahmundry, India — candidate markets only",
+  "age": [20, 70],
+  "income_currency": "INR",
+  "income_period": "annual personal income",
+  "sampling_note": "Illustrative equal city/income quotas and behavioural shares; no demographic representativeness or observed market distribution. All personas, incomes, circumstances and answers are synthetic. Behaviours and objections are informed by prior desk research, not customer interviews.",
+  "segments": [
+    {"name": "Indore — modest personal income", "share": 0.25, "income": [120000, 500000]},
+    {"name": "Indore — higher personal income", "share": 0.25, "income": [500000, 1800000]},
+    {"name": "Rajahmundry — modest personal income", "share": 0.25, "income": [120000, 500000]},
+    {"name": "Rajahmundry — higher personal income", "share": 0.25, "income": [500000, 1800000]}
+  ],
+  "behaviours": [
+    {"name": "Loyal to known providers", "share": 0.25, "how": "Calls a familiar clinic or caretaker; values continuity, known staff and direct communication. Existing arrangements are generally satisfactory."},
+    {"name": "Budget-first", "share": 0.20, "how": "Compares full charges, asks family or local contacts first and prefers direct or lower-cost care when appropriate. Extra intermediary fees need clear value."},
+    {"name": "Infrequent, practical user", "share": 0.15, "how": "Does not routinely search for providers; uses paid care only when there is a genuine need. May have informal help or no forthcoming trip."},
+    {"name": "Careful comparer", "share": 0.15, "how": "Checks reviews, credentials, suitability and local recommendations; compares alternatives and may visit a facility before deciding. May choose an existing service."},
+    {"name": "Time-constrained planner", "share": 0.15, "how": "Plans care around fixed work and travel commitments; prefers dependable arrangements and considers paying only for a material reduction in effort or risk."},
+    {"name": "Open to discovering a new provider", "share": 0.10, "how": "Sometimes needs to find a new provider, uses Maps, existing apps, calls or referrals, and considers a new service only if it improves the outcome."}
+  ],
+  "objections": [
+    "I already have a vet or caretaker I trust; why change?",
+    "Why pay a separate coordination fee when I can call directly or use a directory?",
+    "Will the clinic really accept that time, or will I still have to wait or make a wasted trip?",
+    "Can I check the caretaker's experience and see the facility before leaving my pet?",
+    "What exactly is included in the quote, and who handles unexpected charges or cancellations?",
+    "What if care falls through when my travel dates are fixed?",
+    "I do not need either service often enough to pay for one this month.",
+    "Can I resolve a complaint with a responsible person, and keep my contact and pet information private?"
+  ],
+  "habits": [
+    "you have a dog that you have cared for for years, travel rarely and usually arrange family help",
+    "you adopted your first cat recently and are still learning how to find an appropriate nearby clinic",
+    "you travel for work several times a year and need suitable care for your dog when away",
+    "you have two indoor cats and prefer someone to care for them at home when travelling",
+    "you share a home with relatives who can often look after your dog while you are away",
+    "you have an older pet with recurring non-emergency follow-up appointments and a familiar clinic",
+    "you have a young dog needing routine care and your work shifts make visit timing hard to arrange",
+    "you have an adult cat that dislikes travel and you rarely board it",
+    "you plan family trips well ahead and have used a boarding facility for your dog before",
+    "you have a rescued dog with particular care requirements and prefer to meet a potential sitter in advance",
+    "you own a dog and a cat, and your household compares spending carefully before paying for outside care",
+    "you have a cat and prefer to ask neighbors or friends for both sitter and clinic recommendations",
+    "you have a healthy adult dog, seldom need to find a new clinic and have no imminent travel plans",
+    "you sometimes travel on short notice and your usual arrangements are not always available",
+    "you recently relocated with your pet dog, travel back to your hometown regularly and have limited local provider relationships",
+    "you have an older cat with regular follow-up visits to an established vet and usually arrange them by phone"
+  ]
+}

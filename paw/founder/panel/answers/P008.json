@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A NO: I have no travel planned this month, and I'd ask someone I know to watch my cat if needed. B NO: I'd ask my neighbours which clinic they trust and call it myself, so I wouldn't spend ₹99 on booking it (my price answers are for B).",
+  "objection": "Why pay extra just to get a clinic appointment when calling the clinic myself costs me nothing extra?",
+  "would_change_my_mind": "Getting me an appointment I couldn't arrange myself at a clinic I'd trust.",
+  "price_too_cheap": 0,
+  "price_cheap": 20,
+  "price_expensive": 50,
+  "price_too_expensive": 75
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A NO, I have no travel planned this month and would normally ask a friend or neighbour for help with my cat, though my price answers are for A if I do need a sitter. B NO, I can call the clinic I know myself without paying another fee.",
+  "objection": "I want to know who is responsible if a confirmed sitter cancels or asks for extra money at the last minute.",
+  "would_change_my_mind": "A reliable sitter available when none of my usual contacts can help, with the charges and cancellation terms agreed beforehand.",
+  "price_too_cheap": 10,
+  "price_cheap": 30,
+  "price_expensive": 99,
+  "price_too_expensive": 200
+}

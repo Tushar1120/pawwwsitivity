@@ -1,0 +1,42 @@
+screen,name,flows,product_requirements,stories
+SC-01,Welcome,UF-01,PR-01,US-01.1 US-01.4
+SC-02,Google return / existing account,UF-01,PR-01,US-01.1 US-01.2 US-01.3
+SC-03,Choose profile type,UF-02 UF-03,PR-02,US-02.1
+SC-04,Pet-parent profile,UF-02 UF-03,PR-02,US-02.1
+SC-05,Add/edit pet,UF-03 UF-04 UF-07,PR-03,US-03.1 US-03.3
+SC-06,My pets,UF-03 UF-04,PR-03,US-03.1 US-03.2
+SC-07,Location choice,UF-08,PR-09,US-09.1
+SC-08,Location settings,UF-08,PR-09,US-09.2 US-09.3
+SC-09,Local Home,UF-06,PR-04,US-04.1 US-04.2 US-04.3
+SC-10,Composer,UF-05,PR-05,US-05.1 US-05.2 US-05.4
+SC-11,Post detail,UF-05 UF-06,PR-04 PR-05 PR-06,US-04.2 US-05.2 US-05.3 US-06.1
+SC-12,Comments,UF-05 UF-06,PR-05 PR-06,US-05.4 US-06.1
+SC-13,Nearby list,UF-07 UF-09 UF-12,PR-07 PR-08 PR-13,US-07.1 US-07.2 US-08.2 US-13.2
+SC-14,Map,UF-09 UF-10,PR-08,US-08.1 US-08.2 US-08.3
+SC-15,Search/filter,UF-07 UF-10,PR-14,US-14.1 US-14.3 US-14.2
+SC-16,Person profile,UF-06 UF-07 UF-15,PR-06 PR-07,US-06.2 US-07.1
+SC-17,Public pet profile,UF-04 UF-07,PR-03 PR-07,US-03.3 US-07.1
+SC-18,Provider details,UF-09 UF-10 UF-11,PR-08 PR-10 PR-11 PR-12,US-08.3 US-10.2 US-11.2 US-12.2
+SC-19,Shop onboarding/listing edit,UF-10 UF-11,PR-10,US-10.1 US-10.2
+SC-20,Vet onboarding/listing edit,UF-11,PR-11,US-11.1
+SC-21,Caretaker onboarding/listing edit,UF-10 UF-11,PR-12,US-12.1 US-12.2
+SC-22,Listing status and preview,UF-10 UF-11,PR-02 PR-10 PR-12,US-02.3 US-10.1 US-10.2 US-12.1
+SC-23,Feeder opt-in,UF-12,PR-13,US-13.1 US-13.2
+SC-24,Activity,UF-06 UF-17,PR-15 PR-18,US-15.1 US-18.2
+SC-25,You / settings,UF-01,PR-01 PR-20,US-01.2 US-20.3
+SC-26,Founding member status,UF-13 UF-14 UF-16,PR-16 PR-21,US-16.2 US-16.3 US-16.5
+SC-27,Plan comparison (gated),UF-14,PR-16,US-16.6
+SC-28,Manage entitlements (gated),UF-13 UF-14,PR-16,US-16.5 US-16.6
+SC-29,Report action,UF-15,PR-17,US-17.1
+SC-30,Block confirmation,UF-15,PR-17,US-17.2
+SC-31,Safety settings,UF-15,PR-17,US-17.1 US-17.2
+SC-32,Account and data,UF-01 UF-16,PR-01 PR-20 PR-21,US-01.3 US-21.1 US-21.2 US-20.3
+SC-33,Delete account,UF-13 UF-16,PR-16 PR-21,US-21.1 US-21.3 US-16.3
+SC-34,Admin sign-in/authorization,UF-17,PR-19,US-19.1
+SC-35,Moderation queue,UF-17,PR-18 PR-19,US-18.1 US-18.3 US-19.3
+SC-36,Moderation case,UF-17,PR-17 PR-18 PR-19,US-17.3 US-18.1 US-18.2 US-19.3
+SC-37,Verification queue/case,UF-11,PR-19,US-19.2
+SC-38,Admin audit/entitlement console,UF-13 UF-16 UF-17,PR-16 PR-19 PR-21,US-21.3 US-19.1 US-19.4 US-16.1 US-16.4
+SC-39,Admin operational analytics,UF-01 UF-05 UF-06 UF-07 UF-17,PR-20,US-20.1 US-20.2
+SC-40,Notification preferences,UF-06,PR-15,US-15.2 US-15.3
+SC-41,Edit account profile,UF-02 UF-06 UF-15,PR-02 PR-06,US-02.2 US-02.4 US-02.5 US-06.2

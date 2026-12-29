@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Local engagement loop and expansion gate</title><desc id="d">The loop must turn on its own in one area before a second area opens.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="520" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Local engagement loop and expansion gate</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">The loop must turn on its own in one area before a second area opens.</text>
+<rect x="40" y="120" width="200" height="92" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="144.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">1 Join and add a pet</text>
+<text x="52" y="166.8" font-size="13" fill="#4E6260" text-anchor="start">Google sign-in, 18+, first pet</text>
+<rect x="280" y="120" width="200" height="92" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="292" y="144.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">2 Choose an area</text>
+<text x="292" y="166.8" font-size="13" fill="#4E6260" text-anchor="start">Named neighborhood, no</text>
+<text x="292" y="184.35" font-size="13" fill="#4E6260" text-anchor="start">address</text>
+<rect x="520" y="120" width="200" height="92" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="532" y="144.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">3 See local posts</text>
+<text x="532" y="166.8" font-size="13" fill="#4E6260" text-anchor="start">Real members only, no filler</text>
+<text x="532" y="184.35" font-size="13" fill="#4E6260" text-anchor="start">accounts</text>
+<rect x="520" y="270" width="200" height="92" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="532" y="294.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">4 Comment or reply</text>
+<text x="532" y="316.8" font-size="13" fill="#4E6260" text-anchor="start">This is the North Star event</text>
+<rect x="280" y="270" width="200" height="92" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="292" y="294.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">5 Get an answer</text>
+<text x="292" y="316.8" font-size="13" fill="#4E6260" text-anchor="start">Reason to come back this</text>
+<text x="292" y="334.35" font-size="13" fill="#4E6260" text-anchor="start">week</text>
+<rect x="40" y="270" width="200" height="92" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="294.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">6 Invite a neighbor</text>
+<text x="52" y="316.8" font-size="13" fill="#4E6260" text-anchor="start">Consented link, no contact</text>
+<text x="52" y="334.35" font-size="13" fill="#4E6260" text-anchor="start">upload</text>
+<path d="M240 166 L278 166" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M480 166 L518 166" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M620 212 L620 268" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M520 316 L482 316" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M280 316 L242 316" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M140 270 L140 214" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="765" y="120" width="195" height="242" rx="10" fill="#FFFFFF" stroke="#8B4D13" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="780" y="146" font-size="15" font-weight="700" fill="#8B4D13" text-anchor="start">Gate before area 2</text>
+<text x="780" y="170" font-size="13" fill="#4E6260" text-anchor="start">• Members keep returning</text>
+<text x="780" y="187.55" font-size="13" fill="#4E6260" text-anchor="start">after week 4</text>
+<text x="780" y="213.1" font-size="13" fill="#4E6260" text-anchor="start">• Most nearby searches find</text>
+<text x="780" y="230.65" font-size="13" fill="#4E6260" text-anchor="start">something useful</text>
+<text x="780" y="256.2" font-size="13" fill="#4E6260" text-anchor="start">• Reports handled on time</text>
+<text x="780" y="283.75" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">If not: fix, narrow or stop.</text>
+<path d="M720 316 L763 316" fill="none" stroke="#8B4D13" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="40" y="400" width="920" height="86" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="52" y="424.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">What breaks the loop</text>
+<text x="52" y="446.8" font-size="13" fill="#4E6260" text-anchor="start">An empty first feed · replies that never come · unwanted contact · a WhatsApp group that already does the job. Each one is measured in the beta (see</text>
+<text x="52" y="464.35" font-size="13" fill="#4E6260" text-anchor="start">08, analytics validation).</text></svg>

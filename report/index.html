@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pawsitivity product tour</title>
+<meta name="claude:search" content="An interactive product report for Pawsitivity, a proposed neighbourhood community app for pet parents. The reader uses a working phone mock-up (feed, posting, nearby, listings, blocking, founding place), turns a 3D neighbourhood to see the location rule, then reads the feature list, build plan, monthly costs and open decisions. Teal and apricot, with drawn pets. Also: app prototype, clickable demo, product walkthrough.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1f1d);--ink:light-dark(#173b38,#e9f3ef);--soft:light-dark(#4e6260,#a9c0bb);--line:light-dark(#cfd9d6,#2c4744);--teal:light-dark(#176b61,#0f4f48);--warm:light-dark(#f7dec0,#3d2c1b);--red:light-dark(#b3372b,#ff9382);--link:light-dark(#176b61,#7fd6c6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Mukta,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
+p{margin:0;max-width:66ch}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #e8892b;outline-offset:2px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(16px,calc((100vw - 1180px)/2))}
+.teal{background:var(--teal);color:#fff}.warm{background:var(--warm)}
+.scroll{overflow-x:auto}
+.head{display:grid;gap:10px;margin-bottom:28px}
+
+/* hero */
+.hero{display:grid;gap:22px 48px;grid-template-columns:minmax(0,1fr) 372px;grid-template-areas:"t p" "k p";grid-template-rows:auto 1fr;align-items:start}
+.intro{grid-area:t;display:grid;gap:14px}
+.intro nav{display:flex;gap:18px;white-space:nowrap}
+.intro a{color:#fff;padding-block:10px;flex:none}
+.tasks{grid-area:k}
+.tasks ol{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff40}
+.tasks button{display:flex;gap:12px;align-items:center;width:100%;min-height:46px;padding:4px 8px;background:none;border:0;border-bottom:1px solid #ffffff40;text-align:left;color:#fff;font-weight:500}
+.tasks button:hover{background:#ffffff14}
+.tasks [aria-current=true]{background:#f7dec0;color:#173b38}
+.tasks i{flex:none;width:22px;height:22px;border:2px solid currentColor;border-radius:50%;display:grid;place-items:center}
+.tasks svg{width:14px;height:14px}
+#why{margin-top:16px;min-height:5em}
+.phwrap{grid-area:p;justify-self:center;width:100%;max-width:372px}
+.phwrap>p{font-size:14px;text-align:center;margin-top:10px}
+
+/* phone: always light, it is a device */
+.ph{color-scheme:light;--ln:#c9d3d0;background:#f7f5ef;color:#173b38;border:10px solid #0b2624;border-radius:42px;height:712px;display:flex;flex-direction:column;overflow:hidden;position:relative;font-size:16px;line-height:1.4;box-shadow:0 18px 40px #00000040}
+.bar{display:flex;justify-content:space-between;padding:10px 22px 2px;font-size:13px;font-weight:700}
+#scr{flex:1;overflow-y:auto;padding:8px 14px 18px;scrollbar-width:thin}
+#scr>*+*{margin-top:12px}
+.ph h3{font-size:24px}.ph h4{margin:0;font-size:17px;line-height:1.3}
+.ph small{font-size:14px;color:#4e6260;display:block}
+.row{display:flex;gap:8px;align-items:center}.wrap{flex-wrap:wrap}.sp{justify-content:space-between}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid #7b8c89;border-radius:22px;background:#fff}
+.chip[aria-pressed=true],.go{background:#176b61;border-color:#176b61;color:#fff}
+.go,.alt{min-height:48px;width:100%;border-radius:10px;border:1.5px solid #176b61;font-weight:700;padding:0 12px}
+.alt{background:#fff;color:#173b38;border-color:#7b8c89}.bad{color:#a32232;border-color:#a32232}
+.go:disabled{background:#9db3af;border-color:#9db3af;cursor:not-allowed}
+.sq{width:48px;height:48px;flex:none;border:0;border-radius:12px;background:#176b61;color:#fff;display:grid;place-items:center}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card{background:#fff;border:1.5px solid var(--ln);border-radius:14px;padding:12px;display:grid;gap:10px;width:100%;text-align:left}
+button.card{grid-template-columns:60px 1fr;align-items:center}
+.pic{border-radius:10px;overflow:hidden;display:block;width:100%}
+.av{width:44px;height:44px;border-radius:50%;flex:none;overflow:hidden}
+.tx{border:0;background:none;min-height:44px;padding:0 6px;display:flex;gap:6px;align-items:center;font-weight:700}
+.tx[aria-pressed=true]{color:#b3372b}.tx[aria-pressed=true] .ic{fill:#b3372b}
+.ph input[type=text]{width:100%;min-height:48px;border:1.5px solid #7b8c89;border-radius:10px;background:#fff;padding:0 12px;font-size:16px}
+.ph label{font-weight:700;display:grid;gap:4px}
+.say{background:#ddeee9;border-radius:10px;padding:8px 12px}
+.tag{background:#f7dec0;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:700;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1.5px solid var(--ln);padding:6px 6px 12px}
+.tabs button{border:0;background:none;display:grid;justify-items:center;gap:1px;font-size:13px;min-height:50px;color:#4e6260;border-radius:14px}
+.tabs [aria-current=true]{color:#176b61;font-weight:700;background:#ddeee9}
+.sw{width:56px;height:32px;border-radius:16px;border:0;background:#7b8c89;padding:4px;flex:none}
+.sw::after{content:"";display:block;width:24px;height:24px;border-radius:50%;background:#fff}
+.sw[aria-checked=true]{background:#176b61}.sw[aria-checked=true]::after{margin-left:24px}
+.map{display:block;width:100%;background:#e4ebe7;border-radius:14px}
+.map g{cursor:pointer}
+.sheet{position:absolute;inset:0;background:#0b262499;display:flex;align-items:flex-end}
+.sheet>div{background:#f7f5ef;width:100%;border-radius:20px 20px 0 0;padding:18px 16px 22px;display:grid;gap:10px}
+#toast{position:absolute;inset:auto 14px 88px;background:#173b38;color:#fff;border-radius:12px;padding:10px 14px;font-size:15px}
+#toast:empty{display:none}
+
+/* 3d */
+.three{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:28px;align-items:center}
+#stage{position:relative;height:clamp(340px,46vw,540px);border-radius:20px;overflow:hidden;background:light-dark(#cfe6e4,#12302e);touch-action:pan-y;cursor:grab}
+#stage canvas{display:block}
+#stage span{position:absolute;left:0;top:0;background:#fff;color:#173b38;border-radius:8px;padding:2px 9px;font-size:14px;font-weight:700;pointer-events:none;white-space:nowrap}
+#stage span.hit{background:#b3372b;color:#fff}
+#stage p{position:absolute;inset:auto 0 12px;text-align:center;margin:auto;font-size:14px;color:light-dark(#173b38,#e9f3ef)}
+.ctl{display:grid;gap:16px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:none;min-height:52px;font-weight:700;padding:4px 8px;line-height:1.2}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=range]{width:100%;height:44px;accent-color:light-dark(#176b61,#7fd6c6);margin:0}
+
+/* features */
+.rel{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr) minmax(0,1fr);gap:16px}
+.rel section{border-radius:18px;padding:22px;display:grid;gap:14px;align-content:start}
+.rel ul{margin:0;padding:0;list-style:none;display:grid;gap:12px 24px}
+.rel section:first-child ul{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.rel b{display:block}
+.no{margin-top:22px;display:grid;gap:4px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;list-style:none;margin:0;padding:0}
+.steps li{border-top:6px solid var(--ink);padding-top:14px;display:grid;gap:8px;align-content:start}
+.steps li:first-child{border-color:#e8892b}
+.gate{border-top:1px solid var(--soft);padding-top:8px;margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.two>div{display:grid;gap:16px;align-content:start}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.flow li{background:light-dark(#ddeee9,#17403b);border-radius:14px;padding:12px 16px;position:relative}
+.flow li+li::before{content:"";position:absolute;left:28px;top:-22px;height:22px;border-left:3px solid var(--ink)}
+.bars{display:grid;gap:12px}
+.bars div{display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.bars i{grid-column:1/-1;height:20px;border-radius:5px;background:light-dark(#176b61,#4fae9f)}
+.bars .in i{background:#e8892b}
+.dec{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff50}
+.dec li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:4px 28px;padding:16px 0;border-bottom:1px solid #ffffff50}
+.dec b{font-size:19px;line-height:1.3}
+.src{font-size:14px;color:var(--soft);padding-block:24px}
+@media(max-width:960px){.rel{grid-template-columns:1fr 1fr}.rel section:first-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr;gap:28px 20px}.three{grid-template-columns:1fr}.hero{gap:20px 24px;grid-template-columns:minmax(0,1fr) 350px}}
+@media(max-width:699px){
+.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "k" "p";grid-template-rows:none}
+.tasks ol{display:flex;overflow-x:auto;border:0;gap:8px;padding:4px}.tasks li{flex:none}
+.tasks button{border:1px solid #ffffff70;border-radius:24px;padding:4px 14px 4px 10px;white-space:nowrap}
+#why{min-height:7em;margin-top:10px}
+.rel,.two,.steps,.dec li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band teal hero" id="try">
+  <div class="intro">
+    <h1>Pawsitivity is a neighbourhood app for pet parents</h1>
+    <p>Share your pet’s day, meet nearby owners, and find local vets, shops and caretakers. The phone works, so pick a feature and try it.</p>
+    <nav class="scroll" aria-label="Sections"><a href="#area">Location rule in 3D</a><a href="#features">Features</a><a href="#plan">Plan</a><a href="#build">Build and cost</a><a href="#decide">Decisions</a></nav>
+  </div>
+  <div class="tasks"><ol id="tasks"></ol><p id="why" aria-live="polite"></p></div>
+  <div class="phwrap">
+    <div class="ph" id="ph"><div class="bar"><span>9:41</span><span>Demo</span></div><div id="scr"></div><nav class="tabs" id="tabs" aria-label="App"></nav><div id="over"></div><div id="toast" role="status"></div></div>
+    <p>People, places and listings in the phone are invented.</p>
+  </div>
+</header>
+
+<section class="band warm" id="area">
+  <div class="head"><h2>Neighbours see your area, never your home</h2><p>Many apps sort people by distance. Checking that distance from three places is enough to find a house. Pawsitivity has no distances at all, only area names.</p></div>
+  <div class="three">
+    <div id="stage" tabindex="0" role="img" aria-label="3D model of a neighbourhood with four areas. Drag or use the left and right arrow keys to turn it."><p>Loading the 3D neighbourhood</p></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Compare designs"><button id="m0" aria-pressed="true">Pawsitivity</button><button id="m1" aria-pressed="false">Distance app</button></div>
+      <div id="grp"><label for="cnt"><b id="cntl"></b></label><input type="range" id="cnt" min="0" max="12" value="4"></div>
+      <p id="msg" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="head"><h2>21 modules, but only 16 in the first beta</h2><p>The first beta tests one thing: do neighbours come back and talk to each other? Everything else waits for that answer.</p></div>
+  <div class="rel" id="rel"></div>
+  <div class="no"><h3>Left out on purpose</h3><p>Chat and direct messages, booking and payments, delivery, video and stories, health records. Breeding matches, animal sales and vet diagnosis are excluded completely.</p></div>
+</section>
+
+<section class="band warm" id="plan">
+  <div class="head"><h2>Learn first, then build for one neighbourhood</h2><p>Each stage ends with a check. If it passes, continue. If not, change direction before spending more.</p></div>
+  <ol class="steps">
+    <li><h3>Learn</h3><p>Talk to about 20 pet parents and 10 local providers. Show them a clickable demo. No code.</p><p class="gate"><b>Continue if</b> 40% describe the same recent, repeated need.</p></li>
+    <li><h3>Closed beta</h3><p>Invite one neighbourhood. Feed, pets, nearby, reporting and blocking.</p><p class="gate"><b>Continue if</b> at least 50 members have joined fully, and 25% still write or receive comments in week four.</p></li>
+    <li><h3>Listings and founders</h3><p>Add checked shops, vets and caretakers. Open 50 founding places. Public Android release.</p><p class="gate"><b>Continue if</b> shops report real enquiries and listings stay current.</p></li>
+    <li><h3>Paid test</h3><p>One small test of who pays. Ask local businesses first, members second.</p><p class="gate"><b>Then</b> continue, revise or stop.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="build">
+  <div class="two">
+    <div><h2>One app, one server, one database</h2>
+      <ol class="flow"><li><b>Android app</b><br>Matches your location to an area on the phone, then forgets it.</li><li><b>Rule check on every request</b><br>Consent, blocks and group size are checked before anything is shown.</li><li><b>One Node.js and TypeScript server</b><br>Accounts, community, places, trust and membership.</li><li><b>PostgreSQL in Mumbai</b><br>Holds area names, never coordinates or home addresses.</li></ol>
+      <p>The blueprint suggests React Native, but calls Flutter equally capable if the team knows it. One of you is a Flutter developer, so I would use Flutter.</p></div>
+    <div><h2>Running cost is mostly people, not servers</h2>
+      <p>Monthly, at 1,000 active members. These are planning assumptions, not quotes.</p>
+      <div class="bars" id="bars"></div>
+      <p>So member subscriptions cannot carry this alone. The blueprint’s maths needs about 86 paying local businesses to break even at this size, or founders who handle reports themselves at first.</p></div>
+  </div>
+</section>
+
+<section class="band teal" id="decide">
+  <div class="head"><h2>Five decisions unlock the work</h2><p>The first three are needed before the interviews.</p></div>
+  <ul class="dec">
+    <li><b>Can we contact owners and shops for interviews?</b><p>Blueprint says yes, with consent. It is the cheapest way to learn.</p></li>
+    <li><b>What is the money and time limit for the Learn stage?</b><p>Only you two can fill this in. Write one amount and one stop date.</p></li>
+    <li><b>Who handles reports, and who hears appeals?</b><p>It must be two different people. My suggestion: one founder each.</p></li>
+    <li><b>Which neighbourhood first?</b><p>The blueprint leaves the city open. You both live in Indore, so I suggest starting there and choosing the area from the interviews.</p></li>
+    <li><b>50 or 500 founding members?</b><p>Blueprint says 50. It can be raised to 500 once, but it can never be lowered. The community stays free for everyone.</p></li>
+  </ul>
+</section>
+<footer class="band src">Based on the Pawsitivity product blueprint, version 1.0, 26 December 2026. It is a proposal: no owner has been interviewed and no lawyer has reviewed it. Points marked “I would” or “my suggestion” are not from the blueprint. Animal feeder discovery is designed but switched off until legal and welfare review.</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const P={home:'<path d="M3 11l9-8 9 8M6 9v11h12V9"/>',pin:'<path d="M12 21s-7-6.500-7-12a7 7 0 0114 0c0 5.500-7 12-7 12z"/><circle cx="12" cy="9" r="2.500"/>',bell:'<path d="M6 16V10a6 6 0 0112 0v6l2 2H4zM10 21h4"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-9 16-9 16 0"/>',heart:'<path d="M12 20S3 14 3 8.500A4.500 4.500 0 0112 7a4.500 4.500 0 019 1.500C21 14 12 20 12 20z"/>',chat:'<path d="M4 4h16v12H10l-5 4v-4H4z"/>',plus:'<path d="M12 5v14M5 12h14"/>',dots:'<path d="M5 12h.01M12 12h.01M19 12h.01"/>',back:'<path d="M15 5l-7 7 7 7"/>',tick:'<path d="M4 12l5 6L20 6"/>'};
+const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
+const BG=['#f3c78f','#a9d6cf','#f2b3a0','#b9cfe8'];
+const face=(k,c)=>k==='cat'
+?`<path d="M-30-12L-27-46-6-30H6L27-46 30-12z" fill="${c}"/><ellipse rx="32" ry="28" fill="${c}"/><path d="M12-26A32 28 0 0112 26 40 34 0 0012-26z" fill="#0002"/><circle cx="-12" cy="-4" r="4" fill="#173b38"/><circle cx="12" cy="-4" r="4" fill="#173b38"/><path d="M-4 7h8l-4 5z" fill="#e58c7c"/><path d="M-6 16q6 5 12 0M-20 8l-20-4M-20 13l-20 3M20 8l20-4M20 13l20 3" stroke="#173b38" stroke-width="2" fill="none" stroke-linecap="round"/>`
+:`<ellipse rx="33" ry="30" fill="${c}"/><ellipse cx="-34" cy="0" rx="11" ry="25" fill="#6e4526" transform="rotate(12 -34 0)"/><ellipse cx="34" cy="0" rx="11" ry="25" fill="#6e4526" transform="rotate(-12 34 0)"/><circle cx="-12" cy="-5" r="4" fill="#173b38"/><circle cx="12" cy="-5" r="4" fill="#173b38"/><ellipse cy="13" rx="16" ry="12" fill="#fbeedd"/><ellipse cy="7" rx="6" ry="4.500" fill="#173b38"/><path d="M-7 15q7 7 14 0" stroke="#173b38" stroke-width="2" fill="none"/><path d="M-4 19q4 12 8 0z" fill="#e58c7c"/>`;
+const mug=(p,cl='av')=>`<svg class="${cl}" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M-50-50h100v100h-100z" fill="${BG[p.b]}"/>${face(p.k,p.c)}</svg>`;
+const SC=[['Park','<circle cx="250" cy="34" r="20" fill="#fff6d8"/><path d="M0 120q80-50 160-14t140-20v84H0z" fill="#7fb58a"/><path d="M0 146q120-30 300 0v30H0z" fill="#5d9a6e"/><path d="M42 120V84" stroke="#6e4526" stroke-width="8"/><circle cx="42" cy="66" r="28" fill="#4c8a60"/>'],['Home','<path d="M200 20h70v64h-70z" fill="#fff"/><path d="M235 20v64M200 52h70" stroke="#c98d55" stroke-width="5"/><path d="M0 130h300v40H0z" fill="#c98d55"/><ellipse cx="150" cy="150" rx="104" ry="17" fill="#b3372b"/>'],['Rain','<path d="M30 0l-14 40M90 0L70 56M160 0l-12 34M230 0l-20 60M290 0l-14 40" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0 128h300v42H0z" fill="#6b8791"/><ellipse cx="70" cy="150" rx="50" ry="8" fill="#a9c4cc"/>']];
+const photo=(p,s)=>`<svg class="pic" viewBox="0 0 300 170" role="img" aria-label="${esc(p.n)}, ${SC[s][0].toLowerCase()} scene"><path d="M0 0h300v170H0z" fill="${s===2?'#8fb0bb':BG[p.b]}"/>${SC[s][1]}<g transform="translate(150 98)"><path d="M-34 70q0-52 34-52t34 52z" fill="${p.c}"/><g transform="translate(0 -14) scale(1.150)">${face(p.k,p.c)}</g></g></svg>`;
+
+const PE={
+ asha:{n:'Asha',a:'Willow Ward',pets:[{n:'Pip',k:'dog',c:'#b98a55',b:0,br:'Indie',age:'1–3 years'}]},
+ dev:{n:'Dev',a:'Willow Ward',pets:[{n:'Miso',k:'cat',c:'#7d8a8c',b:1,br:'Domestic shorthair',age:'4–7 years'},{n:'Juno',k:'cat',c:'#e0a25b',b:3,br:'Domestic shorthair',age:'1–3 years'}]},
+ farah:{n:'Farah',a:'Station Side',pets:[{n:'Bruno',k:'dog',c:'#d9b26f',b:2,br:'Labrador',age:'4–7 years'}]},
+ kabir:{n:'Kabir',a:'Willow Ward',pets:[{n:'Laddu',k:'dog',c:'#cfa77c',b:3,br:'Beagle',age:'Under 1 year'}]}};
+const LI=[
+ {t:'Vets',n:'Lakeside Pet Clinic',a:'Willow Ward',d:'Dogs, cats, vaccination',h:'10 am – 7 pm',v:'Registration checked',x:'Contact the clinic to confirm timings.'},
+ {t:'Vets',n:'Dr Meera’s Animal Clinic',a:'Station Side',d:'Dogs, cats, birds',h:'9 am – 1 pm',v:'Registration checked',x:'Contact the clinic to confirm timings.'},
+ {t:'Shops',n:'Happy Tails Pet Shop',a:'Willow Ward',d:'Food, leashes, grooming',h:'11 am – 9 pm',v:'Business details checked',x:'Call to check what is in stock.'},
+ {t:'Care',n:'Rohan, caretaker',a:'Willow Ward',d:'Day sitting, dog walks',h:'By arrangement',v:'Contact checked',x:'We have not assessed care quality. A home address is never shown.'}];
+const AR={'Willow Ward':'10+ members','Station Side':'5+ members','Lake End':'','Old Market':''};
+const T=[
+ ['join','Join as a pet parent','Google sign-in only, adults only. You choose one of four profiles, add a pet, then pick your area. Being visible starts switched off.'],
+ ['post','Post as your pet','Every post can belong to one pet. Location data is removed from photos, and others see only the day, never the time.'],
+ ['talk','Like and comment','This is the heart of the product. Success is measured by neighbours who talk to each other each week, not by downloads.'],
+ ['near','Find nearby parents','Results show an area name, with no distance and no “nearest first”. Open the map and tap an area. Breed appears only after you follow someone.'],
+ ['show','Choose to be visible','You decide if neighbours can find you. It is off at first, one tap hides you again, and the app asks again after 90 days.'],
+ ['list','Find a vet, shop or caretaker','Comes in the second release. Each listing says exactly what was checked. There is no booking or payment in the app.'],
+ ['safe','Block or report someone','Blocking works at once in both directions and the other person is not told. A report never reveals who sent it.'],
+ ['found','Claim a founding place','The first 50 get a fixed list of extras free for as long as the service runs. The community itself is free for everyone.']];
+const fresh=()=>({s:'home',feed:'Local',cat:'People',view:'List',area:'Willow Ward',vis:false,done:[],task:'',step:0,role:'Pet parent',adult:false,open:null,who:null,li:0,sheet:null,like:[],fol:[],blk:[],fnd:false,del:false,rep:[],f:{},pp:0,ps:0,nk:'dog',
+ my:[{n:'Coco',k:'dog',c:'#a8683c',b:1,br:'Indie',age:'1–3 years'}],
+ posts:[{id:1,w:'asha',p:0,s:2,t:'First walk after the rain. Any quiet parks around here?',day:'today',l:8,c:[['dev','Behind the library, early morning.'],['kabir','Same one we use. Laddu loves it.']]},{id:2,w:'dev',p:0,s:1,t:'Which clinic is calm with cats? Miso hates the carrier.',day:'yesterday',l:5,c:[['farah','Lakeside was gentle with my sister’s cat.']]},{id:3,w:'farah',p:0,s:0,t:'Bruno met a tortoise today. Nobody won.',day:'yesterday',l:14,c:[]}]});
+let S=fresh(),tt;
+const done=k=>{if(!S.done.includes(k))S.done.push(k)};
+const toast=t=>{$('toast').textContent=t;clearTimeout(tt);tt=setTimeout(()=>$('toast').textContent='',3800)};
+const who=w=>w==='me'?{n:'You',a:S.vis?S.area:'Lakeside',pets:S.my}:PE[w];
+const chip=(a,v,on,l=v)=>`<button class="chip" data-a="${a}" data-v="${v}" aria-pressed="${on}">${l}</button>`;
+const btn=(a,l,v='',c='go',x='')=>`<button class="${c}" data-a="${a}" data-v="${v}" ${x}>${l}</button>`;
+const back=(t,v)=>`<div class="row"><button class="tx" data-a="go" data-v="${v}" aria-label="Back">${ic('back')}</button><h3>${t}</h3></div>`;
+const inp=(id,ph)=>`<input type="text" id="${id}" autocomplete="off" maxlength="140" placeholder="${ph}" value="${esc(S.f[id]||'')}">`;
+
+const V={
+home(){
+ const l=S.posts.filter(p=>!S.blk.includes(p.w)&&(S.feed==='Local'||S.fol.includes(p.w)));
+ return `<div class="row sp"><h3>Lakeside</h3><button class="sq" data-a="go" data-v="new" aria-label="Create a post">${ic('plus')}</button></div><div class="row">${chip('feed','Local',S.feed==='Local')}${chip('feed','Following',S.feed!=='Local')}</div>`+(l.map(p=>{const w=who(p.w),pt=p.pet||w.pets[p.p],li=S.like.includes(p.id),cs=p.c.filter(c=>!S.blk.includes(c[0]));
+ return `<article class="card"><div class="row">${mug(pt)}<div style="flex:1"><h4>${w.n} with ${esc(pt.n)}</h4><small>${w.a} · ${p.day}</small></div>${p.w==='me'?'':`<button class="tx" data-a="menu" data-v="${p.w}" aria-label="Report or block ${w.n}">${ic('dots')}</button>`}</div>${photo(pt,p.s)}<div>${esc(p.t)}</div><div class="row"><button class="tx" data-a="like" data-v="${p.id}" aria-pressed="${li}" aria-label="Like, ${p.l+li}">${ic('heart')}${p.l+li}</button><button class="tx" data-a="cm" data-v="${p.id}" aria-expanded="${S.open===p.id}">${ic('chat')}${cs.length} ${cs.length===1?'reply':'replies'}</button></div>${S.open===p.id?cs.map(c=>`<div class="say"><b>${who(c[0]).n}</b> ${esc(c[1])}</div>`).join('')+`<label for="c${p.id}">Your comment${inp('c'+p.id,'Say something helpful')}</label>${btn('send','Send',p.id)}`:''}</article>`}).join('')||`<div class="card"><h4>Nothing here yet</h4><small>Follow a neighbour and their posts will appear here.</small>${btn('go','Find neighbours','near')}</div>`)},
+new(){const p=S.my[S.pp]||S.my[0];return back('New post','home')+(p?`<b>Who is this about?</b><div class="row wrap">${S.my.map((x,i)=>chip('pp',i,S.pp===i,esc(x.n))).join('')}</div>${photo(p,S.ps)}<div class="row wrap">${SC.map((x,i)=>chip('ps',i,S.ps===i,x[0])).join('')}</div><label for="cap">Caption${inp('cap','What happened today?')}</label><small>Shown as “${S.vis?S.area:'Lakeside'} · today”. Your exact location is never added.</small>${btn('pub','Post')}`:`<p>Add a pet first.</p>${btn('go','Add a pet','pet')}`)},
+near(){
+ const q=(S.f.q||'').toLowerCase(),ppl=S.cat==='People';
+ const L=ppl?Object.entries(PE).filter(([k,p])=>!S.blk.includes(k)&&p.a===S.area&&(p.n+p.pets.map(x=>x.n+x.k)).toLowerCase().includes(q)).map(([k,p])=>`<button class="card" data-a="who" data-v="${k}">${mug(p.pets[0],'pic')}<span><h4>${p.n}</h4><small>${p.pets.map(x=>x.n).join(' and ')} · ${p.pets[0].k}${p.pets.length>1?'s':''}</small><small>In ${p.a}</small></span></button>`):LI.map((x,i)=>[x,i]).filter(([x])=>x.t===S.cat&&(x.n+x.d).toLowerCase().includes(q)).map(([x,i])=>`<button class="card" style="grid-template-columns:1fr" data-a="li" data-v="${i}"><span><h4>${x.n}</h4><small>${x.d}</small><small>${x.v} · ${x.a}</small></span></button>`);
+ const m=[['Willow Ward','8,8 150,8 162,112 8,128',18,40],['Lake End','160,8 292,8 292,118 172,112',182,40],['Station Side','8,138 164,122 180,212 8,216',18,166],['Old Market','174,122 292,128 292,214 190,212',196,166]];
+ return `<h3>Nearby</h3><label for="q">Search in ${S.area}${inp('q','Name or pet')}</label><div class="row wrap">${['People','Vets','Shops','Care'].map(c=>chip('cat',c,S.cat===c)).join('')}</div>${ppl?'':'<div class="row"><span class="tag">Second release</span><small>All of Lakeside</small></div>'}<div class="row">${chip('view','List',S.view==='List')}${chip('view','Map',S.view==='Map')}</div>`+(S.view==='Map'?`<svg class="map" viewBox="0 0 300 224" aria-label="Map of four areas">${m.map(([n,pt,x,y])=>`<g data-a="area" data-v="${n}" tabindex="0" role="button" aria-label="${n}"><polygon points="${pt}" fill="${S.area===n?'#f7dec0':'#fff'}" stroke="#7b8c89" stroke-width="1.500"/><text x="${x}" y="${y}" font-size="15" font-weight="700" fill="#173b38">${n}</text><text x="${x}" y="${y+18}" font-size="13" fill="#4e6260">${AR[n]}</text></g>`).join('')}</svg><small>Tap an area. Areas with no number have too few people to show, or nobody.</small>`:'')+(L.join('')||`<div class="card"><h4>Nothing to show yet</h4><small>Try another area or clear the search.</small>${btn('area','Look in Willow Ward','Willow Ward','alt')}</div>`)+(ppl?'<small>Shown only because each person chose to appear.</small>':'')},
+who(){const p=PE[S.who],f=S.fol.includes(S.who);return back(p.n,'near')+`<div style="display:grid;justify-items:center;gap:6px">${mug(p.pets[0],'av" style="width:120px;height:120px')}<small>In ${p.a}</small></div>${btn('fol',f?'Following':'Follow',S.who,f?'alt':'go')}<b>Pets</b>${p.pets.map(x=>`<div class="card"><div class="row">${mug(x)}<div><h4>${x.n}</h4><small>${f?x.br+' · '+x.age:x.k==='dog'?'Dog':'Cat'}</small></div></div></div>`).join('')}<small>${f?'You see breed and age because you follow '+p.n+'.':'Breed is hidden until you follow, because it can attract thieves.'}</small><div class="row">${btn('rep','Report',S.who,'alt')}${btn('blk','Block',S.who,'alt bad')}</div>`},
+li(){const x=LI[S.li];return back(x.t==='Care'?'Caretaker':x.t==='Vets'?'Vet':'Pet shop','near')+`<div class="card"><h4>${x.n}</h4><div>${x.d}</div><small>Hours: ${x.h}</small><small>Area: ${x.a}</small></div><div class="say"><b>${x.v}</b><br>December 2026. ${x.x}</div>${btn('tel','Show contact number')}<small>${S.tel?'Phone: 555 0142 (sample)':'You contact them directly. Nothing is booked or paid here.'}</small>`},
+act(){const n=[...S.rep.map(r=>`Your report about ${PE[r].n} was received. They cannot see who sent it.`),...(S.fnd?['Your founding place is confirmed.']:[]),'Kabir commented on Asha’s post.','Asha followed you.'].filter(t=>!S.blk.some(b=>t.startsWith(PE[b].n)));return '<h3>Activity</h3>'+n.map(t=>`<div class="card">${t}</div>`).join('')+'<small>No marketing messages. You can mute any type.</small>'},
+you(){return `<h3>You</h3>${S.fnd?'<span class="tag">Founding member</span>':''}<b>Your pets</b>${S.my.map(x=>`<div class="card"><div class="row">${mug(x)}<div><h4>${esc(x.n)}</h4><small>${x.k==='dog'?'Dog':'Cat'}</small></div></div></div>`).join('')}${btn('go','Add another pet','pet','alt')}<div class="card"><div class="row sp"><div><h4 id="vl">Neighbours can find me</h4><small>${S.vis?'Visible in '+S.area+'. We ask again in 90 days.':'Off. You can still browse and post.'}</small></div><button class="sw" role="switch" aria-labelledby="vl" aria-checked="${S.vis}" data-a="vis" data-v=""></button></div></div>${btn('go','Founding membership','fnd','alt')}${S.del?`<div class="say">Your account is hidden and will be deleted in 14 days.</div>${btn('del','Undo deletion','','alt')}`:btn('del','Delete my account','','alt bad')}`},
+pet(){return back('Add a pet','you')+`<div class="row">${chip('nk','dog',S.nk==='dog','Dog')}${chip('nk','cat',S.nk==='cat','Cat')}</div>${photo({n:'New pet',k:S.nk,c:S.nk==='dog'?'#c99a63':'#7d8a8c',b:3},1)}<label for="pn">Pet’s name${inp('pn','For example, Simba')}</label><small>Breed, age and photo are optional. No medical records.</small>${btn('addpet','Save pet')}`},
+fnd(){return back('Founding member','you')+(S.fnd?`<div class="card" style="background:#f7dec0"><h4>You have a founding place</h4><div>Terms version 1. It stays yours for as long as Pawsitivity runs and your account is open.</div></div>`:`<p>There are 50 founding places. We may open more, up to 500 in total.</p><div class="card"><h4>What you would get</h4><div>A badge you can hide</div><div>The first paid extras, free, when they exist</div><div>A say in feedback sessions</div></div><small>These benefits are a proposal. The community is free either way.</small>${S.my.length?btn('claim','Accept terms and claim'):btn('go','Add a pet first','pet')}`)+'<span class="tag">Second release</span>'},
+join(){const n=S.step;return [
+ ()=>`<h3>Welcome to Pawsitivity</h3>${photo({n:'Pip',k:'dog',c:'#b98a55',b:0},0)}<p>Meet the pet parents around you.</p><label class="row" for="ad" style="display:flex;font-weight:400;min-height:44px"><input type="checkbox" id="ad" style="width:24px;height:24px;accent-color:#176b61" ${S.adult?'checked':''}> I am 18 or older and accept the terms</label>${btn('next','Continue with Google','','go',S.adult?'':'disabled')}<small>Demo only. No real sign-in happens.</small>`,
+ ()=>`<h3>What brings you here?</h3>${['Pet parent','Pet shop','Veterinarian','Caretaker'].map(r=>`<button class="chip" style="width:100%;text-align:left" data-a="role" data-v="${r}" aria-pressed="${S.role===r}">${r}</button>`).join('')}<small>${S.role==='Pet parent'?'Pet parents come first in this release.':'In the first beta this is saved as a draft. Listings open in the second release, after a check.'}</small>${btn('next','Continue')}`,
+ ()=>`<h3>Add your first pet</h3><div class="row">${chip('nk','dog',S.nk==='dog','Dog')}${chip('nk','cat',S.nk==='cat','Cat')}</div>${photo({n:'New pet',k:S.nk,c:S.nk==='dog'?'#c99a63':'#7d8a8c',b:3},1)}<label for="pn">Pet’s name${inp('pn','For example, Simba')}</label>${btn('next','Continue')}`,
+ ()=>`<h3>Pick your area</h3><p>Choose a name you know. We never ask for your address.</p>${Object.keys(AR).map(a=>`<button class="chip" style="width:100%;text-align:left" data-a="pick" data-v="${a}" aria-pressed="${S.area===a}">${a}</button>`).join('')}${btn('next','Continue')}`,
+ ()=>`<h3>Can neighbours find you?</h3><p>If you switch this on, people see “In ${S.area}” and your pets. Never a distance or a pin.</p><div class="card"><div class="row sp"><b id="vl">Show me in ${S.area}</b><button class="sw" role="switch" aria-labelledby="vl" aria-checked="${S.vis}" data-a="vis" data-v=""></button></div></div>${btn('next','Finish')}`][n]()+`<small>Step ${n+1} of 5</small>`}};
+
+const A={
+ go(v){S.s=v},feed(v){S.feed=v},cat(v){S.cat=v;if(v!=='People')S.task='list'},pp(v){S.pp=+v},ps(v){S.ps=+v},nk(v){S.nk=v},role(v){S.role=v},pick(v){S.area=v},
+ view(v){S.view=v},area(v){S.area=v;S.f.q='';done('near')},
+ like(v){v=+v;S.like=S.like.includes(v)?S.like.filter(x=>x!==v):[...S.like,v];done('talk')},
+ cm(v){S.open=S.open===+v?null:+v},
+ send(v){const t=(S.f['c'+v]||'').trim();if(!t)return toast('Write a comment first.');S.posts.find(p=>p.id===+v).c.push(['me',t]);S.f['c'+v]='';done('talk');toast('Comment added.')},
+ pub(){const t=(S.f.cap||'').trim();if(!t)return toast('Add a caption first.');S.posts.unshift({id:Date.now(),w:'me',pet:S.my[S.pp]||S.my[0],s:S.ps,t,day:'today',l:0,c:[]});S.f.cap='';S.s='home';S.feed='Local';done('post');toast('Posted. Photo location data removed.')},
+ who(v){S.who=v;S.s='who';done('near')},li(v){S.li=+v;S.tel=false;S.s='li';done('list')},tel(){S.tel=true},
+ fol(v){S.fol=S.fol.includes(v)?S.fol.filter(x=>x!==v):[...S.fol,v]},
+ menu(v){S.sheet=v},x(){S.sheet=null},
+ rep(v){if(!S.rep.includes(v))S.rep.push(v);S.sheet=null;done('safe');toast('Report received. See Activity.')},
+ blk(v){S.blk.push(v);S.fol=S.fol.filter(x=>x!==v);S.sheet=null;if(S.s==='who')S.s='near';done('safe');toast(PE[v].n+' is blocked. You no longer see each other.')},
+ vis(){S.vis=!S.vis;done('show');toast(S.vis?'You can now be found in '+S.area+'.':'You are hidden now.')},
+ addpet(){const n=(S.f.pn||'').trim();if(!n)return toast('Enter a name first.');S.my.push({n,k:S.nk,c:S.nk==='dog'?'#c99a63':'#7d8a8c',b:3});S.f.pn='';S.s='you';toast(n+' added.')},
+ claim(){S.fnd=true;done('found')},del(){S.del=!S.del;toast(S.del?'Hidden at once. You have 14 days to undo.':'Your account is back.')},
+ next(){if(S.step===2){const n=(S.f.pn||'').trim();if(!n)return toast('Enter your pet’s name.');S.my=[{n,k:S.nk,c:S.nk==='dog'?'#c99a63':'#7d8a8c',b:3}];S.pp=0;S.f.pn=''}if(S.step===4){S.s='home';S.step=0;done('join');return toast('Welcome to Lakeside.')}S.step++},
+ task(v){S.task=v;S.sheet=null;const g={join:['join'],post:['new'],talk:['home'],near:['near','People'],show:['you'],list:['near','Vets'],safe:['home'],found:['fnd']}[v];S.s=g[0];if(g[1]){S.cat=g[1];S.view='List';S.f.q=''}
+  if(v==='join'){S.step=0;S.adult=false;S.vis=false}
+  if(v==='talk'||v==='safe'){S.feed='Local';const p=S.posts.find(p=>p.w!=='me'&&!S.blk.includes(p.w));if(v==='talk'&&p)S.open=p.id;if(v==='safe'&&p)S.sheet=p.w;if(!p)toast('You blocked everyone. Reload to start again.')}},
+};
+let last='';
+function render(){
+ const e=document.activeElement,id=e?.id,k=e?.dataset?.a&&[e.dataset.a,e.dataset.v],ss=e?.selectionStart,key=S.s+S.step+S.who,y=last===key?$('scr').scrollTop:0;last=key;
+ $('scr').innerHTML=V[S.s]();$('scr').scrollTop=y;
+ const tab={home:'home',new:'home',near:'near',who:'near',li:'near',act:'act'}[S.s]||'you';
+ $('tabs').hidden=S.s==='join';$('tabs').style.display=S.s==='join'?'none':'';
+ $('tabs').innerHTML=[['home','Home','home'],['near','Nearby','pin'],['act','Activity','bell'],['you','You','user']].map(([v,l,i])=>`<button data-a="go" data-v="${v}" aria-current="${tab===v}">${ic(i)}${l}</button>`).join('');
+ $('over').innerHTML=S.sheet?`<div class="sheet" role="dialog" aria-label="Safety options"><div><h3>${PE[S.sheet].n}</h3>${btn('rep','Report',S.sheet,'alt')}${btn('blk','Block '+PE[S.sheet].n,S.sheet,'alt bad')}${btn('x','Cancel','','go')}<small>They will not be told.</small></div></div>`:'';
+ $('tasks').innerHTML=T.map(([v,l])=>`<li><button data-a="task" data-v="${v}" aria-current="${S.task===v}"><i>${S.done.includes(v)?ic('tick'):''}</i>${l}</button></li>`).join('');
+ $('why').textContent=T.find(t=>t[0]===S.task)?.[2]||'Choose any feature above. The phone jumps to it, and the rule behind it appears here.';
+ const n=id&&$(id)||k&&[...document.querySelectorAll('[data-a]')].find(b=>b.dataset.a===k[0]&&b.dataset.v===k[1]);
+ if(n&&n!==document.activeElement){n.focus({preventScroll:true});if(ss!=null&&n.type==='text')n.setSelectionRange(ss,ss)}
+}
+const act=e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const ol=$('tasks'),x=ol.scrollLeft;A[b.dataset.a](b.dataset.v);render();ol.scrollLeft=x;if(b.dataset.a==='task'&&innerWidth<700)$('why').scrollIntoView({block:'start'})};
+document.addEventListener('click',act);
+$('ph').addEventListener('keydown',e=>{if(e.target.matches('g[data-a]')&&/^(Enter| )$/.test(e.key)){e.preventDefault();act(e)}if(e.key==='Escape'&&S.sheet){S.sheet=null;render()}});
+$('ph').addEventListener('input',e=>{const t=e.target;if(t.id==='ad')S.adult=t.checked;else S.f[t.id]=t.value;if(t.id==='q'||t.id==='ad')render()});
+
+$('rel').innerHTML=[['First beta','warm',[['Google sign-in','One account per person, 18+'],['Four profile types','Others are drafts for now'],['Many pets','Each has its own profile'],['Local feed','Newest first, no algorithm'],['Posts and photos','Location data removed'],['Like, comment, follow','No direct messages'],['Nearby','People and pets by area'],['Map and list','Areas, never home pins'],['Location controls','Off by default'],['Search','Only finds visible profiles'],['Notifications','In-app, optional push'],['Report and block','On every post and profile'],['Moderation','Reviewed by a person'],['Staff console','Separate website and login'],['Basic metrics','No exact location'],['Delete account','14 days to undo']]],
+['Second release','teal',[['Pet shops','Business details checked'],['Vets','Registration checked'],['Caretakers','Contact checked, area only'],['Founding places','50, may rise once to 500'],['Animal feeders','Off until legal and welfare review']]],
+['Paid test','warm',[['Business tools','Tested first'],['Member extras','Around ₹79 a month is a placeholder'],['Always free','Community, safety and privacy']]]].map(([h,c,l])=>`<section class="${c}"><h3>${h}</h3><ul>${l.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul></section>`).join('');
+$('bars').innerHTML=[['Part-time moderation',25000],['Servers and tools',6000],['Per-member costs',4000],['Income if 5% pay ₹79, after tax and store fee',2845,1]].map(([l,v,i])=>`<div class="${i?'in':''}"><span>${l}</span><b>₹${v.toLocaleString('en-IN')}</b><i style="width:${v/250}%"></i></div>`).join('');
+
+/* 3D neighbourhood */
+let mode=0,upd=()=>{};
+function ctl(){
+ const n=+$('cnt').value;$('m0').setAttribute('aria-pressed',!mode);$('m1').setAttribute('aria-pressed',!!mode);$('grp').hidden=!!mode;
+ $('cntl').textContent=`Visible members in Willow Ward: ${n}`;
+ $('msg').textContent=mode?'A stranger checks the distance from three spots and draws three circles. They cross at one house. Hiding the number does not help if the list is still sorted by distance.':n<5?'Fewer than 5 people have been visible here for a week, so the area looks empty to everyone. Move the slider to 5.':`The area opens and shows “${n>9?'10+':'5+'} members”. Nobody can tell which house belongs to whom.`;
+ upd();
+}
+$('m0').onclick=()=>{mode=0;ctl()};$('m1').onclick=()=>{mode=1;ctl()};$('cnt').oninput=ctl;
+function world(){
+ const st=$('stage'),R=new THREE.WebGLRenderer({antialias:true,alpha:true});
+ st.innerHTML='';st.append(R.domElement);R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(34,1,.1,100);
+ sc.add(new THREE.HemisphereLight(0xffffff,0x9fb8a8,.62));
+ const sun=new THREE.DirectionalLight(0xfff1d6,.5);sun.position.set(7,12,5);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9});sc.add(sun);
+ const M=c=>new THREE.MeshLambertMaterial({color:c}),add=(g,m,x,y,z,p=sc)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+ const box=(a,b,c)=>new THREE.BoxGeometry(a,b,c);
+ add(box(11.2,.3,11.2),M(0x8fa7a3),0,-.35,0);
+ const wall=M(0xfffaf0),roofs=[M(0xd9694f),M(0x2f7f75),M(0xe0a04a)],leaf=M(0x4c8a60),wood=M(0x6e4526),door=M(0x6e4526);
+ const Z=[['Willow Ward',-2.7,-2.7],['Lake End',2.7,-2.7],['Station Side',-2.7,2.7],['Old Market',2.7,2.7]].map(([n,x,z])=>({n,x,z,m:add(box(5,.3,5),M(0xa8cf9f),x,-.1,z)}));
+ let target;
+ Z.forEach((a,q)=>[[-1.6,-1.5],[.1,-1.6],[1.7,-1.3],[-1.6,.4],[1.6,.6],[-.5,1.7]].forEach(([x,z],i)=>{const g=new THREE.Group();g.position.set(a.x+x,.05,a.z+z);g.rotation.y=(i%4)*Math.PI/2;sc.add(g);const h=.65+((i+q)%3)*.15;add(box(.9,h,.8),wall,0,h/2,0,g);const r=add(new THREE.ConeGeometry(.78,.5,4),roofs[(i+q)%3],0,h+.25,0,g);r.rotation.y=Math.PI/4;add(box(.2,.36,.04),door,0,.18,.41,g);if(q===0&&i===4)target={g,r,m:r.material,p:g.position.clone()}}));
+ [[-3.9,-1],[-1.4,-2.900],[-.6,-.6],[1.300,-3.300],[4.7,-.7],[3,-1.800],[-4.8,4.800],[-1.9,3.300],[1,4.800],[4.900,4.800],[3.100,2.900]].forEach(([x,z])=>{add(new THREE.CylinderGeometry(.06,.08,.4,6),wood,x,.25,z);add(new THREE.IcosahedronGeometry(.36,0),leaf,x,.7,z)});
+ const pond=add(new THREE.CylinderGeometry(.8,.8,.04,28),M(0x6fb9d6),2.600,.07,-2.500);pond.castShadow=false;
+ const dog=(x,z,c,r)=>{const g=new THREE.Group(),m=M(c);g.position.set(x,.05,z);g.rotation.y=r;g.scale.setScalar(1.25);sc.add(g);add(box(.5,.22,.2),m,0,.3,0,g);add(box(.2,.22,.2),m,.32,.46,0,g);add(box(.12,.1,.12),wall,.46,.42,0,g);add(box(.06,.18,.05),wood,.28,.46,.12,g);add(box(.06,.18,.05),wood,.28,.46,-.12,g);[[-.18,.07],[-.18,-.07],[.18,.07],[.18,-.07]].forEach(([a,b])=>add(box(.07,.2,.07),m,a,.1,b,g));const t=add(box(.05,.24,.05),m,-.27,.46,0,g);t.rotation.z=.5;return g};
+ const dogs=[dog(-2.900,-2.300,0xb98a55,.4),dog(-1.900,-2.100,0xf4efe6,2.600),dog(-3.300,-3.300,0x5a4636,-1)];
+ const probes=[[-5,1.600],[1.400,1.500],[1.800,-5]].map(([x,z])=>{const r=Math.hypot(target.p.x-x,target.p.z-z),pin=add(new THREE.ConeGeometry(.2,.7,12),M(0xb3372b),x,.75,z);pin.rotation.x=Math.PI;const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.055,8,90),new THREE.MeshBasicMaterial({color:0xb3372b}));ring.rotation.x=Math.PI/2;ring.position.set(x,1.35,z);sc.add(ring);return{pin,ring}});
+ const lab=t=>{const s=document.createElement('span');s.textContent=t;st.append(s);return s};
+ const labels=Z.map(a=>({e:lab(a.n),p:new THREE.Vector3(a.x,2.7,a.z)})),hit={e:lab('Home found'),p:target.p.clone().setY(2.3)};hit.e.className='hit';labels.push(hit);
+ const red=M(0xb3372b);let ang=.55,W=0,H=0,t0=0,raf=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function draw(now){
+  raf=0;const g=mode?(still?1:Math.min(1,(now-t0)/1500)):0;
+  probes.forEach((p,i)=>{const s=Math.min(1,Math.max(0,g*3-i));p.pin.visible=!!mode&&g*3>=i;p.ring.visible=s>0;p.ring.scale.setScalar(Math.max(.01,s))});
+  const f=!!mode&&g>=1;labels[0].e.style.display=f?'none':'';target.r.material=f?red:target.m;hit.e.style.display=f?'':'none';
+  const d=W/H<1.15?26:24;cam.position.set(Math.sin(ang)*d*.72,d*.66,Math.cos(ang)*d*.72);cam.lookAt(0,-.2,0);cam.updateMatrixWorld();R.render(sc,cam);
+  labels.forEach(l=>{const v=l.p.clone().project(cam);l.e.style.transform=`translate(${(v.x+1)*W/2}px,${(1-v.y)*H/2}px) translate(-50%,-50%)`});
+  if(mode&&g<1)ask();
+ }
+ const ask=()=>{raf=raf||requestAnimationFrame(draw)};
+ let pm=0;upd=()=>{const n=+$('cnt').value,on=!mode&&n>4;if(mode&&!pm)t0=performance.now();pm=mode;
+  Z.forEach((a,i)=>{const o=i===0?on:i===2&&!mode;a.m.material.color.set(o?0xf5c48a:0xa8cf9f);labels[i].e.textContent=a.n+(i===0&&on?(n>9?' · 10+':' · 5+'):i===2&&!mode?' · 5+':'')});dogs.forEach(d=>d.visible=on);ask()};
+ const ro=new ResizeObserver(()=>{W=st.clientWidth;H=st.clientHeight;R.setSize(W,H);cam.aspect=W/H;cam.updateProjectionMatrix();ask()});ro.observe(st);
+ let px=null;st.onpointerdown=e=>{px=e.clientX;st.setPointerCapture(e.pointerId)};st.onpointermove=e=>{if(px!==null){ang-=(e.clientX-px)*.008;px=e.clientX;ask()}};st.onpointerup=st.onpointercancel=()=>px=null;
+ st.onkeydown=e=>{const s={ArrowLeft:-.15,ArrowRight:.15}[e.key];if(s){e.preventDefault();ang+=s;ask()}};
+ upd();
+}
+const fail=()=>{upd=()=>{};$('stage').innerHTML='<p>3D is not available on this device. The text beside it explains the same rule.</p>'};
+const js=document.createElement('script');js.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';js.onload=()=>{try{world()}catch(e){console.error(e);fail()}};js.onerror=fail;document.body.append(js);
+
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,mode,n:$('cnt').value}));
+const start=d=>{if(d?.S)S={...fresh(),...d.S};if(d?.n)$('cnt').value=d.n;mode=d?.mode||0;render();ctl()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

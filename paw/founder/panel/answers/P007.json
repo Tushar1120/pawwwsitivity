@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A NO, I would arrange care ahead of any travel with the caretaker I already trust; B NO, I would call my regular vet directly. My price answers refer to A if I ever need to find a new cat sitter.",
+  "objection": "I would have to trust a new person in my home with both my cats.",
+  "would_change_my_mind": "A sitter personally recommended by my usual caretaker and confirmed for travel dates my usual caretaker cannot cover.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

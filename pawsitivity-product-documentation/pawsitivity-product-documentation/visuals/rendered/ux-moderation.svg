@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" width="1000" height="590" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Moderation, escalation and appeal</title><desc id="d">Blocking works at once and needs no review. Reports follow this path.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="590" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Moderation, escalation and appeal</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Blocking works at once and needs no review. Reports follow this path.</text>
+<rect x="40" y="115" width="150" height="74" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="136.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Member report</text>
+<text x="49" y="157.75" font-size="12.5" fill="#4E6260" text-anchor="start">Reporter stays private</text>
+<rect x="40" y="215" width="150" height="74" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="49" y="236.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Lawful order</text>
+<text x="49" y="257.75" font-size="12.5" fill="#4E6260" text-anchor="start">Checked by counsel</text>
+<rect x="230" y="160" width="150" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="239" y="181.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Case opened</text>
+<text x="239" y="202.75" font-size="12.5" fill="#4E6260" text-anchor="start">Evidence copied, legal</text>
+<text x="239" y="219.625" font-size="12.5" fill="#4E6260" text-anchor="start">clock set</text>
+<path d="M495.0 147 L575 202.0 L495.0 257 L415 202.0Z" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="495" y="207" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">Critical?</text>
+<rect x="620" y="115" width="150" height="74" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="629" y="136.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Alert on-call</text>
+<text x="629" y="157.75" font-size="12.5" fill="#4E6260" text-anchor="start">Hide first if needed</text>
+<rect x="810" y="160" width="150" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="819" y="181.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Trained reviewer</text>
+<text x="819" y="202.75" font-size="12.5" fill="#4E6260" text-anchor="start">Policy and context</text>
+<path d="M190 152 L210 152 L210 190 L228 190" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M190 252 L210 252 L210 214 L228 214" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M380 202 L413 202" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560 192 L590 192 L590 152 L618 152" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="579.094" y="134" width="25.8123" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="592" y="146" font-size="12.5" fill="#173B38" text-anchor="middle">Yes</text>
+<path d="M770 152 L790 152 L790 185 L808 185" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M495 257 L495 272 L790 272 L790 220 L808 220" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="580.191" y="264" width="119.618" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="640" y="276" font-size="12.5" fill="#173B38" text-anchor="middle">No, standard queue</text>
+<path d="M885.0 310 L960 362.0 L885.0 414 L810 362.0Z" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="885" y="358.5" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">Policy</text>
+<text x="885" y="375.5" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">broken?</text>
+<path d="M885 244 L885 308" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="810" y="450" width="150" height="62" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="819" y="471.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Close case</text>
+<text x="819" y="492.75" font-size="12.5" fill="#4E6260" text-anchor="start">Tell reporter</text>
+<path d="M885 414 L885 448" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="891.598" y="422" width="22.8041" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="903" y="434" font-size="12.5" fill="#173B38" text-anchor="middle">No</text>
+<rect x="610" y="325" width="160" height="74" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="619" y="346.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Act</text>
+<text x="619" y="367.75" font-size="12.5" fill="#4E6260" text-anchor="start">Hide, remove or restrict</text>
+<path d="M810 362 L772 362" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="778.094" y="343" width="25.8123" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="791" y="355" font-size="12.5" fill="#173B38" text-anchor="middle">Yes</text>
+<rect x="410" y="325" width="160" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="419" y="346.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Tell the author</text>
+<text x="419" y="367.75" font-size="12.5" fill="#4E6260" text-anchor="start">Reason and how to</text>
+<text x="419" y="384.625" font-size="12.5" fill="#4E6260" text-anchor="start">appeal</text>
+<path d="M610 362 L572 362" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M300.0 310 L375 362.0 L300.0 414 L225 362.0Z" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="300" y="367" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="middle">Appeal?</text>
+<path d="M410 362 L377 362" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="225" y="450" width="150" height="62" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="234" y="471.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Closed</text>
+<text x="234" y="492.75" font-size="12.5" fill="#4E6260" text-anchor="start">Record expires</text>
+<path d="M300 414 L300 448" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="306.598" y="422" width="22.8041" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="318" y="434" font-size="12.5" fill="#173B38" text-anchor="middle">No</text>
+<rect x="40" y="325" width="150" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="346.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Second reviewer</text>
+<text x="49" y="367.75" font-size="12.5" fill="#4E6260" text-anchor="start">Not the first one</text>
+<path d="M225 362 L192 362" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="195.094" y="343" width="25.8123" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="208" y="355" font-size="12.5" fill="#173B38" text-anchor="middle">Yes</text>
+<rect x="40" y="450" width="150" height="62" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="471.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Final outcome</text>
+<text x="49" y="492.75" font-size="12.5" fill="#4E6260" text-anchor="start">Upheld or restored</text>
+<path d="M115 399 L115 448" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="555" font-size="13.5" font-weight="700" fill="#8B4D13" text-anchor="start">Proposed deadlines: intimate imagery 2 h · lawful order 3 h · other critical 24 h · grievance reply 24 h, resolved within 7 days.</text></svg>

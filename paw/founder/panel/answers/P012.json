@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A NO — my relatives can usually look after my dog and I have no plans that call for boarding this month. B NO — I have no reason to book a clinic visit this month and would normally call the clinic myself, though my price answers are for B.",
+  "objection": "Why should I pay an extra fee to make an appointment I can arrange with a phone call?",
+  "would_change_my_mind": "If I needed a routine vet visit and the service could get me a suitable confirmed appointment when my own calls had failed, I could pay for that.",
+  "price_too_cheap": 5,
+  "price_cheap": 30,
+  "price_expensive": 100,
+  "price_too_expensive": 200
+}

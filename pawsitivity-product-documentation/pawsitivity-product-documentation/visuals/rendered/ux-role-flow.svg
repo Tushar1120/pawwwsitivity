@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Role-specific onboarding</title><desc id="d">Everyone shares sign-in, area and safety settings. Only public listings wait for staff review.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="560" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Role-specific onboarding</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Everyone shares sign-in, area and safety settings. Only public listings wait for staff review.</text>
+<rect x="40" y="245" width="130" height="80" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="266.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Google sign-in</text>
+<text x="49" y="287.75" font-size="12.5" fill="#4E6260" text-anchor="start">18+ and terms</text>
+<rect x="200" y="245" width="120" height="80" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="209" y="266.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Choose type</text>
+<text x="209" y="287.75" font-size="12.5" fill="#4E6260" text-anchor="start">One main profile</text>
+<path d="M170 285 L198 285" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 285 L338 285 L338 142 L358 142" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="105" width="112" height="74" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="416" y="145.262" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Pet parent</text>
+<rect x="492" y="105" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="501" y="126.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Your name</text>
+<text x="501" y="147.75" font-size="12.5" fill="#4E6260" text-anchor="start">Photo optional</text>
+<path d="M472 142 L490 142" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="638" y="105" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="647" y="126.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">First pet</text>
+<text x="647" y="147.75" font-size="12.5" fill="#4E6260" text-anchor="start">Can be skipped</text>
+<path d="M622 142 L636 142" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 285 L338 285 L338 250 L358 250" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="213" width="112" height="74" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="416" y="253.262" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Pet shop</text>
+<rect x="492" y="213" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="501" y="234.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Business</text>
+<text x="501" y="255.75" font-size="12.5" fill="#4E6260" text-anchor="start">Hours, contact</text>
+<path d="M472 250 L490 250" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="638" y="213" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="647" y="234.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Address</text>
+<text x="647" y="255.75" font-size="12.5" fill="#4E6260" text-anchor="start">Confirm right to</text>
+<text x="647" y="272.625" font-size="12.5" fill="#4E6260" text-anchor="start">show it</text>
+<path d="M622 250 L636 250" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 285 L338 285 L338 358 L358 358" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="321" width="112" height="74" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="416" y="361.262" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Vet</text>
+<rect x="492" y="321" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="501" y="342.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Clinic</text>
+<text x="501" y="363.75" font-size="12.5" fill="#4E6260" text-anchor="start">Services, hours</text>
+<path d="M472 358 L490 358" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="638" y="321" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="647" y="342.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Registration</text>
+<text x="647" y="363.75" font-size="12.5" fill="#4E6260" text-anchor="start">Private document</text>
+<path d="M622 358 L636 358" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 285 L338 285 L338 466 L358 466" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="429" width="112" height="74" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="416" y="469.262" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Caretaker</text>
+<rect x="492" y="429" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="501" y="450.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Services</text>
+<text x="501" y="471.75" font-size="12.5" fill="#4E6260" text-anchor="start">Species,</text>
+<text x="501" y="488.625" font-size="12.5" fill="#4E6260" text-anchor="start">experience</text>
+<path d="M472 466 L490 466" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="638" y="429" width="130" height="74" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="647" y="450.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Service area</text>
+<text x="647" y="471.75" font-size="12.5" fill="#4E6260" text-anchor="start">Home stays hidden</text>
+<path d="M622 466 L636 466" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="105" width="160" height="74" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="809" y="126.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Home feed</text>
+<text x="809" y="147.75" font-size="12.5" fill="#4E6260" text-anchor="start">Area, then visibility</text>
+<path d="M768 142 L798 142" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="245" width="160" height="110" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="809" y="266.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Staff review</text>
+<text x="809" y="287.75" font-size="12.5" fill="#4E6260" text-anchor="start">Approve, ask for</text>
+<text x="809" y="304.625" font-size="12.5" fill="#4E6260" text-anchor="start">changes, or reject with a</text>
+<text x="809" y="321.5" font-size="12.5" fill="#4E6260" text-anchor="start">reason</text>
+<path d="M768 250 L784 250 L784 300" fill="none" stroke="#176B61" stroke-width="2"/>
+<path d="M768 358 L784 358 L784 300" fill="none" stroke="#176B61" stroke-width="2"/>
+<path d="M768 466 L784 466 L784 300" fill="none" stroke="#176B61" stroke-width="2"/>
+<path d="M784 300 L798 300" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M880 355 L880 398" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="400" width="160" height="74" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="809" y="421.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Listing public</text>
+<text x="809" y="442.75" font-size="12.5" fill="#4E6260" text-anchor="start">Can be paused any time</text>
+<text x="800" y="498" font-size="12.5" fill="#4E6260" text-anchor="start">Rejected listings can be</text>
+<text x="800" y="514.875" font-size="12.5" fill="#4E6260" text-anchor="start">appealed.</text></svg>

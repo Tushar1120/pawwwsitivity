@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A NO, I don't expect to travel this month. B NO, I can ring my cat's regular vet for follow-ups and don't see what paying ₹99 adds, and my price answers are for B.",
+  "objection": "If the clinic changes the appointment or the fee is different from what I was quoted, what does the booking fee actually cover?",
+  "would_change_my_mind": "If I could reliably get an appointment with my usual vet when I couldn't arrange one directly.",
+  "price_too_cheap": 5,
+  "price_cheap": 20,
+  "price_expensive": 60,
+  "price_too_expensive": 100
+}

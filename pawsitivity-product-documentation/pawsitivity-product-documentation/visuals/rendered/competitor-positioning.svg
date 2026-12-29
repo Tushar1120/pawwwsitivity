@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Competitive positioning</title><desc id="d">Placement is analyst judgment from public product claims. It does not show usage, quality or market share.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="620" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Competitive positioning</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Placement is analyst judgment from public product claims. It does not show usage, quality or market share.</text>
+<rect x="120" y="110" width="840" height="440" rx="4" fill="#F7F5EF" stroke="#C9D2CF" stroke-width="1.4"/>
+<path d="M540 110 L540 550" fill="none" stroke="#B9C5C2" stroke-width="1.2" stroke-dasharray="6 5"/>
+<path d="M120 330 L960 330" fill="none" stroke="#B9C5C2" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="108" y="130" font-size="14" font-weight="700" fill="#173B38" text-anchor="end">Social</text>
+<text x="108" y="147" font-size="14" font-weight="700" fill="#173B38" text-anchor="end">first</text>
+<text x="108" y="522" font-size="14" font-weight="700" fill="#173B38" text-anchor="end">Services</text>
+<text x="108" y="539" font-size="14" font-weight="700" fill="#173B38" text-anchor="end">first</text>
+<text x="120" y="574" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Works anywhere</text>
+<text x="960" y="574" font-size="14" font-weight="700" fill="#173B38" text-anchor="end">Built around nearby</text>
+<rect x="150" y="140" width="140" height="36" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="220" y="161.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Instagram</text>
+<rect x="330" y="175" width="140" height="36" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="400" y="196.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">WhatsApp</text>
+<rect x="330" y="235" width="140" height="36" rx="10" fill="#F8E4E4" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="400" y="256.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Dogster (closed)</text>
+<rect x="560" y="190" width="140" height="36" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="630" y="211.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">PawDates</text>
+<rect x="790" y="215" width="140" height="36" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="860" y="236.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">SpotTail</text>
+<rect x="640" y="245" width="140" height="36" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="710" y="266.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">PetMets</text>
+<rect x="790" y="265" width="140" height="36" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="860" y="286.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">PawBond</text>
+<rect x="570" y="285" width="140" height="36" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="640" y="306.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">DogPack</text>
+<rect x="600" y="350" width="140" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="670" y="371.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Pawspert</text>
+<rect x="780" y="400" width="140" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="850" y="421.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">PetBacker</text>
+<rect x="630" y="455" width="140" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="700" y="476.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">ThePetNest</text>
+<rect x="150" y="470" width="140" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="220" y="491.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Supertails</text>
+<rect x="400" y="430" width="140" height="36" rx="10" fill="#F8E4E4" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="470" y="451.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Sploot</text>
+<rect x="790" y="500" width="140" height="36" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="860" y="521.15" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Google Maps</text>
+<rect x="720" y="130" width="210" height="50" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="825" y="158.375" font-size="15" font-weight="700" fill="#173B38" text-anchor="middle">Pawsitivity (intended)</text>
+<rect x="120" y="586" width="16" height="16" rx="3" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="142" y="599" font-size="13" fill="#4E6260" text-anchor="start">Everyday substitute</text>
+<rect x="290.785" y="586" width="16" height="16" rx="3" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="312.785" y="599" font-size="13" fill="#4E6260" text-anchor="start">Pet social app</text>
+<rect x="425.633" y="586" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="447.633" y="599" font-size="13" fill="#4E6260" text-anchor="start">Pet services</text>
+<rect x="549.301" y="586" width="16" height="16" rx="3" fill="#F8E4E4" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="571.301" y="599" font-size="13" fill="#4E6260" text-anchor="start">Moved away from community</text>
+<rect x="778.372" y="586" width="16" height="16" rx="3" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="800.372" y="599" font-size="13" fill="#4E6260" text-anchor="start">Proposed</text></svg>

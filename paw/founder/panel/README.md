@@ -1,0 +1,9 @@
+# Synthetic exploratory buyer panel
+
+**All records in this directory, including every P001–P020 card, brief, answer and result, are synthetic simulations.** No participant is a real respondent, no interview or transaction occurred, and names and circumstances are fictional. Each response is retained verbatim in its own answer JSON. The consumer-stage moderator will count choices using the original panel script, with a separate A/B interpretation in the stage memo.
+
+- 20 buyer cards, reproducible seed 7, drawn from the illustrative profile in [customer.json](../customer.json).
+- One shared pitch ([pitch.md](../pitch.md)) offers both hypotheses at the illustrative ₹99 fee per **completed coordination booking**, with provider charges separate. Each buyer assesses A and B independently for that buyer's normal coming month; the original `buys` flag covers either option. The price answers refer to the option each buyer identifies in the reason, so pooling them across services would confound interpretation.
+- The original panel script displays a dollar sign for income. All income numbers and all fee answers are in INR. No currency conversion is intended. Income is annual personal income, not household wealth or measured local demographics.
+- Codex concurrency permits three independent buyer agents plus the moderator, so quick mode runs in seven waves of three or fewer, each agent seeing only its own generated brief.
+- Equal city/income quotas and behavior shares are analytical design choices for diversity. The deck is small and unrepresentative, one shared pitch with two alternatives can introduce framing and comparison effects, and all experiences and price answers are fictional. Counts do not validate demand, market share, transaction frequency, price acceptance or real differences between the cities.

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Account deletion timeline</title><desc id="d">Works in the app and on a public web page. Times are provisional targets.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="430" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Account deletion timeline</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Works in the app and on a public web page. Times are provisional targets.</text>
+<path d="M60 250 L945 250" fill="none" stroke="#176B61" stroke-width="3" marker-end="url(#a)"/>
+<rect x="40" y="108" width="200" height="104" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="129.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Request confirmed</text>
+<text x="49" y="150.75" font-size="12.5" fill="#4E6260" text-anchor="start">Re-check with Google.</text>
+<text x="49" y="167.625" font-size="12.5" fill="#4E6260" text-anchor="start">Consequences shown.</text>
+<circle cx="140" cy="250" r="8" fill="#176B61" stroke="none" stroke-width="1.4"/>
+<text x="140" y="280" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Day 0</text>
+<rect x="265" y="108" width="210" height="104" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="274" y="129.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Hidden</text>
+<text x="274" y="150.75" font-size="12.5" fill="#4E6260" text-anchor="start">Profile, pets, posts and listing</text>
+<text x="274" y="167.625" font-size="12.5" fill="#4E6260" text-anchor="start">vanish. Sessions end.</text>
+<circle cx="370" cy="250" r="8" fill="#176B61" stroke="none" stroke-width="1.4"/>
+<text x="370" y="280" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Within 60 seconds</text>
+<rect x="500" y="108" width="210" height="104" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="509" y="129.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Can change mind</text>
+<text x="509" y="150.75" font-size="12.5" fill="#4E6260" text-anchor="start">Sign in to cancel. Founding grant</text>
+<text x="509" y="167.625" font-size="12.5" fill="#4E6260" text-anchor="start">comes back too.</text>
+<circle cx="605" cy="250" r="8" fill="#176B61" stroke="none" stroke-width="1.4"/>
+<text x="605" y="280" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">Days 1–14</text>
+<rect x="735" y="108" width="225" height="104" rx="10" fill="#F8E4E4" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="744" y="129.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Erased</text>
+<text x="744" y="150.75" font-size="12.5" fill="#4E6260" text-anchor="start">Records and photos purged within</text>
+<text x="744" y="167.625" font-size="12.5" fill="#4E6260" text-anchor="start">30 days of day 14.</text>
+<circle cx="847.5" cy="250" r="8" fill="#176B61" stroke="none" stroke-width="1.4"/>
+<text x="847.5" y="280" font-size="14" font-weight="700" fill="#173B38" text-anchor="middle">By day 44</text>
+<rect x="40" y="310" width="445" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="331.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Backups</text>
+<text x="49" y="352.75" font-size="12.5" fill="#4E6260" text-anchor="start">Expire within 90 days. If one is restored, the deletion list is replayed</text>
+<text x="49" y="369.625" font-size="12.5" fill="#4E6260" text-anchor="start">before traffic opens.</text>
+<rect x="515" y="310" width="445" height="84" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="524" y="331.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">What may remain, locked</text>
+<text x="524" y="352.75" font-size="12.5" fill="#4E6260" text-anchor="start">Case evidence, audit entries and the used founding number, each with its</text>
+<text x="524" y="369.625" font-size="12.5" fill="#4E6260" text-anchor="start">own expiry.</text></svg>

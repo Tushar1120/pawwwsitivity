@@ -1,0 +1,26 @@
+sequenceDiagram
+  autonumber
+  actor M as Member
+  participant A as App
+  participant G as Google
+  participant S as Server
+  participant D as Database
+  M->>A: Confirms 18+, taps Continue with Google
+  A->>S: Ask for one-time nonce
+  S-->>A: Nonce, expires in 5 minutes
+  A->>G: Start sign-in with nonce
+  G-->>A: Signed ID token
+  A->>S: ID token
+  Note over S: Check signature, issuer, audience, expiry, nonce
+  alt Token invalid or reused
+    S-->>A: Refused, nothing created
+  else Valid
+    S->>D: Find or create account by issuer and subject
+    D-->>S: Account and state
+    alt Suspended
+      S-->>A: Limited session for appeal and data rights
+    else Active or onboarding
+      S-->>A: Access 15 min, rotating refresh 30 days
+      A-->>M: Home, or the step left unfinished
+    end
+  end

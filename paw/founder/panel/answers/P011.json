@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "A YES because I travel home regularly and haven't built up a circle of trusted local dog carers yet, so I would pay ₹99 for help arranging care if the provider and terms suit me. B NO because I prefer calling a clinic directly, and all four prices are for A.",
+  "objection": "If something goes wrong while I'm away, who is responsible for sorting it out, and who gets access to my contact and dog details?",
+  "would_change_my_mind": "I would decline if I couldn't reach a responsible person by phone when there was a problem with the booking.",
+  "price_too_cheap": 20,
+  "price_cheap": 75,
+  "price_expensive": 200,
+  "price_too_expensive": 400
+}

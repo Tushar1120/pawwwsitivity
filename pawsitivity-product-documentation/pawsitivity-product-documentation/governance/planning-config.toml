@@ -1,0 +1,17 @@
+# Local documentation settings (not BMAD runtime installation).
+[project]
+name = "Pawsitivity"
+initiative = "Pet-parent-first local community"
+output_folder = "product-documentation"
+language = "English"
+mode = "headless"
+status = "provisional"
+version = "1.0"
+
+[workflows]
+method = "7.3.0"
+core_tools = "7.3.0"
+toolsmith = "7.3.0"
+runtime = "manual template adaptation; uv unavailable"
+source_priority = ["current founder directive", "AGENTS.md research guardrails", "prior research"]
+review_lenses = ["adversarial", "edge cases", "verification gaps", "structure"]

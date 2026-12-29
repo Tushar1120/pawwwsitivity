@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Subscription lifecycle</title><desc id="d">Paid plans are switched off until M3. Free core is where every path ends.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="500" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Subscription lifecycle</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Paid plans are switched off until M3. Free core is where every path ends.</text>
+<rect x="40" y="120" width="190" height="90" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="49" y="143.45" font-size="17" font-weight="700" fill="#173B38" text-anchor="start">Free core</text>
+<text x="49" y="165.875" font-size="12.5" fill="#4E6260" text-anchor="start">Feed, nearby, all safety tools</text>
+<rect x="290" y="120" width="170" height="90" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="299" y="141.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Pending</text>
+<text x="299" y="162.75" font-size="12.5" fill="#4E6260" text-anchor="start">Store confirms payment</text>
+<rect x="520" y="120" width="190" height="90" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="529" y="143.45" font-size="17" font-weight="700" fill="#173B38" text-anchor="start">Paid active</text>
+<text x="529" y="165.875" font-size="12.5" fill="#4E6260" text-anchor="start">Extras switched on</text>
+<rect x="780" y="105" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="789" y="126.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Grace period</text>
+<text x="789" y="147.75" font-size="12.5" fill="#4E6260" text-anchor="start">Renewal failed</text>
+<rect x="780" y="195" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="789" y="216.325" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Cancelled</text>
+<text x="789" y="237.75" font-size="12.5" fill="#4E6260" text-anchor="start">Active to period end</text>
+<path d="M230 150 L288 150" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="235.467" y="131" width="47.067" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="259" y="143" font-size="12.5" fill="#173B38" text-anchor="middle">choose</text>
+<path d="M290 185 L232 185" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="245.016" y="190" width="29.968" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="260" y="202" font-size="12.5" fill="#173B38" text-anchor="middle">fails</text>
+<path d="M460 165 L518 165" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="472.549" y="146" width="30.9023" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="488" y="158" font-size="12.5" fill="#173B38" text-anchor="middle">paid</text>
+<path d="M710 145 L778 130" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)" marker-start="url(#s)"/>
+<path d="M710 185 L778 220" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M870 259 L870 300 L135 300 L135 212" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M960 137 L976 137 L976 300 L870 300" fill="none" stroke="#176B61" stroke-width="2"/>
+<rect x="220.451" y="292" width="309.097" height="16" rx="2" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="375" y="304" font-size="12.5" fill="#173B38" text-anchor="middle">period ends, not renewed, refunded or charged back</text>
+<path d="M615 210 L615 300" fill="none" stroke="#176B61" stroke-width="2"/>
+<rect x="40" y="345" width="440" height="96" rx="10" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="49" y="367.6" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Founding grant: a separate record</text>
+<text x="49" y="390.9" font-size="14" fill="#FFFFFF" text-anchor="start">Not a subscription. It has no renewal and no price, so billing</text>
+<text x="49" y="409.8" font-size="14" fill="#FFFFFF" text-anchor="start">events cannot remove it.</text>
+<rect x="520" y="345" width="440" height="96" rx="10" fill="#F7F5EF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="529" y="367.6" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">What a member can use</text>
+<text x="529" y="390.9" font-size="14" fill="#4E6260" text-anchor="start">Free core + valid founding grant + active paid plan. The server</text>
+<text x="529" y="409.8" font-size="14" fill="#4E6260" text-anchor="start">works this out on each request.</text>
+<text x="40" y="475" font-size="13.5" fill="#4E6260" text-anchor="start">Deleting the account does not cancel a store subscription. The app says so and links to the store page.</text></svg>

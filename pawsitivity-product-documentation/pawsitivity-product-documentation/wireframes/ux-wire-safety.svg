@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1268 770" width="1268" height="770" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Control, founding status, report and leave</title><desc id="d">Benefit names and numbers are placeholders until the founder approves terms.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1268" height="770" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Control, founding status, report and leave</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Benefit names and numbers are placeholders until the founder approves terms.</text>
+<rect x="34" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="40" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="56" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="278" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="280" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M64 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="76" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Location</text>
+<path d="M40 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M40 610 L316 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(74.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<path transform="translate(143.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(212.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<rect x="259.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(281.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="281.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">You</text>
+<text x="40" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-08  Location and visibility</text>
+<text x="40" y="713" font-size="12" fill="#4E6260" text-anchor="start">Denied permission never blocks the app.</text>
+<rect x="52" y="176" width="252" height="70" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<text x="66" y="202" font-size="13" fill="#4E6260" text-anchor="start">Browsing area</text>
+<text x="66" y="226" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<text x="290" y="220" font-size="13.5" font-weight="700" fill="#176B61" text-anchor="end">Change</text>
+<rect x="52" y="256" width="252" height="106" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<text x="66" y="284" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Let neighbors find me</text>
+<rect x="252" y="268" width="38" height="22" rx="11" fill="#176B61" stroke="none" stroke-width="0"/>
+<circle cx="279" cy="279" r="8" fill="#FFFFFF" stroke="none" stroke-width="1.4"/>
+<text x="66" y="308" font-size="12.5" fill="#4E6260" text-anchor="start">They see your name, pets and &quot;Willow</text>
+<text x="66" y="324.875" font-size="12.5" fill="#4E6260" text-anchor="start">Ward&quot; after 7 days here. We ask again</text>
+<text x="66" y="341.75" font-size="12.5" fill="#4E6260" text-anchor="start">in 90 days.</text>
+<rect x="52" y="372" width="252" height="86" rx="12" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="1.4"/>
+<text x="66" y="398" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Phone location is off</text>
+<text x="66" y="420" font-size="12.5" fill="#173B38" text-anchor="start">That is fine. You chose this area by</text>
+<text x="66" y="436.875" font-size="12.5" fill="#173B38" text-anchor="start">hand.</text>
+<rect x="52" y="472" width="252" height="44" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="178" y="499" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Hide me now</text>
+<text x="56" y="538" font-size="12.5" fill="#4E6260" text-anchor="start">Hiding takes effect within a minute for</text>
+<text x="56" y="554.875" font-size="12.5" fill="#4E6260" text-anchor="start">new views.</text>
+<rect x="338" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="344" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="360" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="582" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="584" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M368 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="380" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Founding member</text>
+<path d="M344 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M344 610 L620 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(378.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<path transform="translate(447.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="447.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(516.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<rect x="563.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(585.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">You</text>
+<text x="344" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-26  Founding status</text>
+<text x="344" y="713" font-size="12" fill="#4E6260" text-anchor="start">No countdown, no pressure.</text>
+<rect x="356" y="176" width="252" height="112" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="372" y="208" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Founding member</text>
+<text x="372" y="234" font-size="13" fill="#FFFFFF" text-anchor="start">Number 27 · terms version 1</text>
+<text x="372" y="266" font-size="14" font-weight="700" fill="#F7DEC0" text-anchor="start">Active</text>
+<text x="360" y="316" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">What you have</text>
+<path transform="translate(370 338)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="386" y="343" font-size="12.5" fill="#173B38" text-anchor="start">Listed extras, free for life of service</text>
+<path transform="translate(370 366)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="386" y="371" font-size="12.5" fill="#173B38" text-anchor="start">[Benefit list to be approved]</text>
+<path transform="translate(370 394)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="386" y="399" font-size="12.5" fill="#173B38" text-anchor="start">Community stays free for everyone</text>
+<text x="360" y="438" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">What it does not include</text>
+<text x="360" y="460" font-size="12.5" fill="#4E6260" text-anchor="start">Extras added later, unless we say so. It</text>
+<text x="360" y="476.875" font-size="12.5" fill="#4E6260" text-anchor="start">cannot be sold or moved to another</text>
+<text x="360" y="493.75" font-size="12.5" fill="#4E6260" text-anchor="start">account.</text>
+<rect x="356" y="528" width="252" height="44" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="482" y="555" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Read the full terms</text>
+<rect x="642" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="648" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="664" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="886" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="888" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M672 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="684" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Report this post</text>
+<text x="648" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-29  Report</text>
+<text x="648" y="713" font-size="12" fill="#4E6260" text-anchor="start">Reason first. Blocking is offered here too.</text>
+<rect x="660" y="174" width="252" height="32" rx="8" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<circle cx="678" cy="190" r="7" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="694" y="195" font-size="12" font-weight="700" fill="#173B38" text-anchor="start">Shows where someone lives</text>
+<rect x="660" y="211" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="227" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="232" font-size="12" fill="#173B38" text-anchor="start">Sexual images without consent</text>
+<rect x="660" y="248" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="264" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="269" font-size="12" fill="#173B38" text-anchor="start">Child at risk or under 18</text>
+<rect x="660" y="285" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="301" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="306" font-size="12" fill="#173B38" text-anchor="start">Harassment, or a blocked person back</text>
+<rect x="660" y="322" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="338" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="343" font-size="12" fill="#173B38" text-anchor="start">Animal cruelty</text>
+<rect x="660" y="359" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="375" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="380" font-size="12" fill="#173B38" text-anchor="start">Selling or breeding animals</text>
+<rect x="660" y="396" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="412" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="417" font-size="12" fill="#173B38" text-anchor="start">Scam or fake profile</text>
+<rect x="660" y="433" width="252" height="32" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<circle cx="678" cy="449" r="7" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="694" y="454" font-size="12" fill="#173B38" text-anchor="start">Something else</text>
+<rect x="660" y="480" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="688" y="495" font-size="13.5" fill="#173B38" text-anchor="start">Also block this person</text>
+<text x="664" y="522" font-size="12.5" fill="#4E6260" text-anchor="start">They are not told who reported. This is</text>
+<text x="664" y="538.875" font-size="12.5" fill="#4E6260" text-anchor="start">not an emergency service.</text>
+<rect x="660" y="556" width="252" height="44" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="786" y="583" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Send report</text>
+<rect x="946" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="952" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="968" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="1190" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="1192" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M976 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="988" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Delete account</text>
+<text x="952" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-33  Delete account</text>
+<text x="952" y="713" font-size="12" fill="#4E6260" text-anchor="start">Effects and the 14-day window are stated.</text>
+<path transform="translate(976 188)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994" y="192" font-size="13" fill="#173B38" text-anchor="start">Your profile, pets and posts</text>
+<text x="994" y="209.55" font-size="13" fill="#173B38" text-anchor="start">disappear within a minute.</text>
+<path transform="translate(976 235.1)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994" y="239.1" font-size="13" fill="#173B38" text-anchor="start">You have 14 days to change your</text>
+<text x="994" y="256.65" font-size="13" fill="#173B38" text-anchor="start">mind. Sign in to cancel.</text>
+<path transform="translate(976 282.2)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994" y="286.2" font-size="13" fill="#173B38" text-anchor="start">After that, we erase your data</text>
+<text x="994" y="303.75" font-size="13" fill="#173B38" text-anchor="start">within 30 days.</text>
+<path transform="translate(976 329.3)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994" y="333.3" font-size="13" fill="#173B38" text-anchor="start">A few safety or legal records may be</text>
+<text x="994" y="350.85" font-size="13" fill="#173B38" text-anchor="start">kept, locked, for a set time.</text>
+<path transform="translate(976 376.4)" d="M-6 0L-2 4L6-5" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994" y="380.4" font-size="13" fill="#173B38" text-anchor="start">Paid plans bought in an app store</text>
+<text x="994" y="397.95" font-size="13" fill="#173B38" text-anchor="start">must be cancelled there.</text>
+<rect x="964" y="470" width="252" height="50" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="976" y="491" font-size="12.5" fill="#A32232" text-anchor="start">After 14 days a founding place cannot</text>
+<text x="976" y="507.875" font-size="12.5" fill="#A32232" text-anchor="start">return.</text>
+<rect x="964" y="534" width="252" height="44" rx="8" fill="#A32232" stroke="#A32232" stroke-width="1.4"/>
+<text x="1090" y="561" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Confirm with Google</text>
+<rect x="964" y="588" width="252" height="44" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="1090" y="615" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Keep my account</text></svg>

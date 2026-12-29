@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Information architecture</title><desc id="d">Four tabs. Safety and privacy are never more than two taps from You.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="620" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Information architecture</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Four tabs. Safety and privacy are never more than two taps from You.</text>
+<rect x="400" y="100" width="200" height="46" rx="10" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="500" y="126.6" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Signed-in app</text>
+<path d="M500 146 L500 168 L145 168" fill="none" stroke="#176B61" stroke-width="2"/>
+<path d="M500 168 L855 168" fill="none" stroke="#176B61" stroke-width="2"/>
+<path d="M144 168 L144 188" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="190" width="209" height="46" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="144.5" y="216.825" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">Home</text>
+<rect x="40" y="250" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="269.625" font-size="12.5" fill="#4E6260" text-anchor="start">Local feed · SC-09</text>
+<rect x="40" y="292" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="311.625" font-size="12.5" fill="#4E6260" text-anchor="start">Following view</text>
+<rect x="40" y="334" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="353.625" font-size="12.5" fill="#4E6260" text-anchor="start">Create post · SC-10</text>
+<rect x="40" y="376" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="49" y="395.625" font-size="12.5" fill="#4E6260" text-anchor="start">Post and comments · SC-11, 12</text>
+<path d="M381 168 L381 188" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="277" y="190" width="209" height="46" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="381.5" y="216.825" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">Nearby</text>
+<rect x="277" y="250" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="286" y="269.625" font-size="12.5" fill="#4E6260" text-anchor="start">List · SC-13</text>
+<rect x="277" y="292" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="286" y="311.625" font-size="12.5" fill="#4E6260" text-anchor="start">Map · SC-14</text>
+<rect x="277" y="334" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="286" y="353.625" font-size="12.5" fill="#4E6260" text-anchor="start">Search and filter · SC-15</text>
+<rect x="277" y="376" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="286" y="395.625" font-size="12.5" fill="#4E6260" text-anchor="start">Person, pet, provider · SC-16–18</text>
+<path d="M618 168 L618 188" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="514" y="190" width="209" height="46" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="618.5" y="216.825" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">Activity</text>
+<rect x="514" y="250" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="523" y="269.625" font-size="12.5" fill="#4E6260" text-anchor="start">Replies and follows · SC-24</text>
+<rect x="514" y="292" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="523" y="311.625" font-size="12.5" fill="#4E6260" text-anchor="start">Review outcomes</text>
+<rect x="514" y="334" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="523" y="353.625" font-size="12.5" fill="#4E6260" text-anchor="start">Safety notices</text>
+<path d="M855 168 L855 188" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="751" y="190" width="209" height="46" rx="10" fill="#DDEEEA" stroke="#176B61" stroke-width="1.4"/>
+<text x="855.5" y="216.825" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">You</text>
+<rect x="751" y="250" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="760" y="269.625" font-size="12.5" fill="#4E6260" text-anchor="start">Pets · SC-05, 06</text>
+<rect x="751" y="292" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="760" y="311.625" font-size="12.5" fill="#4E6260" text-anchor="start">Location and visibility · SC-08</text>
+<rect x="751" y="334" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="760" y="353.625" font-size="12.5" fill="#4E6260" text-anchor="start">Safety · SC-31</text>
+<rect x="751" y="376" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="760" y="395.625" font-size="12.5" fill="#4E6260" text-anchor="start">Account and data · SC-32, 33</text>
+<rect x="751" y="418" width="209" height="36" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="760" y="437.625" font-size="12.5" fill="#4E6260" text-anchor="start">Notifications · SC-40</text>
+<rect x="40" y="480" width="300" height="110" rx="10" fill="#F7F5EF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="504.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Before sign-in</text>
+<text x="52" y="526.8" font-size="13" fill="#4E6260" text-anchor="start">Welcome SC-01 → Google SC-02 → role SC-03 →</text>
+<text x="52" y="544.35" font-size="13" fill="#4E6260" text-anchor="start">profile SC-04 → area SC-07</text>
+<rect x="356" y="480" width="300" height="110" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="368" y="504.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Appears only when relevant</text>
+<text x="368" y="526.8" font-size="13" fill="#4E6260" text-anchor="start">My listing SC-19–22 · Founding status SC-26 ·</text>
+<text x="368" y="544.35" font-size="13" fill="#4E6260" text-anchor="start">Plans SC-27, 28 (off) · Feeder SC-23 (off)</text>
+<rect x="672" y="480" width="288" height="110" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="684" y="504.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Separate staff console</text>
+<text x="684" y="526.8" font-size="13" fill="#4E6260" text-anchor="start">Sign-in SC-34 · queue and case SC-35, 36 ·</text>
+<text x="684" y="544.35" font-size="13" fill="#4E6260" text-anchor="start">verification SC-37 · audit SC-38, 39</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Delivery roadmap by gate</title><desc id="d">Order is fixed by evidence. No dates are given because team size and budget are undecided.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="600" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Delivery roadmap by gate</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Order is fixed by evidence. No dates are given because team size and budget are undecided.</text>
+<rect x="40" y="110" width="200" height="130" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="52" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">M0 Learn</text>
+<text x="52" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Interviews in both cities.</text>
+<text x="52" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">Clickable prototype. Choose</text>
+<text x="52" y="191.9" font-size="13" fill="#4E6260" text-anchor="start">one cluster.</text>
+<path d="M240 175 L278 175" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="280" y="110" width="200" height="130" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="292" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">M1 Closed social beta</text>
+<text x="292" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Invited parents in one</text>
+<text x="292" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">cluster. Feed, pets, nearby,</text>
+<text x="292" y="191.9" font-size="13" fill="#4E6260" text-anchor="start">safety.</text>
+<path d="M480 175 L518 175" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="520" y="110" width="200" height="130" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="532" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">M2 Directory +</text>
+<text x="532" y="153.5" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">founders</text>
+<text x="532" y="175.55" font-size="13" fill="#4E6260" text-anchor="start">Reviewed shops, vets,</text>
+<text x="532" y="193.1" font-size="13" fill="#4E6260" text-anchor="start">caretakers. Founding offer</text>
+<text x="532" y="210.65" font-size="13" fill="#4E6260" text-anchor="start">opens.</text>
+<path d="M720 175 L758 175" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="760" y="110" width="200" height="130" rx="10" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="772" y="134.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">M3 Paid test</text>
+<text x="772" y="156.8" font-size="13" fill="#4E6260" text-anchor="start">Optional extras for members</text>
+<text x="772" y="174.35" font-size="13" fill="#4E6260" text-anchor="start">or businesses.</text>
+<path d="M260 262 l26 26 l-26 26 l-26 -26z" fill="#176B61"/>
+<text x="260" y="293" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">G1</text>
+<path d="M260 262 L260 190" fill="none" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="260" y="336" font-size="13" fill="#4E6260" text-anchor="middle">Problem is real and repeated;</text>
+<text x="260" y="353.55" font-size="13" fill="#4E6260" text-anchor="middle">people will share an area</text>
+<path d="M500 262 l26 26 l-26 26 l-26 -26z" fill="#176B61"/>
+<text x="500" y="293" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">G2</text>
+<path d="M500 262 L500 190" fill="none" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="500" y="336" font-size="13" fill="#4E6260" text-anchor="middle">Members return, feed is useful,</text>
+<text x="500" y="353.55" font-size="13" fill="#4E6260" text-anchor="middle">reports handled on time</text>
+<path d="M740 262 l26 26 l-26 26 l-26 -26z" fill="#176B61"/>
+<text x="740" y="293" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">G3</text>
+<path d="M740 262 L740 190" fill="none" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="740" y="336" font-size="13" fill="#4E6260" text-anchor="middle">Retained use, honest listings,</text>
+<text x="740" y="353.55" font-size="13" fill="#4E6260" text-anchor="middle">terms reviewed</text>
+<rect x="40" y="410" width="920" height="66" rx="10" fill="#F7F5EF" stroke="#8B4D13" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="56" y="436" font-size="15" font-weight="700" fill="#8B4D13" text-anchor="start">G4  Feeder discovery</text>
+<text x="56" y="460" font-size="14" fill="#4E6260" text-anchor="start">Separate track. Opens only after legal advice and welfare-partner review, whatever the milestone.</text>
+<rect x="40" y="492" width="920" height="80" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="52" y="516.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">At every gate the founder can also stop or pivot</text>
+<text x="52" y="538.8" font-size="13" fill="#4E6260" text-anchor="start">If people do not return, do not add categories or a paywall. Re-test the care-service idea from the December board review instead.</text></svg>

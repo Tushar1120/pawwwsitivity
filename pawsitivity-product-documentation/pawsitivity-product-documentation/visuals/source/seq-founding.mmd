@@ -1,0 +1,19 @@
+sequenceDiagram
+  autonumber
+  actor X as Member X
+  actor Y as Member Y
+  participant S as Server
+  participant D as Database
+  Note over D: One place left of the approved cap
+  X->>S: Accept terms and claim, key X1
+  Y->>S: Accept terms and claim, key Y1
+  S->>D: X: begin, lock offer row
+  S->>D: Y: begin, waits for lock
+  Note over D: X: eligible, no earlier grant, count below cap
+  D-->>S: X: grant saved with last number, commit
+  S-->>X: Granted
+  Note over D: Y: lock obtained, count equals cap
+  D-->>S: Y: no grant, commit outcome
+  S-->>Y: Cap reached, free core continues
+  X->>S: Retry with key X1 after lost reply
+  S-->>X: Same grant, nothing new consumed

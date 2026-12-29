@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Privacy data flow and trust boundaries</title><desc id="d">Solid arrows carry data. Red text marks data that must never cross a line.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1000" height="700" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Privacy data flow and trust boundaries</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Solid arrows carry data. Red text marks data that must never cross a line.</text>
+<rect x="40" y="105" width="270" height="480" rx="10" fill="#F7F5EF" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="56" y="130" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">A  Member device</text>
+<rect x="56" y="146" width="238" height="84" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="68" y="170.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">GPS fix</text>
+<text x="68" y="192.8" font-size="13" fill="#4E6260" text-anchor="start">Used once on the phone to suggest</text>
+<text x="68" y="210.35" font-size="13" fill="#4E6260" text-anchor="start">an area, then dropped</text>
+<rect x="56" y="262" width="238" height="66" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="68" y="286.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Area chosen</text>
+<text x="68" y="308.8" font-size="13" fill="#4E6260" text-anchor="start">Example: Willow Ward</text>
+<rect x="56" y="360" width="238" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="68" y="384.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Photo</text>
+<text x="68" y="406.8" font-size="13" fill="#4E6260" text-anchor="start">Location data is removed here first,</text>
+<text x="68" y="424.35" font-size="13" fill="#4E6260" text-anchor="start">before upload</text>
+<rect x="56" y="476" width="238" height="84" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="68" y="500.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Consent switches</text>
+<text x="68" y="522.8" font-size="13" fill="#4E6260" text-anchor="start">Nearby on or off; feeder; analytics</text>
+<path d="M175 230 L175 260" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="350" y="105" width="370" height="480" rx="10" fill="#F7F5EF" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="366" y="130" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">B  Pawsitivity servers</text>
+<rect x="366" y="146" width="338" height="66" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="170.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Policy layer</text>
+<text x="378" y="192.8" font-size="13" fill="#4E6260" text-anchor="start">Consent, block, status, group size</text>
+<rect x="366" y="232" width="338" height="66" rx="10" fill="#DDEEEA" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="256.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Core records</text>
+<text x="378" y="278.8" font-size="13" fill="#4E6260" text-anchor="start">Account, pets, posts, area name</text>
+<rect x="366" y="360" width="338" height="66" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="378" y="384.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Image cleaning</text>
+<text x="378" y="406.8" font-size="13" fill="#4E6260" text-anchor="start">Removes metadata again, makes safe copies</text>
+<rect x="366" y="476" width="162" height="92" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="378" y="500.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Evidence vault</text>
+<text x="378" y="522.8" font-size="13" fill="#4E6260" text-anchor="start">Vet papers, case files</text>
+<rect x="542" y="476" width="162" height="92" rx="10" fill="#ECEEEB" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="554" y="500.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Consent and audit</text>
+<text x="554" y="519.5" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">log</text>
+<text x="554" y="541.55" font-size="13" fill="#4E6260" text-anchor="start">Who, what, when</text>
+<path d="M294 295 L364 190" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M294 402 L364 396" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M294 530 L330 530 L330 578 L623 578 L623 570" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M535 212 L535 230" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M535 360 L535 300" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="760" y="105" width="200" height="343" rx="10" fill="#F7F5EF" stroke="#176B61" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="776" y="130" font-size="16" font-weight="700" fill="#173B38" text-anchor="start">C  Outside</text>
+<rect x="760" y="458" width="200" height="127" rx="10" fill="#F7F5EF" stroke="#8B4D13" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="776" y="146" width="168" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="788" y="170.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Other members</text>
+<text x="788" y="192.8" font-size="13" fill="#4E6260" text-anchor="start">See area name and</text>
+<text x="788" y="210.35" font-size="13" fill="#4E6260" text-anchor="start">allowed profile</text>
+<rect x="776" y="250" width="168" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="788" y="274.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Map and push</text>
+<text x="788" y="293.5" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">vendors</text>
+<text x="788" y="315.55" font-size="13" fill="#4E6260" text-anchor="start">No member location</text>
+<rect x="776" y="354" width="168" height="84" rx="10" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="788" y="378.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">Analytics view</text>
+<text x="788" y="400.8" font-size="13" fill="#4E6260" text-anchor="start">Counts of 10 or more</text>
+<text x="788" y="418.35" font-size="13" fill="#4E6260" text-anchor="start">only</text>
+<rect x="776" y="476" width="168" height="92" rx="10" fill="#F7DEC0" stroke="#8B4D13" stroke-width="1.4"/>
+<text x="788" y="500.75" font-size="15" font-weight="700" fill="#173B38" text-anchor="start">D Staff only</text>
+<text x="788" y="522.8" font-size="13" fill="#4E6260" text-anchor="start">Role-limited, MFA,</text>
+<text x="788" y="540.35" font-size="13" fill="#4E6260" text-anchor="start">every view logged</text>
+<path d="M704 180 L774 180" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M774 522 L706 522" fill="none" stroke="#8B4D13" stroke-width="2" marker-end="url(#a)"/>
+<path d="M704 265 L740 265 L740 292 L774 292" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<path d="M740 292 L740 396 L774 396" fill="none" stroke="#176B61" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="605" width="920" height="72" rx="10" fill="#F8E4E4" stroke="#A32232" stroke-width="1.4"/>
+<text x="52" y="629.75" font-size="15" font-weight="700" fill="#A32232" text-anchor="start">The app never sends A → B: latitude or longitude, home address, contact list</text>
+<text x="52" y="653.5" font-size="15" fill="#A32232" text-anchor="start">Never crosses B → C: distance, precise position, feeding places, vet documents, reporter identity</text></svg>

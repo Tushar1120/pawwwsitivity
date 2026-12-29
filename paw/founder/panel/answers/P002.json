@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "A NO and B NO this month because I have no particular reason to arrange sitting or a clinic visit, and I normally ask friends or neighbours when I need either. My price answers are for A, if I actually had travel dates to plan around.",
+  "objection": "I would have to need a booking before this service saves me any time.",
+  "would_change_my_mind": "A trip where nobody I know can recommend an available cat sitter.",
+  "price_too_cheap": 0,
+  "price_cheap": 49,
+  "price_expensive": 150,
+  "price_too_expensive": 300
+}

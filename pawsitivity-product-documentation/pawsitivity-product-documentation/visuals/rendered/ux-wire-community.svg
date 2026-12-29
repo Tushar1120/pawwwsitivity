@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1268 770" width="1268" height="770" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">Everyday use: feed, neighbors, map, person</title><desc id="d">Fictional people and places. The map shows areas, never homes.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1268" height="770" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Everyday use: feed, neighbors, map, person</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">Fictional people and places. The map shows areas, never homes.</text>
+<rect x="34" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="40" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="56" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="278" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="280" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="56" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<path d="M40 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M40 610 L316 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<rect x="52.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(74.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Home</text>
+<path transform="translate(143.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(212.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(281.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="281.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="40" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-09  Home feed</text>
+<text x="40" y="713" font-size="12" fill="#4E6260" text-anchor="start">Newest first. The area is always named.</text>
+<rect x="56" y="172" width="52.3665" height="28" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="66" y="190.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Local</text>
+<rect x="115.367" y="172" width="76.3291" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="125.367" y="190.5" font-size="12.5" fill="#173B38" text-anchor="start">Following</text>
+<rect x="258" y="166" width="42" height="38" rx="10" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<path transform="translate(279 185)" d="M-6 0H6M0-6V6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="52" y="214" width="252" height="298" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<circle cx="76" cy="240" r="15" fill="#F7DEC0" stroke="none" stroke-width="1.4"/>
+<text x="76" y="245" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">A</text>
+<text x="100" y="237" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Asha with Pip</text>
+<text x="100" y="253" font-size="12" fill="#4E6260" text-anchor="start">Willow Ward · today</text>
+<rect x="64" y="266" width="228" height="136" rx="10" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="0"/>
+<g transform="translate(178.0 342.2) scale(1.360)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#B98A58"/><path d="M-26-14C-44-22-40 14-30 16C-24 8-24-4-26-14ZM26-14C44-22 40 14 30 16C24 8 24-4 26-14Z" fill="#8A6239"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="11" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="64" y="424" font-size="13.5" fill="#173B38" text-anchor="start">First walk after the rain. Any quiet</text>
+<text x="64" y="442.225" font-size="13.5" fill="#173B38" text-anchor="start">parks around here?</text>
+<path transform="translate(74 490)" d="M0 6C-8 0-6-6-2.5-6C-1-6 0-5 0-4C0-5 1-6 2.5-6C6-6 8 0 0 6Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="495" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">8</text>
+<path transform="translate(122 490)" d="M-7-6H7V4H-1L-5 7V4H-7Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="495" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">3 replies</text>
+<text x="280" y="495" font-size="13" font-weight="700" fill="#4E6260" text-anchor="middle">•••</text>
+<rect x="52" y="522" width="252" height="82" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<circle cx="76" cy="548" r="15" fill="#DDEEEA" stroke="none" stroke-width="1.4"/>
+<text x="76" y="553" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">D</text>
+<text x="100" y="545" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Dev with Miso</text>
+<text x="100" y="561" font-size="12" fill="#4E6260" text-anchor="start">Willow Ward · yesterday</text>
+<text x="64" y="590" font-size="13.5" fill="#173B38" text-anchor="start">Which clinic is calm with cats?</text>
+<rect x="338" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="344" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="360" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="582" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="584" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="360" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Nearby</text>
+<path d="M344 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M344 610 L620 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(378.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<rect x="425.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(447.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="447.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Nearby</text>
+<path transform="translate(516.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(585.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="344" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-13  Nearby list</text>
+<text x="344" y="713" font-size="12" fill="#4E6260" text-anchor="start">No distances and no &quot;closest first&quot;.</text>
+<rect x="360" y="170" width="244" height="38" rx="19" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="376" y="194" font-size="13.5" fill="#4E6260" text-anchor="start">Search in Willow Ward</text>
+<rect x="360" y="218" width="62.7993" height="28" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="370" y="236.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">People</text>
+<rect x="429.799" y="218" width="45.2829" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="439.799" y="236.5" font-size="12.5" fill="#173B38" text-anchor="start">Pets</text>
+<rect x="482.082" y="218" width="54.7816" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="492.082" y="236.5" font-size="12.5" fill="#173B38" text-anchor="start">Shops</text>
+<rect x="543.864" y="218" width="45.7291" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="553.864" y="236.5" font-size="12.5" fill="#173B38" text-anchor="start">Vets</text>
+<rect x="356" y="258" width="252" height="74" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<rect x="366" y="269" width="52" height="52" rx="10" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="0"/>
+<g transform="translate(392.0 298.1) scale(0.520)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#B98A58"/><path d="M-26-14C-44-22-40 14-30 16C-24 8-24-4-26-14ZM26-14C44-22 40 14 30 16C24 8 24-4 26-14Z" fill="#8A6239"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="11" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="428" y="286" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Asha</text>
+<text x="428" y="304" font-size="12.5" fill="#4E6260" text-anchor="start">Pip · dog</text>
+<text x="428" y="320" font-size="12" fill="#176B61" text-anchor="start">In Willow Ward</text>
+<rect x="356" y="340" width="252" height="74" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<rect x="366" y="351" width="52" height="52" rx="10" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<g transform="translate(392.0 380.1) scale(0.520)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#6F7F7B"/><path d="M-25-10L-24-38L-6-24ZM25-10L24-38L6-24Z" fill="#56645F"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="7" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="428" y="368" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Dev</text>
+<text x="428" y="386" font-size="12.5" fill="#4E6260" text-anchor="start">Miso and Juno · cats</text>
+<text x="428" y="402" font-size="12" fill="#176B61" text-anchor="start">In Willow Ward</text>
+<rect x="356" y="422" width="252" height="74" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<rect x="366" y="433" width="52" height="52" rx="10" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="0"/>
+<g transform="translate(392.0 462.1) scale(0.520)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#B98A58"/><path d="M-26-14C-44-22-40 14-30 16C-24 8-24-4-26-14ZM26-14C44-22 40 14 30 16C24 8 24-4 26-14Z" fill="#8A6239"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="11" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="428" y="450" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Farah</text>
+<text x="428" y="468" font-size="12.5" fill="#4E6260" text-anchor="start">Bruno · dog</text>
+<text x="428" y="484" font-size="12" fill="#176B61" text-anchor="start">In Willow Ward</text>
+<rect x="356" y="512" width="122" height="36" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="417" y="535" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">List</text>
+<rect x="486" y="512" width="122" height="36" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="547" y="535" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Map</text>
+<text x="360" y="570" font-size="12" fill="#4E6260" text-anchor="start">Shown only because each person chose to</text>
+<text x="360" y="586.2" font-size="12" fill="#4E6260" text-anchor="start">appear.</text>
+<rect x="642" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="648" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="664" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="886" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="888" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="664" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Nearby map</text>
+<path d="M648 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M648 610 L924 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(682.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="682.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<rect x="729.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(751.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Nearby</text>
+<path transform="translate(820.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(889.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="648" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-14  Map</text>
+<text x="648" y="713" font-size="12" fill="#4E6260" text-anchor="start">Small and empty areas look identical.</text>
+<rect x="664" y="170" width="37.4175" height="28" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="674" y="188.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">All</text>
+<rect x="708.417" y="170" width="60.1127" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="718.417" y="188.5" font-size="12.5" fill="#173B38" text-anchor="start">People</text>
+<rect x="775.53" y="170" width="54.7816" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="785.53" y="188.5" font-size="12.5" fill="#173B38" text-anchor="start">Shops</text>
+<rect x="837.312" y="170" width="45.7291" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="847.312" y="188.5" font-size="12.5" fill="#173B38" text-anchor="start">Vets</text>
+<rect x="660" y="210" width="252" height="290" rx="12" fill="#E6EDE9" stroke="#C9D2CF" stroke-width="1.4"/>
+<path d="M668 220 h120 l14 90 l-134 18z" fill="#F7DEC0" stroke="#7B8C89" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M798 220 h106 v104 l-90 -14z" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M668 338 l136 -18 l22 100 l-158 8z" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M816 318 l88 14 v100 l-66 -4z" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="682" y="252" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<text x="682" y="270" font-size="12" fill="#4E6260" text-anchor="start">10+ members</text>
+<text x="820" y="254" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Lake End</text>
+<text x="682" y="370" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Station Side</text>
+<text x="838" y="370" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Old</text>
+<text x="838" y="387" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Market</text>
+<circle cx="758" cy="294" r="11" fill="#176B61" stroke="none" stroke-width="1.4"/>
+<path transform="translate(758 294)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="672" y="454" font-size="12" fill="#176B61" text-anchor="start">● Approved shopfront</text>
+<text x="672" y="474" font-size="12" fill="#4E6260" text-anchor="start">No number: nothing to show yet</text>
+<rect x="660" y="512" width="122" height="36" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="721" y="535" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">List</text>
+<rect x="790" y="512" width="122" height="36" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="851" y="535" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Map</text>
+<text x="664" y="570" font-size="12" fill="#4E6260" text-anchor="start">The list has the same results.</text>
+<rect x="946" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="952" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="968" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="1190" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="1192" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M976 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="988" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Farah</text>
+<path d="M952 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M952 610 L1228 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(986.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="986.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<rect x="1033.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(1055.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1055.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Nearby</text>
+<path transform="translate(1124.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1124.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(1193.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1193.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="952" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-16  Person</text>
+<text x="952" y="713" font-size="12" fill="#4E6260" text-anchor="start">Block and report sit on every profile.</text>
+<circle cx="1090" cy="218" r="36" fill="#DDEEEA" stroke="none" stroke-width="1.4"/>
+<text x="1090" y="229" font-size="30" font-weight="700" fill="#173B38" text-anchor="middle">F</text>
+<text x="1090" y="278" font-size="18" font-weight="700" fill="#173B38" text-anchor="middle">Farah</text>
+<text x="1090" y="298" font-size="13" fill="#4E6260" text-anchor="middle">Willow Ward</text>
+<rect x="1020" y="310" width="140" height="38" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="1090" y="334" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Follow</text>
+<text x="968" y="376" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Pets</text>
+<rect x="964" y="386" width="252" height="70" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<rect x="974" y="395" width="52" height="52" rx="10" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="0"/>
+<g transform="translate(1000.0 424.1) scale(0.520)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#B98A58"/><path d="M-26-14C-44-22-40 14-30 16C-24 8-24-4-26-14ZM26-14C44-22 40 14 30 16C24 8 24-4 26-14Z" fill="#8A6239"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="11" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="1036" y="416" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Bruno</text>
+<text x="1036" y="435" font-size="12.5" fill="#4E6260" text-anchor="start">Labrador · 4–7 years</text>
+<text x="968" y="484" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Recent post</text>
+<rect x="964" y="494" width="252" height="56" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<text x="976" y="527" font-size="13.5" fill="#173B38" text-anchor="start">Bruno met a tortoise today.</text>
+<rect x="964" y="562" width="122" height="38" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="1025" y="586" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Report</text>
+<rect x="1094" y="562" width="122" height="38" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="1155" y="586" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Block</text></svg>

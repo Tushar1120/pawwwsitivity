@@ -1,0 +1,5 @@
+project_id = "pawsitivity"
+
+# The function checks the member's token (or the clean-up secret) itself.
+[functions.photos]
+verify_jwt = false

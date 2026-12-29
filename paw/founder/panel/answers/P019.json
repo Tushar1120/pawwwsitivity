@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "A NO, I have no trip planned this month and would want to see the boarding facility and meet the caretaker first. B YES, I'd pay ₹99 once to arrange my young dog's routine visit around my shifts, and my price answers are for B.",
+  "objection": "Can they actually get me a confirmed clinic slot that fits my work shifts?",
+  "would_change_my_mind": "If I could get a suitable confirmed clinic time just as easily with one free phone call, I'd book directly.",
+  "price_too_cheap": 10,
+  "price_cheap": 50,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

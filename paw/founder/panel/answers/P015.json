@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "A NO because in a normal month I can arrange care with someone I know, and B NO because I already call my vet directly. My price answers are for A.",
+  "objection": "I would need to meet the sitter myself and be sure they understand my dog's particular care needs.",
+  "would_change_my_mind": "If my usual caretaker was unavailable for a trip, I'd pay to arrange a suitable sitter I could meet before confirming.",
+  "price_too_cheap": 20,
+  "price_cheap": 50,
+  "price_expensive": 150,
+  "price_too_expensive": 250
+}

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1572 770" width="1572" height="770" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif"><title id="t">When things are not ideal</title><desc id="d">The same screens in empty, offline, denied and restricted states.</desc><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#176B61"/></marker><marker id="s" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M9 0L0 4L9 8Z" fill="#176B61"/></marker></defs><rect width="1572" height="770" fill="#FFFFFF"/><text x="40" y="48" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">When things are not ideal</text>
+<text x="40" y="76" font-size="15" fill="#4E6260" text-anchor="start">The same screens in empty, offline, denied and restricted states.</text>
+<rect x="34" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="40" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="56" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="278" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="280" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="56" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<path d="M40 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M40 610 L316 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<rect x="52.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(74.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Home</text>
+<path transform="translate(143.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="143.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(212.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(281.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="281.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="40" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-09  Loading</text>
+<text x="40" y="713" font-size="12" fill="#4E6260" text-anchor="start">Shapes match content; progress is announced.</text>
+<rect x="56" y="172" width="52.3665" height="28" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="66" y="190.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Local</text>
+<rect x="115.367" y="172" width="76.3291" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="125.367" y="190.5" font-size="12.5" fill="#173B38" text-anchor="start">Following</text>
+<rect x="52" y="214" width="252" height="186" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<circle cx="76" cy="242" r="15" fill="#ECEEEB" stroke="none" stroke-width="1.4"/>
+<rect x="100" y="230" width="110" height="11" rx="5" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="100" y="247" width="70" height="9" rx="4" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="64" y="270" width="228" height="94" rx="8" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="64" y="374" width="170" height="11" rx="5" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="52" y="410" width="252" height="186" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<circle cx="76" cy="438" r="15" fill="#ECEEEB" stroke="none" stroke-width="1.4"/>
+<rect x="100" y="426" width="110" height="11" rx="5" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="100" y="443" width="70" height="9" rx="4" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="64" y="466" width="228" height="94" rx="8" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="64" y="570" width="170" height="11" rx="5" fill="#ECEEEB" stroke="#ECEEEB" stroke-width="0"/>
+<rect x="338" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="344" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="360" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="582" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="584" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="360" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Lake End</text>
+<path d="M344 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M344 610 L620 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<rect x="356.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(378.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Home</text>
+<path transform="translate(447.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="447.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(516.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(585.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="344" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-09  Empty</text>
+<text x="344" y="713" font-size="12" fill="#4E6260" text-anchor="start">Honest. No invented activity.</text>
+<rect x="360" y="172" width="52.3665" height="28" rx="14" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="370" y="190.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Local</text>
+<rect x="419.367" y="172" width="76.3291" height="28" rx="14" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="429.367" y="190.5" font-size="12.5" fill="#173B38" text-anchor="start">Following</text>
+<rect x="422" y="242" width="120" height="120" rx="10" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<g transform="translate(482.0 309.2) scale(1.200)"><ellipse cx="0" cy="0" rx="27" ry="25" fill="#6F7F7B"/><path d="M-25-10L-24-38L-6-24ZM25-10L24-38L6-24Z" fill="#56645F"/><circle cx="-10" cy="-3" r="3.2" fill="#173B38"/><circle cx="10" cy="-3" r="3.2" fill="#173B38"/><ellipse cx="0" cy="8" rx="7" ry="8" fill="#F3E4D2"/><ellipse cx="0" cy="4" rx="4" ry="3" fill="#173B38"/><path d="M-5 11Q0 15 5 11" stroke="#173B38" stroke-width="1.8" fill="none"/></g>
+<text x="482" y="398" font-size="18" font-weight="700" fill="#173B38" text-anchor="middle">No posts here yet</text>
+<text x="482" y="422" font-size="13.5" fill="#4E6260" text-anchor="middle">Lake End is new. Say hello, or look</text>
+<text x="482" y="440.225" font-size="13.5" fill="#4E6260" text-anchor="middle">at another area.</text>
+<rect x="376" y="478" width="212" height="44" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="482" y="505" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Write the first post</text>
+<rect x="376" y="530" width="212" height="44" rx="8" fill="#FFFFFF" stroke="#7B8C89" stroke-width="1.4"/>
+<text x="482" y="557" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="middle">Change area</text>
+<rect x="642" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="648" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="664" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="886" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="888" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="664" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Willow Ward</text>
+<path d="M648 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M648 610 L924 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<rect x="660.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(682.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="682.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Home</text>
+<path transform="translate(751.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(820.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(889.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="648" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-09  Offline</text>
+<text x="648" y="713" font-size="12" fill="#4E6260" text-anchor="start">Old posts are dated. Nearby is hidden.</text>
+<rect x="660" y="172" width="252" height="54" rx="10" fill="#F7DEC0" stroke="#F7DEC0" stroke-width="1.4"/>
+<text x="674" y="194" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">You are offline</text>
+<text x="674" y="213" font-size="12.5" fill="#173B38" text-anchor="start">Showing posts saved at 8:10</text>
+<rect x="660" y="236" width="252" height="96" rx="12" fill="#FFFFFF" stroke="#D5DBD8" stroke-width="1.4"/>
+<circle cx="684" cy="262" r="15" fill="#F7DEC0" stroke="none" stroke-width="1.4"/>
+<text x="684" y="267" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">A</text>
+<text x="708" y="259" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Asha with Pip</text>
+<text x="708" y="275" font-size="12" fill="#4E6260" text-anchor="start">Willow Ward</text>
+<text x="672" y="310" font-size="13.5" fill="#173B38" text-anchor="start">First walk after the rain.</text>
+<rect x="660" y="344" width="252" height="92" rx="12" fill="#FFFFFF" stroke="#8B4D13" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="674" y="370" font-size="13.5" font-weight="700" fill="#8B4D13" text-anchor="start">Draft saved on this phone</text>
+<text x="674" y="392" font-size="12.5" fill="#4E6260" text-anchor="start">It is not published. We will ask you</text>
+<text x="674" y="408.875" font-size="12.5" fill="#4E6260" text-anchor="start">before sending it.</text>
+<rect x="660" y="450" width="252" height="44" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="786" y="477" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Try again</text>
+<rect x="946" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="952" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="968" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="1190" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="1192" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<text x="968" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Nearby</text>
+<path d="M952 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M952 610 L1228 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<path transform="translate(986.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="986.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Home</text>
+<rect x="1033.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(1055.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1055.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Nearby</text>
+<path transform="translate(1124.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1124.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(1193.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1193.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="952" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-13  Permission denied</text>
+<text x="952" y="713" font-size="12" fill="#4E6260" text-anchor="start">Manual choice does the same job.</text>
+<circle cx="1090" cy="254" r="38" fill="#DDEEEA" stroke="none" stroke-width="1.4"/>
+<path transform="translate(1090 254)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1090" y="326" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">Choose an area by hand</text>
+<text x="1090" y="352" font-size="13.5" fill="#4E6260" text-anchor="middle">You turned off phone location.</text>
+<text x="1090" y="370.225" font-size="13.5" fill="#4E6260" text-anchor="middle">Nothing else changes.</text>
+<rect x="984" y="410" width="212" height="44" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="1090" y="437" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Choose area</text>
+<text x="1090" y="482" font-size="13.5" font-weight="700" fill="#176B61" text-anchor="middle">Open phone settings</text>
+<rect x="1250" y="98" width="288" height="572" rx="26" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<rect x="1256" y="104" width="276" height="560" rx="20" fill="#F7F5EF" stroke="#F7F5EF" stroke-width="0"/>
+<text x="1272" y="125" font-size="11" font-weight="700" fill="#173B38" text-anchor="start">9:41</text>
+<rect x="1494" y="116" width="22" height="10" rx="3" fill="#F7F5EF" stroke="#173B38" stroke-width="1"/>
+<rect x="1496" y="118" width="14" height="6" rx="1" fill="#173B38" stroke="#173B38" stroke-width="0"/>
+<path d="M1280 145 l-7 7 l7 7" fill="none" stroke="#173B38" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1292" y="158" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Post</text>
+<path d="M1256 610 h276 v34 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20z" fill="#FFFFFF"/>
+<path d="M1256 610 L1532 610" fill="none" stroke="#D5DBD8" stroke-width="1"/>
+<rect x="1268.5" y="616" width="44" height="22" rx="11" fill="#DDEEEA" stroke="#DDEEEA" stroke-width="0"/>
+<path transform="translate(1290.5 627)" d="M-7 0L0-7L7 0M-5-1V6H5V-1" fill="none" stroke="#176B61" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1290.5" y="651" font-size="11" font-weight="700" fill="#176B61" text-anchor="middle">Home</text>
+<path transform="translate(1359.5 627)" d="M0 8C-6 1-6-1-6-2A6 6 0 0 1 6-2C6-1 6 1 0 8Z" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1359.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Nearby</text>
+<path transform="translate(1428.5 627)" d="M-6 4H6C4 2 4-1 4-2A4 4 0 0 0-4-2C-4-1-4 2-6 4M-1.5 7H1.5" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1428.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">Activity</text>
+<path transform="translate(1497.5 627)" d="M-6 7C-6 2 6 2 6 7M0 0A3.5 3.5 0 1 0 0-7A3.5 3.5 0 1 0 0 0" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1497.5" y="651" font-size="11" fill="#4E6260" text-anchor="middle">You</text>
+<text x="1256" y="694" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">SC-11  Restricted</text>
+<text x="1256" y="713" font-size="12" fill="#4E6260" text-anchor="start">Same message for blocked, removed, private.</text>
+<circle cx="1394" cy="274" r="38" fill="#ECEEEB" stroke="none" stroke-width="1.4"/>
+<path transform="translate(1394 274)" d="M-5-1H5V7H-5ZM-3-1V-3A3 3 0 0 1 3-3V-1" fill="none" stroke="#4E6260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1394" y="346" font-size="17" font-weight="700" fill="#173B38" text-anchor="middle">This is not available</text>
+<text x="1394" y="372" font-size="13.5" fill="#4E6260" text-anchor="middle">It may have been removed, or you</text>
+<text x="1394" y="390.225" font-size="13.5" fill="#4E6260" text-anchor="middle">may not have access.</text>
+<rect x="1288" y="430" width="212" height="44" rx="8" fill="#176B61" stroke="#176B61" stroke-width="1.4"/>
+<text x="1394" y="457" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Back to Home</text></svg>
