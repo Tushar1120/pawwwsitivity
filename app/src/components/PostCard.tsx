@@ -67,8 +67,8 @@ export function PostCard({ post, onGone, first, full, square }: { post: Post; on
   const names = pets.map((p) => p.name).join(", ");
   const long = !full && (post.caption?.length ?? 0) > 150;
   const short = (post.caption?.length ?? 0) <= 90;
-  const who = <><Avatar p={post.author} className="size-10" /><span className="min-w-0"><b className="block truncate leading-snug font-semibold">{post.author.name}</b><span className="block truncate text-[14px] leading-snug text-soft">{[post.author.area, ago(post.at)].filter(Boolean).join(", ")}</span></span></>;
-  const act = "flex min-h-11 min-w-10 items-center justify-center gap-1.5 rounded-xl px-2 font-semibold tabular-nums transition-colors hover:bg-petal";
+  const who = <><Avatar p={post.author} className="size-10" /><span className="min-w-0"><b className="block truncate leading-snug font-semibold">{post.author.name}</b><span className="block truncate text-small leading-snug text-soft">{[post.author.area, ago(post.at)].filter(Boolean).join(", ")}</span></span></>;
+  const act = "flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl px-2 font-semibold tabular-nums transition-colors hover:bg-petal";
   return (
     <article aria-label={`${post.author.name}${names ? ` with ${names}` : ""}`}>
       <div className="relative">
@@ -76,8 +76,8 @@ export function PostCard({ post, onGone, first, full, square }: { post: Post; on
         {user && <span className="absolute top-3 right-3 rounded-xl bg-card/90"><MoreMenu type="post" id={post.id} mine={post.mine} person={post.mine ? undefined : post.author} onGone={onGone}
           extra={post.mine ? [] : pets.filter((p) => p.mine && p.kind === "pet").map((p) => ({ label: `Remove ${p.name}'s tag`, icon: <TagIcon size={20} />, onClick: async () => { try { await api("untag", { p_post: post.id, p_pet: p.id }); setPets(pets.filter((x) => x.id !== p.id)); toast(`${p.name}'s tag was removed.`); } catch (e) { oops(e); } } }))} /></span>}
       </div>
-      {post.caption && <p className={`mt-3.5 [overflow-wrap:anywhere] whitespace-pre-line ${short ? "font-head text-[21px] leading-[1.25] font-semibold text-pretty" : "text-[17px]"} ${long && !more ? "line-clamp-3" : ""}`}>{post.caption}</p>}
-      {long && !more && <button className="link min-h-9 text-[15px]" onClick={() => setMore(true)}>Read more</button>}
+      {post.caption && <p className={`mt-3.5 [overflow-wrap:anywhere] whitespace-pre-line ${short ? "font-head text-item leading-[1.25] font-semibold text-pretty" : "text-read"} ${long && !more ? "line-clamp-3" : ""}`}>{post.caption}</p>}
+      {long && !more && <button className="link min-h-11 text-small" onClick={() => setMore(true)}>Read more</button>}
       <div className="mt-2.5 -mr-2 flex items-center">
         {user ? <Link href={`/u/?id=${post.author.id}`} className="flex min-w-0 flex-1 items-center gap-2.5 rounded-xl">{who}</Link> : <div className="flex min-w-0 flex-1 items-center gap-2.5">{who}</div>}
         <button onClick={like} aria-pressed={liked} aria-label={`Like, ${count(likes, "like")}`} className={act}><Heart aria-hidden className={`transition-transform ${liked ? "scale-110 fill-rose text-rose" : ""}`} />{likes || ""}</button>

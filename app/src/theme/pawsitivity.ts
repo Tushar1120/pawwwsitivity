@@ -17,7 +17,7 @@ export const pawsitivityTheme = defineTheme({
     "--font-family-body": "var(--font-body, system-ui), system-ui, sans-serif",
     "--font-family-heading": "var(--font-display, system-ui), system-ui, sans-serif",
     "--text-supporting-size": "14px",
-    "--size-element-sm": "38px", "--size-element-md": "46px", "--size-element-lg": "56px",
+    "--size-element-sm": "38px", "--size-element-md": "46px", "--size-element-lg": "52px",
     "--radius-inner": "10px", "--radius-element": "14px", "--radius-container": "20px", "--radius-page": "28px",
     "--focus-outline-color": ink, "--focus-outline-width": "3px", "--focus-outline-offset": "2px",
     "--color-accent": berry, "--color-accent-muted": petal, "--color-on-accent": white, "--color-text-accent": berry, "--color-icon-accent": berry,
@@ -34,7 +34,7 @@ export const pawsitivityTheme = defineTheme({
     "--color-info": berry, "--color-info-muted": petal, "--color-text-info": berryDark, "--color-on-info-muted": berryDark,
   },
   components: {
-    button: { base: { fontWeight: "600" }, "variant:destructive": { backgroundColor: alarm, color: white } },
+    button: { base: { fontWeight: "600", paddingInline: "16px" }, "variant:destructive": { backgroundColor: alarm, color: white } },
     "toggle-button": { base: { backgroundColor: card, borderColor: "#e2b5a9", borderWidth: "1px", borderStyle: "solid", fontWeight: "500" }, "isPressed:true": { backgroundColor: ink, borderColor: ink, color: cream, fontWeight: "600" } },
     "bottom-sheet": { base: { backgroundColor: card } },
   },

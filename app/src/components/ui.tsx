@@ -43,7 +43,7 @@ export function PetGrid({ pets }: { pets: PetCard[] }) {
       {pets.map((p) => (
         <li key={p.id} className="min-w-0"><Link href={`/pet/?id=${p.id}`} className="group block rounded-2xl text-center">
           <PetPic pet={p} className="aspect-[4/5] w-full transition-transform group-hover:-translate-y-1 group-active:translate-y-0" />
-          <b className="mt-2 -mb-1 block truncate pb-1 font-head text-[18px] leading-tight font-bold">{p.name}</b>
+          <b className="mt-2 -mb-1 block truncate pb-1 font-head text-read leading-tight font-bold">{p.name}</b>
           <span className="note block truncate">{p.kind === "street" ? "Street friend" : p.breed || p.area}</span>
         </Link></li>
       ))}
@@ -55,10 +55,10 @@ export function PetStrip({ pets, add, label }: { pets: PetCard[]; add?: { href: 
   const door = "h-[88px] w-[70px] sm:h-[112px] sm:w-[90px]", item = "w-[70px] shrink-0 sm:w-[90px]";
   return (
     <ul className="strip" aria-label={label}>
-      {add && <li className={item}><Link href={add.href} className="group block rounded-2xl text-center"><span className={`arch grid place-items-center border-2 border-dashed border-rose text-berry transition-colors group-hover:bg-petal ${door}`} aria-hidden><Plus size={26} strokeWidth={2.4} /></span><span className="mt-1.5 block text-[15px] leading-tight font-semibold text-berry">{add.label}</span></Link></li>}
+      {add && <li className={item}><Link href={add.href} className="group block rounded-2xl text-center"><span className={`arch grid place-items-center border-2 border-dashed border-rose text-berry transition-colors group-hover:bg-petal ${door}`} aria-hidden><Plus size={26} strokeWidth={2.4} /></span><span className="mt-1.5 block text-small leading-tight font-semibold text-berry">{add.label}</span></Link></li>}
       {pets.map((p) => <li key={p.id} className={item}><Link href={`/pet/?id=${p.id}`} className="group block rounded-2xl text-center">
         <span className={`arch border-3 p-[3px] transition-transform group-hover:-translate-y-0.5 group-active:translate-y-0 ${door} ${p.kind === "street" ? "border-rose" : "border-marigold"}`}><PetPic pet={p} className="size-full" /></span>
-        <span className="mt-1.5 block truncate text-[15px] leading-tight font-semibold">{p.name}</span>{p.kind === "street" && <span className="sr-only">, street friend</span>}</Link></li>)}
+        <span className="mt-1.5 block truncate text-small leading-tight font-semibold">{p.name}</span>{p.kind === "street" && <span className="sr-only">, street friend</span>}</Link></li>)}
     </ul>
   );
 }
@@ -78,12 +78,12 @@ export function PageHead({ title, back, right, quiet }: { title: string; back?: 
   return (
     <header className={`mb-4 flex min-h-16 items-center gap-1 ${back ? "sticky top-0 z-10 -mx-4 bg-paper px-4 pt-[env(safe-area-inset-top)] sm:-mx-8 sm:px-8 md:static md:mx-0 md:px-0" : ""}`}>
       {back && <button onClick={() => (history.length > 1 ? history.back() : location.assign("/"))} aria-label="Go back" className="icon-btn -ml-2.5"><ChevronLeft aria-hidden /></button>}
-      <h1 className={`min-w-0 flex-1 ${back ? `-my-2 truncate py-2 text-[21px] md:text-[36px] md:whitespace-normal ${quiet ? "md:opacity-0" : ""}` : "h-page"}`}>{title}</h1>{right}
+      <h1 className={`min-w-0 flex-1 ${back ? `-my-2 truncate py-2 text-item md:text-page md:whitespace-normal ${quiet ? "md:opacity-0" : ""}` : "h-page"}`}>{title}</h1>{right}
     </header>
   );
 }
 export function Section({ title, action, children, className = "" }: { title: string; action?: { href: string; label: string } | null | false; children: ReactNode; className?: string }) {
-  return <section className={className}><div className="mb-3 flex min-h-9 items-center justify-between gap-3"><h2 className="h-sec">{title}</h2>{action && <Link href={action.href} className="link -my-2 py-2 text-[15px]">{action.label}</Link>}</div>{children}</section>;
+  return <section className={className}><div className="mb-3 flex min-h-9 items-center justify-between gap-3"><h2 className="h-sec">{title}</h2>{action && <Link href={action.href} className="link -my-2 py-2 text-small">{action.label}</Link>}</div>{children}</section>;
 }
 
 const Bar = ({ w, h = 14, i = 0 }: { w: number | string; h?: number; i?: number }) => <Skeleton width={w} height={h} radius={1} index={i} />;

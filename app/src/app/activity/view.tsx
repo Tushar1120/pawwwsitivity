@@ -41,7 +41,7 @@ function Activity() {
       <div className="grid gap-6">{groups.map((g) => <section key={g}><h2 className="note mb-1 font-sans font-semibold">{g}</h2>
         <ul className="grid gap-0.5">{data!.filter((n) => group(n.at) === g).map((n) => { const [t, h] = line(n); const [I, bg] = ICON[n.kind] ?? [Bell, "bg-berry"]; return <li key={n.id}><Link href={h} className={`row ${n.unread ? "bg-petal hover:bg-blush" : ""}`}>
           <span className="relative shrink-0">{n.actor ? <Avatar p={n.actor} className="size-12" /> : <Logo className="size-12" />}<span aria-hidden className={`absolute -right-1 -bottom-1 grid size-5.5 place-items-center rounded-full text-white ring-2 ring-paper ${bg}`}><I size={12} strokeWidth={2.8} /></span></span>
-          <span className="min-w-0 flex-1 leading-snug [overflow-wrap:anywhere]">{n.actor && <b className="font-semibold">{n.actor.name} </b>}{t}{n.unread && <span className="sr-only"> (new)</span>}<span className="block text-[14px] text-soft">{ago(n.at)}</span></span>
+          <span className="min-w-0 flex-1 leading-snug [overflow-wrap:anywhere]">{n.actor && <b className="font-semibold">{n.actor.name} </b>}{t}{n.unread && <span className="sr-only"> (new)</span>}<span className="block text-small text-soft">{ago(n.at)}</span></span>
           {n.post_photo ? <span className="size-12 shrink-0 overflow-hidden rounded-lg bg-petal"><Pic path={n.post_photo} fallback={null} /></span> : n.pet && <PetPic pet={n.pet} className="h-[60px] w-12" />}</Link></li>; })}</ul></section>)}</div></>
   );
 }

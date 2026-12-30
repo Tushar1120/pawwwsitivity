@@ -25,13 +25,13 @@ export function Profile({ id, own }: { id: string; own?: boolean }) {
     setBusy(true); setData({ ...p, followed: !p.followed, followers: p.followers + (p.followed ? -1 : 1) });
     try { await api("toggle_follow", { p_user: p.id }); await reload(); } catch (e) { setData(p); oops(e); } setBusy(false);
   };
-  const stat = (n: number, l: string) => <span><b className="font-head text-[22px] font-bold tabular-nums">{n}</b> <span className="text-soft">{l}</span></span>;
+  const stat = (n: number, l: string) => <span><b className="font-head text-item font-bold tabular-nums">{n}</b> <span className="text-soft">{l}</span></span>;
   const mix = (n: number, one: string) => stat(n, count(n, one).replace(/^\d+ /, ""));
   return (
     <>{head}
       <div className="grid gap-9">
         <header className="rounded-3xl bg-blush p-5 sm:p-8">
-          <div className="flex items-center gap-4 sm:gap-6"><Avatar p={p} className="size-[84px] bg-card text-4xl sm:size-28 sm:text-5xl" /><div className="min-w-0 flex-1">{own ? <h1 className="text-[29px] sm:text-[40px] [overflow-wrap:anywhere]">{p.name}</h1> : <p className="font-head text-[27px] leading-tight font-bold sm:text-[36px] [overflow-wrap:anywhere]">{p.name}</p>}<p className="text-soft">{ROLES[p.role].title}, {p.area}</p>
+          <div className="flex items-center gap-4 sm:gap-6"><Avatar p={p} className="size-[84px] bg-card text-4xl sm:size-28 sm:text-5xl" /><div className="min-w-0 flex-1">{own ? <h1 className="text-name sm:text-page [overflow-wrap:anywhere]">{p.name}</h1> : <p className="font-head text-part leading-tight font-bold sm:text-page [overflow-wrap:anywhere]">{p.name}</p>}<p className="text-soft">{ROLES[p.role].title}, {p.area}</p>
             {p.founder && <span className="chip mt-1.5 bg-marigold">Founding member {p.member_no}</span>}</div>
             {own && <Link href="/settings/" aria-label="Settings" className="icon-btn self-start hover:bg-card/60 active:bg-card"><Settings aria-hidden /></Link>}</div>
           {p.bio && <p className="mt-4 [overflow-wrap:anywhere]">{p.bio}</p>}

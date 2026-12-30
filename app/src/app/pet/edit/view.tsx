@@ -52,7 +52,7 @@ function Edit({ pet, areas, kind0, area0 }: { pet: Pet | null; areas: Area[]; ki
         <div className="grid gap-5 sm:grid-cols-2">
           <SelectF name="species" label="Animal" value={f.species} onChange={(v) => setF((x) => ({ ...x, species: v as Species }))} options={Object.entries(SPECIES).map(([value, v]) => ({ value, label: v.one }))} />
           <AreaF label={street ? "Area where they live" : "Area"} areas={areas} value={f.area_id} onChange={(v) => setF((x) => ({ ...x, area_id: v }))} />
-          <div><TextF name="breed" label="Breed" optional max={60} value={f.breed} onChange={set("breed")} />{!f.breed && BREEDS[f.species] && <div className="strip mt-2 gap-2">{BREEDS[f.species]!.map((b) => <button type="button" key={b} className="min-h-9 shrink-0 rounded-lg bg-petal px-3 text-[15px] hover:bg-line" onClick={() => set("breed")(b)}>{b}</button>)}</div>}</div>
+          <div><TextF name="breed" label="Breed" optional max={60} value={f.breed} onChange={set("breed")} />{!f.breed && BREEDS[f.species] && <div className="strip mt-2 gap-2">{BREEDS[f.species]!.map((b) => <button type="button" key={b} className="min-h-11 shrink-0 rounded-lg bg-petal px-3 text-small hover:bg-line" onClick={() => set("breed")(b)}>{b}</button>)}</div>}</div>
           <SelectF name="sex" label="Male or female" optional value={f.sex} onChange={set("sex")} options={[...opts(["Male", "Female"]), { value: "unknown", label: "Not sure" }]} />
           {!street && <DateF name="born_on" label="Birthday" optional hint="A rough date is fine." max={today} value={f.born_on} onChange={set("born_on")} />}
           <SelectF name="size" label="Size" optional value={f.size} onChange={set("size")} options={opts(["Small", "Medium", "Large"])} />
@@ -60,7 +60,7 @@ function Edit({ pet, areas, kind0, area0 }: { pet: Pet | null; areas: Area[]; ki
         <TextF name="bio" label="About them" optional rows={2} max={300} placeholder={street ? "Runs the tea stall corner. Loves Parle-G." : "Will trade secrets for paneer."} value={f.bio} onChange={set("bio")} />
         <Picks label="Nature" options={["Playful", "Calm", "Shy", "Curious", "Protective", "Lazy", "Naughty", "Nervous"]} value={f.temperament} onChange={(v) => setF({ ...f, temperament: v })} />
         <Picks label="Good with" options={["Kids", "Dogs", "Cats", "Strangers"]} value={f.good_with} onChange={(v) => setF({ ...f, good_with: v })} />
-        {!street && <section className="panel"><Collapsible defaultIsOpen={!!pet} trigger={<span className="font-head text-[20px] font-semibold">Food, health and care</span>}><p className="note mt-1 mb-5">All optional. Only you can see this part.</p>
+        {!street && <section className="panel"><Collapsible defaultIsOpen={!!pet} trigger={<span className="font-head text-item font-semibold">Food, health and care</span>}><p className="note mt-1 mb-5">All optional. Only you can see this part.</p>
           <div className="grid gap-5 sm:grid-cols-2">
             <SelectF clear {...care("food_type")} label="Food" options={same(["Home food", "Packaged food", "Both", "Raw food", "Seeds and fruit", "Other"])} />
             <TextF {...care("food_brand")} label="Food brand" max={60} />

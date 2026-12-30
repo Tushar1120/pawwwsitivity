@@ -88,7 +88,7 @@ export const pawsitivityTheme = {
     "--font-family-heading": "var(--font-display, system-ui), system-ui, sans-serif",
     "--size-element-sm": "38px",
     "--size-element-md": "46px",
-    "--size-element-lg": "56px",
+    "--size-element-lg": "52px",
     "--radius-inner": "10px",
     "--radius-element": "14px",
     "--radius-container": "20px",
@@ -238,7 +238,8 @@ export const pawsitivityTheme = {
     },
     "button": {
       "base": {
-        "fontWeight": "600"
+        "fontWeight": "600",
+        "paddingInline": "16px"
       },
       "variant:destructive": {
         "backgroundColor": "#a3270f",

@@ -37,10 +37,10 @@ export function Tour() {
   const lastStep = i === STEPS.length - 1;
   return (
     <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-labelledby="tour-t" onKeyDown={trap}>
-      <div className="absolute rounded-2xl shadow-[0_0_0_9999px_rgb(42_14_26/.62)] transition-[left,top,width] duration-300 ease-out motion-reduce:transition-none" style={{ left: box.left - 2, top: box.top - 2, width: box.width + 4, height: box.height + 4 }} />
+      <div className="absolute rounded-2xl shadow-[0_0_0_9999px_var(--color-overlay)] transition-transform duration-300 ease-out motion-reduce:transition-none" style={{ left: 0, top: 0, transform: `translate(${box.left - 2}px, ${box.top - 2}px)`, width: box.width + 4, height: box.height + 4 }} />
       <div key={i} className="absolute w-[min(21rem,calc(100vw-2rem))] animate-rise rounded-2xl bg-card p-5" style={side ? { left: Math.max(16, Math.min(box.left, innerWidth - 352)), top: box.bottom + 14 } : { right: "1rem", left: "1rem", margin: "auto", bottom: innerHeight - box.top + 14 }}>
         <div className="mb-3 flex gap-1.5" role="img" aria-label={`Step ${i + 1} of ${STEPS.length}`}>{STEPS.map((x, k) => <i key={x[0]} className={`h-1.5 flex-1 rounded-full ${k <= i ? "bg-berry" : "bg-line"}`} />)}</div>
-        <h2 id="tour-t" className="text-[21px]">{title}</h2><p className="mt-1 mb-5">{text}</p>
+        <h2 id="tour-t" className="text-item">{title}</h2><p className="mt-1 mb-5">{text}</p>
         <div className="flex justify-between gap-2"><Button variant="ghost" label={lastStep ? "Later" : "Skip"} onClick={() => done()} />
           <Button ref={btn} variant="primary" label={lastStep ? "Open my profile" : "Next"} onClick={() => (lastStep ? done("/you/") : setI(i + 1))} /></div>
       </div>

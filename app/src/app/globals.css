@@ -21,8 +21,19 @@
   --color-berry-dark: #861d35;
   --color-marigold: #f6b95a;
   --color-alarm: #a3270f;
+  --color-control: #a3676e;
   --font-sans: var(--font-body), system-ui, sans-serif;
   --font-head: var(--font-display), system-ui, sans-serif;
+  /* The only text sizes in the app, apart from the landing page headings. */
+  --text-mini: 12px;
+  --text-nav: 13px;
+  --text-small: 15px;
+  --text-read: 17px;
+  --text-item: 21px;
+  --text-part: 26px;
+  --text-name: 32px;
+  --text-page: 40px;
+  --text-big: 48px;
   --animate-rise: rise .26s cubic-bezier(.2, .8, .3, 1) both;
 }
 
@@ -33,6 +44,8 @@
 @layer base {
   html { color-scheme: light; background: #fff2e4; -webkit-tap-highlight-color: rgb(165 40 67 / .12); scroll-padding: 5rem 0 6rem; }
   body { color: #42182a; font-family: var(--font-body), system-ui, sans-serif; font-size: 16px; line-height: 1.5; background: #fff2e4; }
+  html, body { overflow-x: clip; }
+  @media (pointer: fine) { html { overscroll-behavior: none; } }
   button, a, label, summary { touch-action: manipulation; }
   button:not(:disabled), summary { cursor: pointer; }
   :focus-visible { outline: 3px solid #42182a; outline-offset: 2px; }
@@ -46,20 +59,22 @@
   :where(p, h1, h2, h3):not([class*="astryx-"]) { color: inherit; }
   :where(p):not([class*="astryx-"]) { font-size: inherit; line-height: inherit; }
   :where(h1, h2, h3):not([class*="astryx-"]) { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
-  .h-page { @apply text-[32px] sm:text-[44px]; }
-  .h-sec { @apply text-[23px] sm:text-[26px]; }
-  .note { @apply text-[15px] text-soft; }
+  .h-page { @apply text-name sm:text-page; }
+  .h-sec { @apply text-item sm:text-part; }
+  .note { @apply text-small text-soft; }
   .panel { @apply rounded-3xl bg-card p-5 sm:p-6; }
   .row { @apply -mx-2 flex items-center gap-3 rounded-2xl px-2 py-2.5 transition-colors hover:bg-petal/70 active:bg-petal; }
   .link { @apply font-semibold text-berry underline decoration-berry/40 underline-offset-4 hover:decoration-berry; }
   .icon-btn { @apply grid size-11 shrink-0 place-items-center rounded-xl transition-colors hover:bg-petal active:bg-blush; }
-  .chip { @apply inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 text-[14px] font-semibold; }
+  .chip { @apply inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 text-small font-semibold; }
   /* Sideways strips: bleed to the screen edge on phones, no visible scroll bar. */
   .strip { @apply relative -mx-4 flex gap-3 overflow-x-auto px-4 py-1 sm:-mx-1 sm:px-1; scrollbar-width: none; scroll-padding-inline: 1rem; }
   .strip::-webkit-scrollbar { display: none; }
   /* The collar tag: pets are marigold, street friends are cream. The only pill in the app. */
-  .tag { @apply inline-flex min-h-9 max-w-full items-center gap-1.5 rounded-full bg-marigold py-1 pr-3.5 pl-2.5 font-head text-[16px] font-bold text-ink transition-transform active:scale-95; }
+  .tag { @apply relative inline-flex min-h-9 max-w-full items-center gap-1.5 rounded-full bg-marigold py-1 pr-3.5 pl-2.5 font-head text-base font-bold text-ink transition-transform active:scale-95; }
   .tag::before { content: ""; @apply size-[11px] shrink-0 rounded-full border-[2.5px] border-ink bg-card; }
+  /* A finger-sized area around a small tag. */
+  .tag::after { content: ""; @apply absolute -inset-1; }
   .tag-street { @apply bg-card; }
   /* Doors: every animal picture sits in an arch. People stay round. */
   .arch { @apply block overflow-hidden rounded-t-full rounded-b-[14%_11%]; }

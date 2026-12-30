@@ -29,7 +29,7 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
   const [open, setOpen] = useState(true);
   const wide = useMediaQuery("(min-width: 640px)");
   const change = (v: boolean) => { if (!v) { setOpen(false); setTimeout(onClose, 240); } };
-  const body = <><div className="mb-4 flex items-start gap-3"><h2 className="flex-1 pt-1.5 text-[23px] [overflow-wrap:anywhere]">{title}</h2><button onClick={() => change(false)} aria-label="Close" className="icon-btn -mt-0.5 -mr-2"><X aria-hidden /></button></div>{children}</>;
+  const body = <><div className="mb-4 flex items-start gap-3"><h2 className="flex-1 pt-1.5 text-item [overflow-wrap:anywhere]">{title}</h2><button onClick={() => change(false)} aria-label="Close" className="icon-btn -mt-0.5 -mr-2"><X aria-hidden /></button></div>{children}</>;
   return wide
     ? <Dialog isOpen={open} onOpenChange={change} width={460} maxHeight="86dvh" padding={5} aria-label={title}>{body}</Dialog>
     : <BottomSheet isOpen={open} onOpenChange={change} label={title} height="hug" padding={4}><div className="pb-[env(safe-area-inset-bottom)]">{body}</div></BottomSheet>;

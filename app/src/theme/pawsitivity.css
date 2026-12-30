@@ -169,7 +169,7 @@
     --font-family-heading: var(--font-display, system-ui), system-ui, sans-serif;
     --size-element-sm: 38px;
     --size-element-md: 46px;
-    --size-element-lg: 56px;
+    --size-element-lg: 52px;
     --radius-inner: 10px;
     --radius-element: 14px;
     --radius-container: 20px;
@@ -350,6 +350,7 @@
 
   .astryx-button {
     font-weight: 600;
+    padding-inline: 16px;
   }
 
   .astryx-button[data-variant="destructive"] {

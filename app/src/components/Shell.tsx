@@ -42,7 +42,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-card focus:p-3">Skip to content</a>
       <header className={`z-20 pt-[env(safe-area-inset-top)] ${top ? "" : "hidden md:block"} ${landing ? "bg-blush" : "bg-paper md:sticky md:top-0"}`}>
         <div className="mx-auto flex h-16 max-w-[1360px] items-center gap-2 px-4 sm:px-8 md:h-20 md:gap-3">
-          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-[21px] font-bold tracking-[-.01em] md:text-[24px]"><Logo className="size-8 md:size-9" />{APP}</Link>
+          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-item font-bold tracking-[-.01em] md:text-part"><Logo className="size-8 md:size-9" />{APP}</Link>
           {isLocal && <TestMark />}
           {!joining && <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
             {NAV.filter(([, l]) => l !== "Post").map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} wide />)}
@@ -54,7 +54,7 @@ export function Shell({ children }: { children: ReactNode }) {
       </header>
       <Offline />
       <main id="main" tabIndex={-1} className={`w-full flex-1 outline-none ${landing ? "" : `mx-auto px-4 pt-1 sm:px-8 md:pt-6 ${width}`} ${landing ? "" : joining ? "pb-10" : "pb-28 md:pb-20"}`}>{body}</main>
-      {(landing || me !== null) && !joining && <footer className={`border-line text-soft ${landing ? "pb-20 md:pb-0" : "hidden border-t md:block"}`}><div className="mx-auto flex max-w-[1360px] flex-wrap items-center gap-x-6 gap-y-1 px-4 py-5 text-[15px] sm:px-8"><span className="mr-auto">Every animal on your lane</span><Link href="/privacy/" className="py-2 hover:underline">Privacy</Link><Link href="/terms/" className="py-2 hover:underline">Terms</Link></div></footer>}
+      {(landing || me !== null) && !joining && <footer className={`border-line text-soft ${landing ? "pb-20 md:pb-0" : "hidden border-t md:block"}`}><div className="mx-auto flex max-w-[1360px] flex-wrap items-center gap-x-6 gap-y-1 px-4 py-5 text-small sm:px-8"><span className="mr-auto">Every animal on your lane</span><Link href="/privacy/" className="py-2 hover:underline">Privacy</Link><Link href="/terms/" className="py-2 hover:underline">Terms</Link></div></footer>}
       {!joining && <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:hidden">
         {NAV.map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} />)}
       </nav>}
@@ -70,13 +70,13 @@ const TestMark = () => <span className="chip w-fit bg-marigold text-ink max-[359
 
 function NavItem({ href, label, Icon, on, badge, wide }: { href: string; label: string; Icon: typeof House; on: boolean; badge?: number; wide?: boolean }) {
   const post = label === "Post";
-  const n = !!badge && <span className="absolute -top-1.5 -right-2.5 min-w-5 rounded-full bg-rose ring-2 ring-paper px-1 text-center text-[12px] leading-5 font-semibold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>;
+  const n = !!badge && <span className="absolute -top-1.5 -right-2.5 min-w-5 rounded-full bg-rose ring-2 ring-paper px-1 text-center text-mini leading-5 font-semibold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>;
   if (wide) return (
     <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-11 items-center gap-2 rounded-[14px] px-3 font-semibold transition-colors lg:px-4 ${on ? "bg-ink text-paper" : "text-ink hover:bg-ink/8"}`}>
-      <Icon size={20} strokeWidth={2.2} aria-hidden className="hidden lg:block" />{label}{!!badge && <span className="min-w-5 rounded-full bg-rose px-1.5 text-center text-[12px] leading-5 font-bold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>}
+      <Icon size={20} strokeWidth={2.2} aria-hidden className="hidden lg:block" />{label}{!!badge && <span className="min-w-5 rounded-full bg-rose px-1.5 text-center text-mini leading-5 font-bold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>}
     </Link>);
   return (
-    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-16 flex-col items-center justify-center gap-0.5 text-[13px] focus-visible:-outline-offset-4 ${on ? "font-bold text-berry" : "font-medium text-soft"}`}>
+    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-16 flex-col items-center justify-center gap-0.5 text-nav focus-visible:-outline-offset-4 ${on ? "font-bold text-berry" : "font-medium text-soft"}`}>
       {post ? <span className="grid h-8 w-12 place-items-center rounded-xl bg-berry text-white transition-transform active:scale-95"><Icon size={22} strokeWidth={2.6} aria-hidden /></span>
         : <span className="relative grid h-8 place-items-center"><Icon size={24} strokeWidth={on ? 2.6 : 2} aria-hidden />{n}</span>}{label}
     </Link>
@@ -90,7 +90,7 @@ function Offline() {
     addEventListener("online", f); addEventListener("offline", f);
     return () => { removeEventListener("online", f); removeEventListener("offline", f); };
   }, []);
-  return <div role="status">{off && <p className="flex items-center justify-center gap-2 bg-ink px-4 py-2 text-[15px] text-white"><WifiOff size={18} aria-hidden />You are offline. New photos will load when you are back.</p>}</div>;
+  return <div role="status">{off && <p className="flex items-center justify-center gap-2 bg-ink px-4 py-2 text-small text-white"><WifiOff size={18} aria-hidden />You are offline. New photos will load when you are back.</p>}</div>;
 }
 
 function Gate({ title, text, children }: { title: string; text: string; children?: ReactNode }) {

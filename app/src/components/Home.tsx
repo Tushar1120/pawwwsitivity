@@ -66,7 +66,7 @@ function Nudge({ user }: { user: ActiveMe }) {
   if (!n || !user.tour_done) return null;
   return (
     <aside aria-label="Reminder" className="relative mb-5 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-3xl bg-marigold p-5 pr-14 lg:mb-0 lg:p-6 lg:pr-14">
-      <div className="min-w-[13rem] flex-1"><h2 className="text-[21px] lg:text-[24px]">{n.t}</h2><p className="mt-1 leading-snug">{n.s}</p></div>
+      <div className="min-w-[13rem] flex-1"><h2 className="text-item lg:text-part">{n.t}</h2><p className="mt-1 leading-snug">{n.s}</p></div>
       <Link href={n.h} aria-label={`${n.b}: ${n.t}`} className="grid min-h-11 place-items-center rounded-[14px] bg-ink px-5 font-semibold text-paper transition-opacity hover:opacity-90">{n.b}</Link>
       <button aria-label="Not now" onClick={() => setHidden([...hidden, n.k])} className="icon-btn absolute top-2.5 right-2.5 hover:bg-ink/10 active:bg-ink/15"><X size={20} aria-hidden /></button></aside>
   );
@@ -82,19 +82,19 @@ function GuestHome() {
       <section className="bg-blush"><div className={`${wrap} grid gap-x-14 gap-y-8 pt-3 md:pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-end`}>
         <div className="lg:pb-[clamp(2rem,6vh,5rem)]">
           <h1 className="text-[clamp(2.4rem,12.4vw,5.4rem)] leading-none font-bold tracking-[-.02em] lg:text-[clamp(3.5rem,5.7vw,5rem)]">Who lives four doors down from you?</h1>
-          <p className="mt-4 mb-5 max-w-[29rem] text-[18px] leading-snug md:mt-6 md:mb-7 md:text-[20px]">Meet the pets and street animals of your part of Indore, and the people who love them.</p>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 max-sm:*:w-full"><Button href="/join/" variant="primary" size="lg" label="Join with an invite code" /><span className="text-[15px] max-sm:text-center">First 50 members are free for life.</span></div>
+          <p className="mt-4 mb-5 max-w-[29rem] text-read leading-snug md:mt-6 md:mb-7 md:text-item">Meet the pets and street animals of your part of Indore, and the people who love them.</p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 max-sm:*:w-full"><Button href="/join/" variant="primary" size="lg" label="Join with an invite code" /><span className="text-small max-sm:text-center">First 50 members are free for life.</span></div>
         </div>
-        <Doors {...lane} className="h-[clamp(13rem,56vw,25rem)] max-lg:-mx-1 lg:h-[clamp(24rem,64vh,35rem)]" />
+        <Doors {...lane} className="h-[clamp(13rem,56vw,25rem)] max-lg:-mx-1 lg:h-[clamp(24rem,calc(100svh-13.5rem),40rem)]" />
       </div></section>
       <WhoOpened met={lane.met} />
       <section className={`${wrap} pt-16 md:pt-26`}><h2 className="mb-6 text-[clamp(2.1rem,4.4vw,3.3rem)] md:mb-10">There is a place here for you</h2>
         <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-4 lg:gap-5">{(Object.keys(ROLES) as Role[]).map((r, i) => <li key={r} className={`flex min-h-32 overflow-hidden rounded-3xl lg:min-h-0 lg:flex-col ${[1, 3].includes(i) ? "bg-blush" : "bg-petal"} ${i === 2 ? "md:max-lg:bg-blush" : i === 3 ? "md:max-lg:bg-petal" : ""}`}>
-          <div className="flex-1 self-center p-5 lg:min-h-36 lg:self-start lg:p-6"><h3 className="text-[23px] lg:text-[27px]">{ROLES[r].title}</h3><p className="mt-1.5 leading-snug">{ROLES[r].line}</p></div>
+          <div className="flex-1 self-center p-5 lg:min-h-36 lg:self-start lg:p-6"><h3 className="text-item lg:text-part">{ROLES[r].title}</h3><p className="mt-1.5 leading-snug">{ROLES[r].line}</p></div>
           <RolePic role={r} className="w-32 shrink-0 self-stretch rounded-tl-full sm:w-44 lg:h-72 lg:w-full lg:rounded-none" /></li>)}</ul></section>
       <section className={`${wrap} pt-16 pb-16 md:pt-26 md:pb-24`}><h2 className="mb-6 text-[clamp(2.1rem,4.4vw,3.3rem)] md:mb-10">Fresh from Indore</h2><Feed /></section>
-      <section className="bg-berry text-white"><div className={`${wrap} flex flex-wrap items-center justify-between gap-x-10 gap-y-6 py-14 md:py-20`}><div><h2 className="text-[clamp(2.1rem,4.4vw,3.3rem)]">See everyone near you</h2><p className="mt-3 max-w-xl text-[18px]">Members see every photo, who lives in their area, vets, and feeding spots.</p></div>
-        <Link href="/join/" className="grid min-h-14 place-items-center rounded-[14px] bg-card px-7 text-[17px] font-semibold text-ink transition-colors hover:bg-petal max-sm:w-full">Join with an invite code</Link></div></section>
+      <section className="bg-berry text-white"><div className={`${wrap} flex flex-wrap items-center justify-between gap-x-10 gap-y-6 py-14 md:py-20`}><div><h2 className="text-[clamp(2.1rem,4.4vw,3.3rem)]">See everyone near you</h2><p className="mt-3 max-w-xl text-read">Members see every photo, who lives in their area, vets, and feeding spots.</p></div>
+        <Link href="/join/" className="grid min-h-14 place-items-center rounded-[14px] bg-card px-7 text-read font-semibold text-ink transition-colors hover:bg-petal max-sm:w-full">Join with an invite code</Link></div></section>
     </>
   );
 }
@@ -136,7 +136,7 @@ function Feed() {
 
   return (
     <section aria-label="Photos">
-      {user && <div role="group" aria-label="Whose photos" className="mb-5 flex gap-5 font-head text-[23px] font-bold tracking-[-.01em] sm:mb-7 sm:gap-8 sm:text-[30px]">{SCOPES.map(([k, l]) => <button key={k} aria-pressed={scope === k} onClick={() => setScope(k)} className={`min-h-11 border-b-[5px] pb-0.5 leading-none transition-colors ${scope === k ? "border-marigold" : "border-transparent font-semibold text-soft hover:text-ink"}`}>{l}</button>)}</div>}
+      {user && <div role="group" aria-label="Whose photos" className="mb-5 flex gap-5 font-head text-item font-bold tracking-[-.01em] sm:mb-7 sm:gap-8 sm:text-name">{SCOPES.map(([k, l]) => <button key={k} aria-pressed={scope === k} onClick={() => setScope(k)} className={`min-h-11 border-b-[5px] pb-0.5 leading-none transition-colors ${scope === k ? "border-marigold" : "border-transparent font-semibold text-soft hover:text-ink"}`}>{l}</button>)}</div>}
       {!!posts?.length && <div className="flex items-start gap-x-7">{Array.from({ length: Math.min(cols, posts.length) }, (_, c) => <div key={c} className="grid min-w-0 flex-1 gap-9 md:gap-11">{posts.map((p, i) => i % cols === c && card(p, i))}</div>)}</div>}
       {err ? <Problem text={err} retry={() => { setErr(null); load(posts ?? []); }} /> : !posts || (user && !end && posts.length) ? <div className={posts ? "mt-9" : ""}><Loading as="feed" /></div> : null}
       {posts?.length === 0 && !err && <Empty title={scope === "following" ? "Follow people to fill this feed" : scope === "area" ? `No photos from ${user?.area} yet` : "No photos here yet"}><p className="mb-4">{scope === "following" ? "Open someone's profile and tap Follow." : "Be the first. A street dog counts."}</p>{user && (scope === "following" ? <Button href="/nearby/?show=people" variant="primary" label="Find people nearby" /> : <Button href="/create/" variant="primary" label="Post a photo" />)}</Empty>}
