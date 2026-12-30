@@ -52,7 +52,7 @@ function Edit({ pet, areas, kind0, area0 }: { pet: Pet | null; areas: Area[]; ki
         <div className="grid gap-5 sm:grid-cols-2">
           <SelectF name="species" label="Animal" value={f.species} onChange={(v) => setF((x) => ({ ...x, species: v as Species }))} options={Object.entries(SPECIES).map(([value, v]) => ({ value, label: v.one }))} />
           <AreaF label={street ? "Area where they live" : "Area"} areas={areas} value={f.area_id} onChange={(v) => setF((x) => ({ ...x, area_id: v }))} />
-          <div><TextF name="breed" label="Breed" optional max={60} value={f.breed} onChange={set("breed")} />{!f.breed && BREEDS[f.species] && <div className="strip mt-2 gap-2">{BREEDS[f.species]!.map((b) => <button type="button" key={b} className="min-h-9 shrink-0 rounded-lg bg-mint px-3 text-[15px] hover:bg-line" onClick={() => set("breed")(b)}>{b}</button>)}</div>}</div>
+          <div><TextF name="breed" label="Breed" optional max={60} value={f.breed} onChange={set("breed")} />{!f.breed && BREEDS[f.species] && <div className="strip mt-2 gap-2">{BREEDS[f.species]!.map((b) => <button type="button" key={b} className="min-h-9 shrink-0 rounded-lg bg-petal px-3 text-[15px] hover:bg-line" onClick={() => set("breed")(b)}>{b}</button>)}</div>}</div>
           <SelectF name="sex" label="Male or female" optional value={f.sex} onChange={set("sex")} options={[...opts(["Male", "Female"]), { value: "unknown", label: "Not sure" }]} />
           {!street && <DateF name="born_on" label="Birthday" optional hint="A rough date is fine." max={today} value={f.born_on} onChange={set("born_on")} />}
           <SelectF name="size" label="Size" optional value={f.size} onChange={set("size")} options={opts(["Small", "Medium", "Large"])} />

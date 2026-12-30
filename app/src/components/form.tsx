@@ -129,7 +129,7 @@ export function PhotoField({ value, onChange, fallback }: { value: string | null
   const input = useRef<HTMLInputElement>(null);
   return (
     <div className="flex items-center gap-4">
-      <span className="block size-24 shrink-0 overflow-hidden rounded-full bg-mint"><Pic path={value} fallback={fallback} /></span>
+      <span className="block size-24 shrink-0 overflow-hidden rounded-full bg-petal"><Pic path={value} fallback={fallback} /></span>
       <div className="flex flex-wrap gap-2">
         <Button label={value ? "Change photo" : "Add photo"} icon={<Camera size={20} aria-hidden />} isLoading={busy} onClick={() => input.current?.click()} />
         <input ref={input} type="file" accept="image/*" className="hidden" aria-label="Photo" onChange={async (e) => {

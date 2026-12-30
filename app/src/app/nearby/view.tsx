@@ -46,26 +46,26 @@ function Nearby() {
 
   return (
     <><PageHead title="Nearby" />
-      <AreaF hidden areas={areas.data ?? []} value={area} onChange={(v) => setAreaQ(String(v))} />
+      <div className="max-w-md"><AreaF hidden areas={areas.data ?? []} value={area} onChange={(v) => setAreaQ(String(v))} /></div>
       {error ? <Problem text={error} retry={reload} /> : !n ? <div className="mt-5"><Loading as="grid" /></div> : <div aria-busy={stale} className={`transition-opacity ${stale ? "opacity-50" : ""}`}>
-        <section className="mt-4 rounded-2xl bg-mint p-5"><p className="font-head text-[24px] leading-[1.15] font-semibold text-balance">{here ? `${here[0].toUpperCase()}${here.slice(1)} in ${n.area}` : `Nobody in ${n.area} yet`}</p>
-          {n.has_location ? <p className="mt-2">{n.around ? `Within about 1 km of you: ${listed(counted(n.around))}.` : "No other pets within about 1 km of you yet."} <button className="link min-h-11" disabled={busy} onClick={locate}>{busy ? "Finding you…" : "Update my location"}</button></p>
-            : <><p className="mt-2 mb-4">Want to know how many live within 1 km of you? Your location is rounded to about 100&nbsp;m and is never shown to anyone.</p><Button variant="primary" icon={<LocateFixed size={20} aria-hidden />} label="Use my location" isLoading={busy} onClick={locate} /></>}</section>
-        <div className="-mx-4 my-5 sm:mx-0"><TabList value={tab} onChange={setTab} hasDivider edge="bleed" aria-label="What to show">{TABS.map(([k, l]) => <Tab key={k} value={k} label={l} panelId="near-panel" />)}</TabList></div>
+        <section className="mt-4 grid gap-x-10 gap-y-3 rounded-3xl bg-blush p-6 md:grid-cols-[1.2fr_1fr] md:items-end md:p-8"><p className="font-head text-[clamp(1.75rem,4.4vw,2.9rem)] leading-[1.04] font-bold tracking-[-.025em] text-balance">{here ? `${here[0].toUpperCase()}${here.slice(1)} in ${n.area}` : `Nobody in ${n.area} yet`}</p>
+          {n.has_location ? <p>{n.around ? `Within about 1 km of you: ${listed(counted(n.around))}.` : "No other pets within about 1 km of you yet."} <button className="link min-h-11" disabled={busy} onClick={locate}>{busy ? "Finding you…" : "Update my location"}</button></p>
+            : <div><p className="mb-4">Want to know how many live within 1 km of you? Your location is rounded to about 100&nbsp;m and is never shown to anyone.</p><Button variant="primary" icon={<LocateFixed size={20} aria-hidden />} label="Use my location" isLoading={busy} onClick={locate} /></div>}</section>
+        <div className="-mx-4 my-6 sm:mx-0"><TabList value={tab} onChange={setTab} hasDivider edge="bleed" aria-label="What to show">{TABS.map(([k, l]) => <Tab key={k} value={k} label={l} panelId="near-panel" />)}</TabList></div>
         <div id="near-panel">
-          {tab === "animals" && (n.pets.length + n.street.length ? <div className="grid gap-9">
+          {tab === "animals" && (n.pets.length + n.street.length ? <div className="grid gap-12">
             {!!n.street.length && <Section title="Street friends" action={{ href: "/pet/edit/?kind=street", label: "Add one" }}><PetGrid pets={n.street} /></Section>}
             {!!n.pets.length && <Section title="Pets"><PetGrid pets={n.pets} /></Section>}</div>
             : <Empty title={`No animals in ${n.area} yet`}><p className="mb-4">Know a dog or cat here? Add the first one.</p><Button href="/pet/edit/?kind=street" variant="primary" label="Add a street friend" /></Empty>)}
-          {tab === "people" && (n.people.length ? n.people.map((p) => <PersonRow key={p.id} p={p} />) : <Empty title={`No other members in ${n.area} yet`}><p>Know someone here who loves animals? Tell them about Pawsitivity.</p></Empty>)}
+          {tab === "people" && (n.people.length ? <div className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{n.people.map((p) => <PersonRow key={p.id} p={p} />)}</div> : <Empty title={`No other members in ${n.area} yet`}><p>Know someone here who loves animals? Tell them about Pawsitivity.</p></Empty>)}
           {tab === "places" && <>
             <div role="group" aria-label="Kind of place" className="strip mb-3 gap-2"><ToggleButton size="sm" label="All" isPressed={!kind} onPressedChange={() => setKind("")} />{(Object.keys(KINDS) as Listing["kind"][]).map((k) => <ToggleButton size="sm" key={k} label={KINDS[k]} isPressed={kind === k} onPressedChange={() => setKind(k)} />)}</div>
             {places.error ? <Problem text={places.error} retry={places.reload} /> : !places.data ? <Loading as="rows" /> : <>
-              {local.map((l) => <ListingRow key={l.id} l={l} />)}{!local.length && <p className="py-3 text-soft">None in {n.area} yet.</p>}
-              {!!other.length && <><h2 className="h-sec mt-7 mb-1">In other areas</h2>{other.map((l) => <ListingRow key={l.id} l={l} />)}</>}</>}
+              <div className="grid gap-3 md:grid-cols-2">{local.map((l) => <ListingRow key={l.id} l={l} />)}</div>{!local.length && <p className="py-3 text-soft">None in {n.area} yet.</p>}
+              {!!other.length && <><h2 className="h-sec mt-7 mb-1">In other areas</h2><div className="mt-3 grid gap-3 md:grid-cols-2">{other.map((l) => <ListingRow key={l.id} l={l} />)}</div></>}</>}
             <div className="mt-6 border-t border-line pt-5"><p className="mb-3">Run a clinic or shop, or look after pets? A listing is free.</p><Button href="/place/edit/" icon={<Plus size={20} aria-hidden />} label="Add your listing" /></div></>}
           {tab === "spots" && <>
-            {n.spots.length ? <ul className="grid gap-3">{n.spots.map((s) => { const fresh = s.filled_at && Date.now() - Date.parse(s.filled_at) < 12 * 36e5; return <li key={s.id} className="panel"><div className="flex gap-3.5"><span aria-hidden className={`grid size-12 shrink-0 place-items-center rounded-xl ${fresh ? "bg-leaf text-white" : "bg-blush text-rose"}`}>{fresh ? <Soup /> : <Bone />}</span><div className="min-w-0 flex-1"><h2 className="text-[19px] [overflow-wrap:anywhere]">{s.landmark}</h2>{s.note && <p>{s.note}</p>}
+            {n.spots.length ? <ul className="grid gap-3 md:grid-cols-2 md:gap-4">{n.spots.map((s) => { const fresh = s.filled_at && Date.now() - Date.parse(s.filled_at) < 12 * 36e5; return <li key={s.id} className="panel"><div className="flex gap-3.5"><span aria-hidden className={`grid size-12 shrink-0 place-items-center rounded-xl ${fresh ? "bg-ink text-paper" : "bg-marigold text-ink"}`}>{fresh ? <Soup /> : <Bone />}</span><div className="min-w-0 flex-1"><h2 className="text-[19px] [overflow-wrap:anywhere]">{s.landmark}</h2>{s.note && <p>{s.note}</p>}
               <p className="note">{s.status === "pending" ? "Being checked. Only you can see this." : s.filled_at ? `Last filled ${ago(s.filled_at)}` : "Not filled yet"}</p></div></div>
               {s.status === "approved" && <div className="mt-3 flex gap-2"><Button variant={fresh ? "secondary" : "primary"} label="I filled it now" clickAction={async () => { try { await api("fill_spot", { p_id: s.id }); await reload(); toast("Thank you for feeding them."); } catch (e) { oops(e); } }} /><Button variant="ghost" label="Report" onClick={() => setRep(s.id)} /></div>}</li>; })}</ul>
               : <Empty title={`No feeding spots in ${n.area} yet`}><p>A feeding spot is a bowl or place where people leave food and water for street animals.</p></Empty>}

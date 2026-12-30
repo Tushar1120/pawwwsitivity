@@ -30,7 +30,7 @@ function Edit({ l, areas }: { l: Listing | null; areas: Area[] }) {
         onSend={async () => { const id = await api<string>("save_listing", { p: { ...f, id: l?.id } }); await refresh(); toast("Saved."); router.replace(`/place/?id=${id}`); }}>
         <SelectF name="kind" label="Type" value={f.kind} onChange={(v) => setF((x) => ({ ...x, kind: v as Listing["kind"], services: [] }))} options={Object.entries(KINDS).map(([value, label]) => ({ value, label }))} />
         <TextF name="name" label="Name" max={80} autoCapitalize="words" value={f.name} onChange={set("name")} />
-        <PhotoField value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<span className="grid size-full place-items-center text-leaf"><Store aria-hidden /></span>} />
+        <PhotoField value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<span className="grid size-full place-items-center text-berry"><Store aria-hidden /></span>} />
         <Picks label="Services" options={SERVICES[f.kind]} value={f.services} max={9} onChange={(services) => setF({ ...f, services })} />
         <div className="grid gap-3"><TextF name="phone" label="Phone" hint="Members can see this number." type="tel" inputMode="tel" autoComplete="tel" value={f.phone} onChange={set("phone")} />
           <CheckF name="whatsapp" label="This number is on WhatsApp" value={f.whatsapp} onChange={(whatsapp) => setF({ ...f, whatsapp })} /></div>

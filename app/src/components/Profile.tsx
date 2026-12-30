@@ -25,23 +25,23 @@ export function Profile({ id, own }: { id: string; own?: boolean }) {
     setBusy(true); setData({ ...p, followed: !p.followed, followers: p.followers + (p.followed ? -1 : 1) });
     try { await api("toggle_follow", { p_user: p.id }); await reload(); } catch (e) { setData(p); oops(e); } setBusy(false);
   };
-  const stat = (n: number, l: string) => <span><b className="font-head text-[19px] font-semibold tabular-nums">{n}</b> <span className="text-soft">{l}</span></span>;
+  const stat = (n: number, l: string) => <span><b className="font-head text-[22px] font-bold tabular-nums">{n}</b> <span className="text-soft">{l}</span></span>;
   const mix = (n: number, one: string) => stat(n, count(n, one).replace(/^\d+ /, ""));
   return (
     <>{head}
       <div className="grid gap-9">
-        <header>
-          <div className="flex items-center gap-4"><Avatar p={p} className="size-[84px] text-3xl" /><div className="min-w-0 flex-1">{own ? <h1 className="text-[25px] [overflow-wrap:anywhere]">{p.name}</h1> : <p className="font-head text-[22px] leading-tight font-semibold [overflow-wrap:anywhere]">{p.name}</p>}<p className="text-soft">{ROLES[p.role].title}, {p.area}</p>
-            {p.founder && <span className="chip mt-1.5 bg-brass">Founding member {p.member_no}</span>}</div>
-            {own && <Link href="/settings/" aria-label="Settings" className="icon-btn self-start"><Settings aria-hidden /></Link>}</div>
+        <header className="rounded-3xl bg-blush p-5 sm:p-8">
+          <div className="flex items-center gap-4 sm:gap-6"><Avatar p={p} className="size-[84px] bg-card text-4xl sm:size-28 sm:text-5xl" /><div className="min-w-0 flex-1">{own ? <h1 className="text-[29px] sm:text-[40px] [overflow-wrap:anywhere]">{p.name}</h1> : <p className="font-head text-[27px] leading-tight font-bold sm:text-[36px] [overflow-wrap:anywhere]">{p.name}</p>}<p className="text-soft">{ROLES[p.role].title}, {p.area}</p>
+            {p.founder && <span className="chip mt-1.5 bg-marigold">Founding member {p.member_no}</span>}</div>
+            {own && <Link href="/settings/" aria-label="Settings" className="icon-btn self-start hover:bg-card/60 active:bg-card"><Settings aria-hidden /></Link>}</div>
           {p.bio && <p className="mt-4 [overflow-wrap:anywhere]">{p.bio}</p>}
           <p className="mt-4 flex flex-wrap gap-x-6">{mix(p.followers, "follower")}{stat(p.following, "following")}</p>
-          <div className="mt-4 flex gap-2 *:flex-1 sm:*:flex-none">{p.mine ? <><Button href="/settings/" label="Edit profile" />{user?.is_admin && <Button href="/admin/" label="Admin" />}</>
+          <div className="mt-4 flex gap-2 *:flex-1 sm:*:flex-none">{p.mine ? <><Button href="/settings/" label="Edit profile" className="bg-card" />{user?.is_admin && <Button href="/admin/" label="Admin" className="bg-card" />}</>
             : <Button variant={p.followed ? "secondary" : "primary"} label={p.followed ? "Following" : "Follow"} aria-pressed={p.followed} isDisabled={busy} onClick={follow} />}</div>
         </header>
         {(p.mine || !!pets.length) && <Section title="Pets"><PetStrip label="Pets" pets={pets} add={p.mine ? { href: "/pet/edit/?kind=pet", label: "Add a pet" } : undefined} /></Section>}
         {(p.mine || !!street.length) && <Section title="Street friends">{p.mine && !street.length && <p className="note -mt-2 mb-3">Know a dog or cat on your lane? Give them a profile.</p>}<PetStrip label="Street friends" pets={street} add={p.mine ? { href: "/pet/edit/?kind=street", label: "Add one" } : undefined} /></Section>}
-        {(!!p.listings.length || (p.mine && (p.role === "care" || p.role === "business"))) && <Section title="Listings" action={p.mine && { href: "/place/edit/", label: "Add a listing" }}>{p.listings.length ? p.listings.map((l) => <ListingRow key={l.id} l={l} />) : <p className="text-soft">Tell people nearby about your work. It is free.</p>}</Section>}
+        {(!!p.listings.length || (p.mine && (p.role === "care" || p.role === "business"))) && <Section title="Listings" action={p.mine && { href: "/place/edit/", label: "Add a listing" }}>{p.listings.length ? <div className="grid gap-3 md:grid-cols-2">{p.listings.map((l) => <ListingRow key={l.id} l={l} />)}</div> : <p className="text-soft">Tell people nearby about your work. It is free.</p>}</Section>}
         <Section title="Photos" action={p.mine && !!p.posts.length && { href: "/create/", label: "New post" }}>{p.posts.length ? <PhotoGrid posts={p.posts} /> : p.mine ? <Empty title="Your first photo goes here"><p className="mb-4">Your own pet, or a street dog you met today.</p><Button href="/create/" variant="primary" label="Post a photo" /></Empty> : <p className="text-soft">No photos yet.</p>}</Section>
       </div></>
   );

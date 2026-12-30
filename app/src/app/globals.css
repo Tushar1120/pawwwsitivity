@@ -8,18 +8,21 @@
 @theme inline {
   --color-*: initial;
   --color-white: #ffffff;
-  --color-paper: #f5f8f2;
-  --color-ink: #21352b;
-  --color-soft: #54665b;
-  --color-line: #d5e0d3;
-  --color-leaf: #33694c;
-  --color-leaf-dark: #28543d;
-  --color-mint: #e1eee0;
-  --color-rose: #a13f57;
-  --color-blush: #f8e4e7;
-  --color-brass: #f0c46b;
-  --font-sans: var(--font-mukta), system-ui, sans-serif;
-  --font-head: var(--font-baloo), system-ui, sans-serif;
+  --color-paper: #fff2e4;
+  --color-card: #fffaf4;
+  --color-ink: #42182a;
+  --color-soft: #6f3f4b;
+  --color-line: #f0d3c6;
+  --color-petal: #fbe0d8;
+  --color-blush: #f7c8c0;
+  --color-coral: #f08b8e;
+  --color-rose: #b8304f;
+  --color-berry: #a52843;
+  --color-berry-dark: #861d35;
+  --color-marigold: #f6b95a;
+  --color-alarm: #a3270f;
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-head: var(--font-display), system-ui, sans-serif;
   --animate-rise: rise .26s cubic-bezier(.2, .8, .3, 1) both;
 }
 
@@ -28,12 +31,12 @@
 @media (min-width: 48rem) { :root { --bar: 0px; } }
 
 @layer base {
-  html { color-scheme: light; background: #f5f8f2; -webkit-tap-highlight-color: rgb(51 105 76 / .12); scroll-padding: 5rem 0 6rem; }
-  body { color: #21352b; font-family: var(--font-mukta), system-ui, sans-serif; font-size: 16px; line-height: 1.5; background: #f5f8f2; }
+  html { color-scheme: light; background: #fff2e4; -webkit-tap-highlight-color: rgb(165 40 67 / .12); scroll-padding: 5rem 0 6rem; }
+  body { color: #42182a; font-family: var(--font-body), system-ui, sans-serif; font-size: 16px; line-height: 1.5; background: #fff2e4; }
   button, a, label, summary { touch-action: manipulation; }
   button:not(:disabled), summary { cursor: pointer; }
-  :focus-visible { outline: 3px solid #a13f57; outline-offset: 2px; }
-  ::selection { background: #f0c46b; color: #21352b; }
+  :focus-visible { outline: 3px solid #42182a; outline-offset: 2px; }
+  ::selection { background: #f6b95a; color: #42182a; }
 }
 
 @layer components {
@@ -42,36 +45,40 @@
   /* The theme colours every plain p and heading; ours take the colour and size of what they sit in. */
   :where(p, h1, h2, h3):not([class*="astryx-"]) { color: inherit; }
   :where(p):not([class*="astryx-"]) { font-size: inherit; line-height: inherit; }
-  :where(h1, h2, h3):not([class*="astryx-"]) { line-height: 1.15; text-wrap: balance; }
-  .h-page { @apply text-[27px] sm:text-[32px]; }
-  .h-sec { @apply text-[20px]; }
+  :where(h1, h2, h3):not([class*="astryx-"]) { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+  .h-page { @apply text-[32px] sm:text-[44px]; }
+  .h-sec { @apply text-[23px] sm:text-[26px]; }
   .note { @apply text-[15px] text-soft; }
-  .panel { @apply rounded-2xl border border-line bg-white p-4 sm:p-5; }
-  .row { @apply -mx-2 flex items-center gap-3 rounded-xl px-2 py-2.5 transition-colors hover:bg-mint/60 active:bg-mint; }
-  .link { @apply font-semibold text-leaf underline decoration-leaf/35 underline-offset-4 hover:decoration-leaf; }
-  .icon-btn { @apply grid size-11 shrink-0 place-items-center rounded-xl transition-colors hover:bg-mint active:bg-line; }
+  .panel { @apply rounded-3xl bg-card p-5 sm:p-6; }
+  .row { @apply -mx-2 flex items-center gap-3 rounded-2xl px-2 py-2.5 transition-colors hover:bg-petal/70 active:bg-petal; }
+  .link { @apply font-semibold text-berry underline decoration-berry/40 underline-offset-4 hover:decoration-berry; }
+  .icon-btn { @apply grid size-11 shrink-0 place-items-center rounded-xl transition-colors hover:bg-petal active:bg-blush; }
   .chip { @apply inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 text-[14px] font-semibold; }
   /* Sideways strips: bleed to the screen edge on phones, no visible scroll bar. */
   .strip { @apply relative -mx-4 flex gap-3 overflow-x-auto px-4 py-1 sm:-mx-1 sm:px-1; scrollbar-width: none; scroll-padding-inline: 1rem; }
   .strip::-webkit-scrollbar { display: none; }
-  /* The collar tag: a little name plate hanging from a ring. The only pill in the app. */
-  .tag { @apply inline-flex min-h-9 max-w-full items-center gap-1.5 rounded-full border border-ink/15 bg-brass py-1 pr-3.5 pl-2.5 font-head text-[15px] font-semibold text-ink transition-transform active:scale-95; }
-  .tag::before { content: ""; @apply size-2.5 shrink-0 rounded-full border-2 border-ink/70 bg-white; }
-  .tag-street { @apply bg-blush; }
+  /* The collar tag: pets are marigold, street friends are cream. The only pill in the app. */
+  .tag { @apply inline-flex min-h-9 max-w-full items-center gap-1.5 rounded-full bg-marigold py-1 pr-3.5 pl-2.5 font-head text-[16px] font-bold text-ink transition-transform active:scale-95; }
+  .tag::before { content: ""; @apply size-[11px] shrink-0 rounded-full border-[2.5px] border-ink bg-card; }
+  .tag-street { @apply bg-card; }
+  /* Doors: every animal picture sits in an arch. People stay round. */
+  .arch { @apply block overflow-hidden rounded-t-full rounded-b-[14%_11%]; }
 }
 
-@keyframes wag { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(13deg); } }
-@keyframes peek { from { transform: translateY(55%); } to { transform: none; } }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @keyframes heart { 0% { opacity: 0; transform: scale(.5); } 25% { opacity: 1; transform: scale(1.12); } 45%, 70% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.05); } }
 @keyframes swing { 0% { transform: rotate(0); } 30% { transform: rotate(9deg); } 60% { transform: rotate(-6deg); } 100% { transform: rotate(0); } }
-.wag { animation: wag .55s ease-in-out 6; transform-box: fill-box; transform-origin: 0% 100%; }
-.peek { animation: peek .34s .1s cubic-bezier(.2, .9, .3, 1.2) both; }
 .heart { animation: heart .8s ease-out both; }
 .swing { animation: swing .7s ease-in-out both; transform-origin: 50% 0; }
-.door { transition: transform .32s cubic-bezier(.3, .7, .3, 1); transform-box: fill-box; transform-origin: 0% 50%; }
+/* A door swings on its left hinge, slowly enough to see who is inside. */
+.door { transition: transform .7s cubic-bezier(.45, .05, .2, 1); transform-origin: 0 50%; backface-visibility: hidden; }
+.door-open { transform: perspective(900px) rotateY(-100deg); }
+.knock:not(.is-open):hover .door { transform: perspective(900px) rotateY(-14deg); }
 @media (prefers-reduced-motion: reduce) {
-  .wag, .peek, .swing, .animate-rise { animation: none; }
+  .swing, .animate-rise { animation: none; }
   .heart { animation-duration: .01s; }
-  .door { transition: none; }
+  /* A door swings on its left hinge, slowly enough to see who is inside. */
+.door { transition: transform .7s cubic-bezier(.45, .05, .2, 1); transform-origin: 0 50%; backface-visibility: hidden; }
+.door-open { transform: perspective(900px) rotateY(-100deg); }
+.knock:not(.is-open):hover .door { transform: perspective(900px) rotateY(-14deg); }
 }

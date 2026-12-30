@@ -33,13 +33,13 @@ export function Tour() {
   };
   const done = async (go?: string) => { try { await api("save_profile", { p: { tour_done: true } }); await refresh(); } catch (e) { oops(e); } finally { if (go) router.push(go); } };
   if (!box) return null;
-  const side = innerWidth >= 768;
+  const side = innerWidth >= 768 /* the menu is on top */;
   const lastStep = i === STEPS.length - 1;
   return (
     <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-labelledby="tour-t" onKeyDown={trap}>
-      <div className="absolute rounded-2xl shadow-[0_0_0_9999px_rgb(25_41_33/.6)] transition-[left,top,width] duration-300 ease-out motion-reduce:transition-none" style={{ left: box.left - 2, top: box.top - 2, width: box.width + 4, height: box.height + 4 }} />
-      <div key={i} className="absolute w-[min(21rem,calc(100vw-2rem))] animate-rise rounded-2xl bg-white p-5" style={side ? { left: box.right + 18, top: Math.min(Math.max(16, box.top - 10), innerHeight - 240) } : { right: "1rem", left: "1rem", margin: "auto", bottom: innerHeight - box.top + 14 }}>
-        <div className="mb-3 flex gap-1.5" role="img" aria-label={`Step ${i + 1} of ${STEPS.length}`}>{STEPS.map((x, k) => <i key={x[0]} className={`h-1.5 flex-1 rounded-full ${k <= i ? "bg-leaf" : "bg-line"}`} />)}</div>
+      <div className="absolute rounded-2xl shadow-[0_0_0_9999px_rgb(42_14_26/.62)] transition-[left,top,width] duration-300 ease-out motion-reduce:transition-none" style={{ left: box.left - 2, top: box.top - 2, width: box.width + 4, height: box.height + 4 }} />
+      <div key={i} className="absolute w-[min(21rem,calc(100vw-2rem))] animate-rise rounded-2xl bg-card p-5" style={side ? { left: Math.max(16, Math.min(box.left, innerWidth - 352)), top: box.bottom + 14 } : { right: "1rem", left: "1rem", margin: "auto", bottom: innerHeight - box.top + 14 }}>
+        <div className="mb-3 flex gap-1.5" role="img" aria-label={`Step ${i + 1} of ${STEPS.length}`}>{STEPS.map((x, k) => <i key={x[0]} className={`h-1.5 flex-1 rounded-full ${k <= i ? "bg-berry" : "bg-line"}`} />)}</div>
         <h2 id="tour-t" className="text-[21px]">{title}</h2><p className="mt-1 mb-5">{text}</p>
         <div className="flex justify-between gap-2"><Button variant="ghost" label={lastStep ? "Later" : "Skip"} onClick={() => done()} />
           <Button ref={btn} variant="primary" label={lastStep ? "Open my profile" : "Next"} onClick={() => (lastStep ? done("/you/") : setI(i + 1))} /></div>

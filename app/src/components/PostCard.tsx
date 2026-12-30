@@ -26,7 +26,7 @@ export function useShare() {
 }
 
 /** Swipe on phones, arrow buttons with a mouse or keyboard. */
-function Photos({ post, alt, first, zoom, onLike, children }: { post: Post; alt: string; first?: boolean; zoom?: boolean; onLike: () => void; children: React.ReactNode }) {
+function Photos({ post, alt, first, zoom, square, onLike, children }: { post: Post; alt: string; first?: boolean; zoom?: boolean; square?: boolean; onLike: () => void; children: React.ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   const [i, setI] = useState(0); const [pop, setPop] = useState(0); const [big, setBig] = useState(false);
   const n = post.photos.length;
@@ -34,22 +34,22 @@ function Photos({ post, alt, first, zoom, onLike, children }: { post: Post; alt:
   const at = i; const label = (k: number) => (n > 1 ? `${alt}, ${k + 1} of ${n}` : alt);
   const img = (p: string, k: number) => <Pic path={p} alt={label(k)} eager={first && k === 0} fallback={<span className="grid size-full place-items-center text-soft"><Camera size={34} aria-hidden /><span className="sr-only">This photo did not load</span></span>} />;
   return (
-    <div className="group relative -mx-4 bg-mint sm:mx-0 sm:overflow-hidden sm:rounded-2xl" onDoubleClick={() => { if (zoom) return; setPop((x) => x + 1); if (!post.liked) onLike(); }}>
-      <div ref={box} onScroll={(e) => setI(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth))} className="flex aspect-square snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" tabIndex={n > 1 ? 0 : undefined} role={n > 1 ? "group" : undefined} aria-label={n > 1 ? `${n} photos` : undefined}>
+    <div className="group relative overflow-hidden rounded-3xl bg-petal" onDoubleClick={() => { if (zoom) return; setPop((x) => x + 1); if (!post.liked) onLike(); }}>
+      <div ref={box} onScroll={(e) => setI(Math.round(e.currentTarget.scrollLeft / e.currentTarget.clientWidth))} className={`flex snap-x ${square ? "aspect-square" : "aspect-[4/5]"} snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden`} tabIndex={n > 1 ? 0 : undefined} role={n > 1 ? "group" : undefined} aria-label={n > 1 ? `${n} photos` : undefined}>
         {post.photos.map((p, k) => <div key={p} className="size-full shrink-0 snap-center snap-always">{zoom ? <button className="size-full cursor-zoom-in focus-visible:-outline-offset-4" aria-label={`Open ${label(k)}`} onClick={() => setBig(true)}>{img(p, k)}</button> : img(p, k)}</div>)}
       </div>
       {!!pop && <Heart key={pop} aria-hidden className="heart pointer-events-none absolute inset-0 m-auto size-28 fill-rose text-white" strokeWidth={1.2} />}
       {n > 1 && <>
-        {at > 0 && <button aria-label="Previous photo" onClick={() => go(at - 1)} className="absolute top-1/2 left-3 hidden size-11 -translate-y-1/2 place-items-center rounded-xl bg-white/90 transition-colors hover:bg-white pointer-fine:grid"><ChevronLeft aria-hidden /></button>}
-        {at < n - 1 && <button aria-label="Next photo" onClick={() => go(at + 1)} className="absolute top-1/2 right-3 hidden size-11 -translate-y-1/2 place-items-center rounded-xl bg-white/90 transition-colors hover:bg-white pointer-fine:grid"><ChevronRight aria-hidden /></button>}
-        <span aria-hidden className="absolute top-3 right-3 flex gap-1 rounded-lg bg-ink/60 px-2 py-1.5">{post.photos.map((p, k) => <i key={p} className={`size-1.5 rounded-full ${k === at ? "bg-white" : "bg-white/45"}`} />)}</span></>}
-      <div className="absolute bottom-3 left-3 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-1.5" onDoubleClick={(e) => e.stopPropagation()}>{children}</div>
+        {at > 0 && <button aria-label="Previous photo" onClick={() => go(at - 1)} className="absolute top-1/2 left-3 hidden size-11 -translate-y-1/2 place-items-center rounded-xl bg-card/90 transition-colors hover:bg-card pointer-fine:grid"><ChevronLeft aria-hidden /></button>}
+        {at < n - 1 && <button aria-label="Next photo" onClick={() => go(at + 1)} className="absolute top-1/2 right-3 hidden size-11 -translate-y-1/2 place-items-center rounded-xl bg-card/90 transition-colors hover:bg-card pointer-fine:grid"><ChevronRight aria-hidden /></button>}
+        <span aria-hidden className="absolute top-4 left-4 flex gap-1 rounded-lg bg-ink/60 px-2 py-1.5">{post.photos.map((p, k) => <i key={p} className={`size-1.5 rounded-full ${k === at ? "bg-white" : "bg-white/45"}`} />)}</span></>}
+      <div className="absolute bottom-4 left-4 flex max-w-[calc(100%-2rem)] flex-wrap gap-1.5" onDoubleClick={(e) => e.stopPropagation()}>{children}</div>
       {big && <Lightbox isOpen={big} onOpenChange={setBig} hasZoom index={at} onIndexChange={(k) => { setI(k); box.current?.scrollTo({ left: k * box.current.clientWidth }); }} media={post.photos.map((p, k) => ({ src: photoUrl(p)!, alt: label(k) }))} />}
     </div>
   );
 }
 
-export function PostCard({ post, onGone, first, full }: { post: Post; onGone?: () => void; first?: boolean; full?: boolean }) {
+export function PostCard({ post, onGone, first, full, square }: { post: Post; onGone?: () => void; first?: boolean; full?: boolean; /** A shorter photo, to stagger two columns. */ square?: boolean }) {
   const { user, asMember, toast, oops } = useMe();
   const share = useShare();
   const [liked, setLiked] = useState(post.liked);
@@ -66,23 +66,24 @@ export function PostCard({ post, onGone, first, full }: { post: Post; onGone?: (
   });
   const names = pets.map((p) => p.name).join(", ");
   const long = !full && (post.caption?.length ?? 0) > 150;
-  const who = <><Avatar p={post.author} className="size-[42px]" /><span className="min-w-0"><b className="block truncate leading-snug font-semibold">{post.author.name}</b><span className="block truncate text-[14px] leading-snug text-soft">{[post.author.area, ago(post.at)].filter(Boolean).join(", ")}</span></span></>;
-  const act = "flex min-h-11 items-center gap-1.5 rounded-xl px-2.5 font-semibold tabular-nums transition-colors hover:bg-mint";
+  const short = (post.caption?.length ?? 0) <= 90;
+  const who = <><Avatar p={post.author} className="size-10" /><span className="min-w-0"><b className="block truncate leading-snug font-semibold">{post.author.name}</b><span className="block truncate text-[14px] leading-snug text-soft">{[post.author.area, ago(post.at)].filter(Boolean).join(", ")}</span></span></>;
+  const act = "flex min-h-11 min-w-10 items-center justify-center gap-1.5 rounded-xl px-2 font-semibold tabular-nums transition-colors hover:bg-petal";
   return (
     <article aria-label={`${post.author.name}${names ? ` with ${names}` : ""}`}>
-      <div className="flex items-center gap-2 pb-2.5">
-        {user ? <Link href={`/u/?id=${post.author.id}`} className="flex min-w-0 flex-1 items-center gap-3 rounded-xl">{who}</Link> : <div className="flex min-w-0 flex-1 items-center gap-3">{who}</div>}
-        {user && <MoreMenu type="post" id={post.id} mine={post.mine} person={post.mine ? undefined : post.author} onGone={onGone}
-          extra={post.mine ? [] : pets.filter((p) => p.mine && p.kind === "pet").map((p) => ({ label: `Remove ${p.name}'s tag`, icon: <TagIcon size={20} />, onClick: async () => { try { await api("untag", { p_post: post.id, p_pet: p.id }); setPets(pets.filter((x) => x.id !== p.id)); toast(`${p.name}'s tag was removed.`); } catch (e) { oops(e); } } }))} />}
+      <div className="relative">
+        <Photos post={{ ...post, liked }} alt={names ? `Photo of ${names}` : "Photo"} first={first} zoom={full} square={square} onLike={like}>{pets.map((p) => <TagChip key={p.id} pet={p} />)}</Photos>
+        {user && <span className="absolute top-3 right-3 rounded-xl bg-card/90"><MoreMenu type="post" id={post.id} mine={post.mine} person={post.mine ? undefined : post.author} onGone={onGone}
+          extra={post.mine ? [] : pets.filter((p) => p.mine && p.kind === "pet").map((p) => ({ label: `Remove ${p.name}'s tag`, icon: <TagIcon size={20} />, onClick: async () => { try { await api("untag", { p_post: post.id, p_pet: p.id }); setPets(pets.filter((x) => x.id !== p.id)); toast(`${p.name}'s tag was removed.`); } catch (e) { oops(e); } } }))} /></span>}
       </div>
-      <Photos post={{ ...post, liked }} alt={names ? `Photo of ${names}` : "Photo"} first={first} zoom={full} onLike={like}>{pets.map((p) => <TagChip key={p.id} pet={p} />)}</Photos>
-      <div className="-mx-2.5 mt-1 flex">
+      {post.caption && <p className={`mt-3.5 [overflow-wrap:anywhere] whitespace-pre-line ${short ? "font-head text-[21px] leading-[1.2] font-semibold tracking-[-.02em] text-pretty" : "text-[17px]"} ${long && !more ? "line-clamp-3" : ""}`}>{post.caption}</p>}
+      {long && !more && <button className="link min-h-9 text-[15px]" onClick={() => setMore(true)}>Read more</button>}
+      <div className="mt-2.5 -mr-2 flex items-center">
+        {user ? <Link href={`/u/?id=${post.author.id}`} className="flex min-w-0 flex-1 items-center gap-2.5 rounded-xl">{who}</Link> : <div className="flex min-w-0 flex-1 items-center gap-2.5">{who}</div>}
         <button onClick={like} aria-pressed={liked} aria-label={`Like, ${count(likes, "like")}`} className={act}><Heart aria-hidden className={`transition-transform ${liked ? "scale-110 fill-rose text-rose" : ""}`} />{likes || ""}</button>
         <Link href={`/post/?id=${post.id}#comments`} aria-label={`Comments, ${post.comments}`} className={act}><MessageCircle aria-hidden />{post.comments || ""}</Link>
-        <button onClick={() => share(`/post/?id=${post.id}`, names ? `${names} on Pawsitivity` : "Pawsitivity")} aria-label="Share" className={`${act} ml-auto`}><Share2 aria-hidden size={22} /></button>
+        <button onClick={() => share(`/post/?id=${post.id}`, names ? `${names} on Pawsitivity` : "Pawsitivity")} aria-label="Share" className={act}><Share2 aria-hidden size={21} /></button>
       </div>
-      {post.caption && <p className={`mt-0.5 [overflow-wrap:anywhere] whitespace-pre-line ${long && !more ? "line-clamp-3" : ""}`}>{post.caption}</p>}
-      {long && !more && <button className="link py-1 text-[15px]" onClick={() => setMore(true)}>Read more</button>}
     </article>
   );
 }

@@ -1,6 +1,7 @@
 // Made-up people and animals, for local testing only.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { rpc, addUser } from "./db.mjs";
 
 const BG = ["#DCE9DC", "#F4DCE0", "#E8E6D3", "#D5E5E3", "#EFE0D6"];
@@ -24,7 +25,8 @@ export async function seed(db, dir) {
   const areas = await call(null, "areas");
   const area = (n) => areas.find((a) => a.name === n).id;
   mkdirSync(join(dir, "seed"), { recursive: true });
-  const pic = (name, ...a) => { writeFileSync(join(dir, "seed", name + ".jpg"), animal(...a)); return `seed/${name}.jpg`; };
+  // A real photo from local/photos when there is one, otherwise a drawing.
+  const pic = (name, ...a) => { const to = join(dir, "seed", name + ".jpg"), from = fileURLToPath(new URL(`photos/${name}.jpg`, import.meta.url)); if (existsSync(from)) copyFileSync(from, to); else writeFileSync(to, animal(...a)); return `seed/${name}.jpg`; };
 
   const code = (await db.query("select app.first_admin_invite('admin@local.test') c")).rows[0].c;
   const join1 = async (email, name, role, ar, c) => {

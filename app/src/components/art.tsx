@@ -16,10 +16,10 @@ export function Face({ species, className = "", fur, inner }: { species: Species
       {species === "fish" && <path d="M78 54 98 34v40Z" fill={b} />}
       <ellipse cx="50" cy="55" rx="33" ry="31" fill={a} />
       {species !== "fish" && species !== "bird" && <ellipse cx="50" cy="67" rx="17" ry="14" fill="#fff" opacity=".85" />}
-      <circle cx="37" cy="50" r="4" fill="#21352b" /><circle cx="63" cy="50" r="4" fill="#21352b" />
+      <circle cx="37" cy="50" r="4" fill="#42182a" /><circle cx="63" cy="50" r="4" fill="#42182a" />
       {species === "bird" ? <path d="M43 58h14l-7 12Z" fill="#f0c46b" />
-        : species === "fish" ? <circle cx="50" cy="68" r="4" fill="none" stroke="#21352b" strokeWidth="2.5" />
-        : <path d="M45 60h10q0 6-5 6t-5-6ZM50 66v4m0 0q-5 5-9 1m9-1q5 5 9 1" fill="#21352b" stroke="#21352b" strokeWidth="1.6" strokeLinecap="round" />}
+        : species === "fish" ? <circle cx="50" cy="68" r="4" fill="none" stroke="#42182a" strokeWidth="2.5" />
+        : <path d="M45 60h10q0 6-5 6t-5-6ZM50 66v4m0 0q-5 5-9 1m9-1q5 5 9 1" fill="#42182a" stroke="#42182a" strokeWidth="1.6" strokeLinecap="round" />}
     </>
   );
   return inner ? face : <svg viewBox="0 0 100 100" className={className} aria-hidden="true">{face}</svg>;
@@ -28,55 +28,27 @@ export function Face({ species, className = "", fur, inner }: { species: Species
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
-      <circle cx="32" cy="9" r="6" fill="none" stroke="#21352b" strokeWidth="4" /><circle cx="32" cy="38" r="24" fill="#33694c" />
-      <g fill="#f6dee2"><ellipse cx="32" cy="45" rx="10" ry="8" /><circle cx="19" cy="36" r="4.5" /><circle cx="27" cy="27.5" r="4.5" /><circle cx="37" cy="27.5" r="4.5" /><circle cx="45" cy="36" r="4.5" /></g>
+      <circle cx="32" cy="9" r="6" fill="none" stroke="#42182a" strokeWidth="4" /><circle cx="32" cy="38" r="24" fill="#a52843" />
+      <g fill="#fbe0d8"><ellipse cx="32" cy="45" rx="10" ry="8" /><circle cx="19" cy="36" r="4.5" /><circle cx="27" cy="27.5" r="4.5" /><circle cx="37" cy="27.5" r="4.5" /><circle cx="45" cy="36" r="4.5" /></g>
     </svg>
   );
 }
 
-function SideDog({ x, fur, dark }: { x: number; fur: string; dark: string }) {
-  return (
-    <g transform={`translate(${x} 0)`}>
-      <path className="wag" d="M62 74q14-6 13-20" fill="none" stroke={fur} strokeWidth="7" strokeLinecap="round" />
-      <rect x="22" y="70" width="44" height="22" rx="11" fill={fur} />
-      <path d="M27 86v20M37 88v18M52 88v18M61 86v20" stroke={fur} strokeWidth="7" strokeLinecap="round" />
-      <circle cx="22" cy="62" r="14" fill={fur} /><path d="M27 50q12 2 8 20-9 0-9-12Z" fill={dark} />
-      <circle cx="16" cy="60" r="2" fill="#21352b" /><circle cx="8" cy="64" r="3" fill="#21352b" /><path d="M24 76q6 3 11-3" stroke="#a13f57" strokeWidth="4" fill="none" />
-    </g>
-  );
-}
-function Human({ x, top, hair = "#3b2f2a" }: { x: number; top: string; hair?: string }) {
-  return (
-    <g transform={`translate(${x} 0)`}>
-      <path d="M14 106V80M26 106V80" stroke="#4c5f6b" strokeWidth="9" strokeLinecap="round" /><rect x="6" y="46" width="28" height="40" rx="11" fill={top} />
-      <circle cx="20" cy="32" r="12" fill="#c58f6b" /><path d="M8 32q0-15 12-15t12 15q-6-7-12-7T8 32Z" fill={hair} />
-    </g>
-  );
-}
-
-export function RoleArt({ role, className = "" }: { role: Role; className?: string }) {
-  const bg = { parent: "#dcebdc", friend: "#f6dee2", care: "#e6ecd6", business: "#dbe9e8" }[role];
-  return (
-    <svg viewBox="0 0 160 116" className={className} aria-hidden="true">
-      <rect width="160" height="116" fill={bg} /><path d="M0 106h160v10H0Z" fill="#21352b" opacity=".12" />
-      {role === "parent" && <><path d="M98 20h44v36H98Z" fill="#fff" opacity=".7" /><Human x={20} top="#33694c" /><SideDog x={66} fur="#d9a566" dark="#a8713b" /></>}
-      {role === "friend" && <><path d="M0 40h52v66H0Z" fill="#fff" opacity=".6" /><path d="M0 40h60l-8-12H0Z" fill="#a13f57" opacity=".7" /><Human x={26} top="#e0a94c" /><SideDog x={74} fur="#8a6244" dark="#5b3f2b" /><path d="M66 106q8 5 16 0l-2-7H68Z" fill="#56685d" /></>}
-      {role === "care" && <><path d="M46 60 92 74" stroke="#a13f57" strokeWidth="2.5" /><path d="M46 62q30 24 82 14" stroke="#a13f57" strokeWidth="2.5" fill="none" /><Human x={12} top="#7f9f63" /><SideDog x={54} fur="#efe5da" dark="#c3ad97" /><SideDog x={90} fur="#5b5550" dark="#38332f" /></>}
-      {role === "business" && <><path d="M18 36h70v70H18Z" fill="#fff" /><path d="M12 22h82v18H12Z" fill="#33694c" /><path d="M48 25h10v12H48Z M47 28h12v6H47Z" fill="#fff" /><path d="M30 60h20v46H30Z" fill="#dbe9e8" /><path d="M58 60h22v20H58Z" fill="#dbe9e8" /><SideDog x={80} fur="#d9a566" dark="#a8713b" /></>}
-    </svg>
-  );
+/** A real animal for each kind of member. Decorative: the words beside it say the same. */
+export function RolePic({ role, className = "" }: { role: Role; className?: string }) {
+  return <img src={`/lane/${role}.webp`} alt="" width={640} height={640} loading="lazy" decoding="async" className={`object-cover ${role === "business" ? "object-[50%_20%]" : "object-[50%_45%]"} ${className}`} />;
 }
 
 /** A dog asleep on a gunny sack: nothing to see here yet. */
 export function Napping({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 160 84" className={className} aria-hidden="true">
-      <path d="M8 72q72-12 144 0-2 9-10 9H18q-8 0-10-9Z" fill="#e6cf9f" /><path d="M24 76h112" stroke="#c9ad74" strokeWidth="2" strokeDasharray="5 5" />
+      <path d="M8 72q72-12 144 0-2 9-10 9H18q-8 0-10-9Z" fill="#f7c8c0" /><path d="M24 76h112" stroke="#e39a94" strokeWidth="2" strokeDasharray="5 5" />
       <path d="M46 70q-4-34 34-34 40 0 42 34Z" fill="#c08a5b" /><path d="M118 66q20 2 16-12" fill="none" stroke="#c08a5b" strokeWidth="8" strokeLinecap="round" />
       <ellipse cx="46" cy="58" rx="24" ry="17" fill="#c08a5b" /><path d="M52 42q18 0 14 22-14 2-18-12Z" fill="#7f5636" /><ellipse cx="29" cy="64" rx="11" ry="8" fill="#fff" opacity=".85" />
-      <ellipse cx="21" cy="60" rx="4" ry="3" fill="#21352b" /><path d="M36 53q4 3 8 0" fill="none" stroke="#21352b" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M58 66q8 5 13-2" stroke="#a13f57" strokeWidth="4.5" fill="none" strokeLinecap="round" />
-      <path d="M22 34h8l-8 9h8M36 18h6l-6 7h6" fill="none" stroke="#93a297" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <ellipse cx="21" cy="60" rx="4" ry="3" fill="#42182a" /><path d="M36 53q4 3 8 0" fill="none" stroke="#42182a" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M58 66q8 5 13-2" stroke="#d85c74" strokeWidth="4.5" fill="none" strokeLinecap="round" />
+      <path d="M22 34h8l-8 9h8M36 18h6l-6 7h6" fill="none" stroke="#a3676e" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

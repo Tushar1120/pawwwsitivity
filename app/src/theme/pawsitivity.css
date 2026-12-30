@@ -165,61 +165,61 @@
     --_astryx-pre-tempo-duration-medium: 260ms;
     --_astryx-pre-tempo-duration-medium-max: 345ms;
     --_astryx-motion-tempo: 1;
-    --font-family-body: var(--font-mukta, system-ui), system-ui, sans-serif;
-    --font-family-heading: var(--font-baloo, system-ui), system-ui, sans-serif;
-    --size-element-sm: 36px;
-    --size-element-md: 44px;
-    --size-element-lg: 52px;
-    --radius-inner: 8px;
-    --radius-element: 12px;
-    --radius-container: 16px;
-    --radius-page: 24px;
-    --focus-outline-color: #a13f57;
+    --font-family-body: var(--font-body, system-ui), system-ui, sans-serif;
+    --font-family-heading: var(--font-display, system-ui), system-ui, sans-serif;
+    --size-element-sm: 38px;
+    --size-element-md: 46px;
+    --size-element-lg: 56px;
+    --radius-inner: 10px;
+    --radius-element: 14px;
+    --radius-container: 20px;
+    --radius-page: 28px;
+    --focus-outline-color: #42182a;
     --focus-outline-width: 3px;
     --focus-outline-offset: 2px;
-    --color-accent: #33694c;
-    --color-accent-muted: #e1eee0;
+    --color-accent: #a52843;
+    --color-accent-muted: #fbe0d8;
     --color-on-accent: #ffffff;
-    --color-text-accent: #33694c;
-    --color-icon-accent: #33694c;
-    --color-neutral: #e6eee4;
-    --color-background-body: #f5f8f2;
-    --color-background-surface: #ffffff;
-    --color-background-card: #ffffff;
-    --color-background-popover: #ffffff;
-    --color-background-muted: #edf3ea;
-    --color-background-inverted: #21352b;
-    --color-background-error-inverted: #8d2f45;
-    --color-text-primary: #21352b;
-    --color-text-secondary: #54665b;
-    --color-icon-primary: #21352b;
-    --color-icon-secondary: #54665b;
-    --color-text-disabled: #93a297;
-    --color-icon-disabled: #93a297;
-    --color-border: #d5e0d3;
-    --color-border-emphasized: #bccbbb;
-    --color-border-control: #7f9185;
-    --color-overlay: rgba(25, 41, 33, 0.55);
-    --color-overlay-hover: rgba(33, 53, 43, 0.06);
-    --color-overlay-pressed: rgba(33, 53, 43, 0.12);
-    --color-skeleton: #d3dfd1;
-    --color-track: #d3dfd1;
-    --color-error: #a13f57;
-    --color-error-muted: #f8e4e7;
-    --color-text-error: #8d2f45;
-    --color-on-error-muted: #6f2233;
-    --color-success: #33694c;
-    --color-success-muted: #e1eee0;
-    --color-text-success: #28543d;
-    --color-on-success-muted: #28543d;
-    --color-warning: #f0c46b;
-    --color-warning-muted: #fbefd2;
-    --color-text-warning: #76500b;
-    --color-on-warning-muted: #5c3f0a;
-    --color-info: #33694c;
-    --color-info-muted: #e1eee0;
-    --color-text-info: #28543d;
-    --color-on-info-muted: #28543d;
+    --color-text-accent: #a52843;
+    --color-icon-accent: #a52843;
+    --color-neutral: #fbe0d8;
+    --color-background-body: #fff2e4;
+    --color-background-surface: #fffaf4;
+    --color-background-card: #fffaf4;
+    --color-background-popover: #fffaf4;
+    --color-background-muted: #fbe0d8;
+    --color-background-inverted: #42182a;
+    --color-background-error-inverted: #a3270f;
+    --color-text-primary: #42182a;
+    --color-text-secondary: #6f3f4b;
+    --color-icon-primary: #42182a;
+    --color-icon-secondary: #6f3f4b;
+    --color-text-disabled: #a98087;
+    --color-icon-disabled: #a98087;
+    --color-border: #f0d3c6;
+    --color-border-emphasized: #e2b5a9;
+    --color-border-control: #a3676e;
+    --color-overlay: rgba(42, 14, 26, 0.58);
+    --color-overlay-hover: rgba(66, 24, 42, 0.06);
+    --color-overlay-pressed: rgba(66, 24, 42, 0.12);
+    --color-skeleton: #f5d5ca;
+    --color-track: #f0d3c6;
+    --color-error: #a3270f;
+    --color-error-muted: #ffdccf;
+    --color-text-error: #a3270f;
+    --color-on-error-muted: #7c1c0a;
+    --color-success: #a52843;
+    --color-success-muted: #fbe0d8;
+    --color-text-success: #861d35;
+    --color-on-success-muted: #861d35;
+    --color-warning: #f6b95a;
+    --color-warning-muted: #fde6c4;
+    --color-text-warning: #6d420a;
+    --color-on-warning-muted: #5c3608;
+    --color-info: #a52843;
+    --color-info-muted: #fbe0d8;
+    --color-text-info: #861d35;
+    --color-on-info-muted: #861d35;
     --color-on-info: light-dark(#FFFFFF, #FFFFFF);
     --color-on-success: light-dark(#FFFFFF, #FFFFFF);
     --color-on-warning: light-dark(#000000, #000000);
@@ -353,27 +353,27 @@
   }
 
   .astryx-button[data-variant="destructive"] {
-    background-color: #a13f57;
+    background-color: #a3270f;
     color: #ffffff;
   }
 
   .astryx-toggle-button {
-    background-color: #ffffff;
-    border-color: #bccbbb;
+    background-color: #fffaf4;
+    border-color: #e2b5a9;
     border-width: 1px;
     border-style: solid;
-    font-weight: 400;
+    font-weight: 500;
   }
 
   .astryx-toggle-button[data-is-pressed="true"] {
-    background-color: #33694c;
-    border-color: #33694c;
-    color: #ffffff;
+    background-color: #42182a;
+    border-color: #42182a;
+    color: #fff2e4;
     font-weight: 600;
   }
 
   .astryx-bottom-sheet {
-    background-color: #ffffff;
+    background-color: #fffaf4;
   }
 
   .astryx-text[data-color="primary"] { color: var(--color-text-primary); }

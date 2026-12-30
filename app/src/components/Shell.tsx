@@ -8,13 +8,14 @@ import { Button } from "@astryxdesign/core/Button";
 import { api, isLocal, signOut } from "@/lib/api";
 import { useMe } from "@/lib/me";
 import { APP, day } from "@/lib/words";
-import { Logo, RoleArt } from "./art";
+import { Logo, RolePic } from "./art";
 import { Loading, Problem } from "./ui";
 
 const Sheet = dynamic(() => import("./form").then((m) => m.Sheet), { ssr: false });
 const Tour = dynamic(() => import("./Tour").then((m) => m.Tour), { ssr: false });
 
 const NAV = [["/", "Home", House], ["/nearby/", "Nearby", MapPin], ["/create/", "Post", Plus], ["/activity/", "Activity", Bell], ["/you/", "You", UserRound]] as const;
+const WIDE = ["/nearby/", "/search/", "/you/", "/u/", "/pet/"];
 const slash = (p: string) => (p.endsWith("/") ? p : p + "/");
 
 export function Shell({ children }: { children: ReactNode }) {
@@ -34,27 +35,27 @@ export function Shell({ children }: { children: ReactNode }) {
       <Button variant="primary" label="Keep my account" clickAction={async () => { await api("delete_me", { p_undo: true }); await refresh(); }} />
     </Gate>);
 
+  const landing = path === "/" && me === null;
+  const width = path === "/" ? "max-w-[1360px]" : WIDE.includes(path) ? "max-w-[1080px]" : "max-w-[704px]";
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1180px]">
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-white focus:p-3">Skip to content</a>
-      <nav aria-label="Main" className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col gap-1 border-r border-line p-5 md:flex">
-        <Link href="/" translate="no" className="mb-7 flex items-center gap-2.5 rounded-xl font-head text-[23px] font-bold"><Logo className="size-9" />{APP}</Link>
-        {NAV.map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} wide />)}
-        {user && <NavItem href="/search/" label="Search" Icon={Search} on={path === "/search/"} wide />}
-        {me === null && !joining && <Button href="/join/" variant="primary" label={`Join ${APP}`} className="mt-5" />}
-        <div className="mt-auto grid gap-3">{isLocal && <TestMark />}<p className="note flex gap-4"><Link href="/privacy/" className="hover:underline">Privacy</Link><Link href="/terms/" className="hover:underline">Terms</Link></p></div>
-      </nav>
-      <div className="flex min-w-0 flex-1 flex-col">
-        {top && <header className="flex min-h-15 items-center gap-2 px-4 pt-[env(safe-area-inset-top)] md:hidden">
-          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-[21px] font-bold"><Logo className="size-8" />{APP}</Link>
+    <div className="flex min-h-dvh flex-col">
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-card focus:p-3">Skip to content</a>
+      <header className={`z-20 pt-[env(safe-area-inset-top)] ${top ? "" : "hidden md:block"} ${landing ? "bg-blush" : "bg-paper md:sticky md:top-0"}`}>
+        <div className="mx-auto flex h-16 max-w-[1360px] items-center gap-2 px-4 sm:px-8 md:h-20 md:gap-3">
+          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-[21px] font-bold tracking-[-.02em] md:text-[24px]"><Logo className="size-8 md:size-9" />{APP}</Link>
           {isLocal && <TestMark />}
-          {user && <Link href="/search/" aria-label="Search" className="icon-btn -mr-2.5"><Search aria-hidden /></Link>}
-          {me === null && !joining && <Button href="/join/" variant="primary" size="sm" label="Join" />}
-        </header>}
-        <Offline />
-        <main id="main" tabIndex={-1} className={`mx-auto w-full flex-1 px-4 outline-none md:pt-7 md:pb-14 ${path === "/" ? "max-w-[920px]" : "max-w-[640px]"} ${joining ? "pb-10" : "pb-28"}`}>{body}</main>
-      </div>
-      {!joining && <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-line bg-white pb-[env(safe-area-inset-bottom)] md:hidden">
+          {!joining && <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
+            {NAV.filter(([, l]) => l !== "Post").map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} wide />)}
+          </nav>}
+          {user && <Link href="/search/" aria-label="Search" aria-current={path === "/search/" ? "page" : undefined} className="icon-btn -mr-2 md:mr-0 md:bg-petal md:hover:bg-blush"><Search size={22} aria-hidden /></Link>}
+          {user && <Link href="/create/" data-tour="Post" aria-current={path === "/create/" ? "page" : undefined} className="hidden min-h-11 items-center gap-2 rounded-[14px] bg-berry px-4 font-semibold text-white transition-colors hover:bg-berry-dark md:flex"><Plus size={20} strokeWidth={2.5} aria-hidden />Post<span className="hidden lg:inline -ml-1">a photo</span></Link>}
+          {me === null && !joining && <Button href="/join/" variant="primary" label="Join" />}
+        </div>
+      </header>
+      <Offline />
+      <main id="main" tabIndex={-1} className={`w-full flex-1 outline-none ${landing ? "" : `mx-auto px-4 pt-1 sm:px-8 md:pt-6 ${width}`} ${landing ? "" : joining ? "pb-10" : "pb-28 md:pb-20"}`}>{body}</main>
+      {(landing || me !== null) && !joining && <footer className={`border-line text-soft ${landing ? "pb-20 md:pb-0" : "hidden border-t md:block"}`}><div className="mx-auto flex max-w-[1360px] flex-wrap items-center gap-x-6 gap-y-1 px-4 py-5 text-[15px] sm:px-8"><span className="mr-auto">Every animal on your lane</span><Link href="/privacy/" className="py-2 hover:underline">Privacy</Link><Link href="/terms/" className="py-2 hover:underline">Terms</Link></div></footer>}
+      {!joining && <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-line bg-card pb-[env(safe-area-inset-bottom)] md:hidden">
         {NAV.map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} />)}
       </nav>}
       {joinPrompt && <Sheet title={`Join to ${joinPrompt}`} onClose={closePrompt}>
@@ -65,18 +66,18 @@ export function Shell({ children }: { children: ReactNode }) {
   );
 }
 
-const TestMark = () => <span className="chip w-fit bg-brass text-ink">Test mode</span>;
+const TestMark = () => <span className="chip w-fit bg-marigold text-ink max-[359px]:hidden">Test mode</span>;
 
 function NavItem({ href, label, Icon, on, badge, wide }: { href: string; label: string; Icon: typeof House; on: boolean; badge?: number; wide?: boolean }) {
   const post = label === "Post";
-  const n = !!badge && <span className="absolute -top-1.5 -right-2.5 min-w-5 rounded-full bg-rose px-1 text-center text-[12px] leading-5 font-semibold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>;
+  const n = !!badge && <span className="absolute -top-1.5 -right-2.5 min-w-5 rounded-full bg-rose ring-2 ring-paper px-1 text-center text-[12px] leading-5 font-semibold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>;
   if (wide) return (
-    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-12 items-center gap-3.5 rounded-xl px-3.5 text-[17px] transition-colors ${on ? "bg-mint font-semibold text-leaf" : "text-ink hover:bg-mint/60"}`}>
-      <span className="relative"><Icon size={23} strokeWidth={on ? 2.5 : 2} aria-hidden />{n}</span>{label}
+    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-11 items-center gap-2 rounded-[14px] px-3 font-semibold transition-colors lg:px-4 ${on ? "bg-ink text-paper" : "text-ink hover:bg-ink/8"}`}>
+      <Icon size={20} strokeWidth={2.2} aria-hidden className="hidden lg:block" />{label}{!!badge && <span className="min-w-5 rounded-full bg-rose px-1.5 text-center text-[12px] leading-5 font-bold text-white">{badge > 9 ? "9+" : badge}<span className="sr-only"> new</span></span>}
     </Link>);
   return (
-    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-16 flex-col items-center justify-center gap-0.5 text-[13px] focus-visible:-outline-offset-4 ${on ? "font-semibold text-leaf" : "text-soft"}`}>
-      {post ? <span className="grid h-8 w-12 place-items-center rounded-xl bg-leaf text-white transition-transform active:scale-95"><Icon size={22} strokeWidth={2.6} aria-hidden /></span>
+    <Link href={href} data-tour={label} aria-current={on ? "page" : undefined} className={`flex min-h-16 flex-col items-center justify-center gap-0.5 text-[13px] focus-visible:-outline-offset-4 ${on ? "font-bold text-berry" : "font-medium text-soft"}`}>
+      {post ? <span className="grid h-8 w-12 place-items-center rounded-xl bg-berry text-white transition-transform active:scale-95"><Icon size={22} strokeWidth={2.6} aria-hidden /></span>
         : <span className="relative grid h-8 place-items-center"><Icon size={24} strokeWidth={on ? 2.6 : 2} aria-hidden />{n}</span>}{label}
     </Link>
   );
@@ -101,5 +102,5 @@ export function Members({ what, children }: { what: string; children: ReactNode 
   const { me, user, error } = useMe();
   if (me === undefined) return error ? null : <Loading />;
   if (user) return children;
-  return <div className="mx-auto mt-6 max-w-sm text-center"><RoleArt role="friend" className="mb-5 w-full rounded-2xl" /><h1 className="h-page">Join to {what}</h1><p className="mt-2 mb-5 text-soft">Guests can look at the home feed. This part is for members.</p><Button href="/join/" variant="primary" width="100%" label={`Join ${APP}`} /></div>;
+  return <div className="mx-auto mt-4 max-w-sm text-center"><span className="arch mx-auto mb-6 aspect-[4/5] w-52 bg-petal"><RolePic role="friend" className="size-full" /></span><h1 className="h-page">Join to {what}</h1><p className="mt-2 mb-5 text-soft">Guests can look at the home feed. This part is for members.</p><Button href="/join/" variant="primary" width="100%" label={`Join ${APP}`} /></div>;
 }
