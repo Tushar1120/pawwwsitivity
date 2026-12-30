@@ -22,7 +22,7 @@ function Settings() {
     <><PageHead title="Settings" back />{areas.error && <Problem text={areas.error} retry={areas.reload} />}
       <div className="grid gap-8">
         <Form button="Save profile" guard check={() => ({ name: !f.name.trim() && "Your name cannot be empty", area: !f.area_id && "Choose your area" })} onSend={async () => { await api("save_profile", { p: f }); await refresh(); toast("Saved."); }}>
-          <PhotoField value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<span className="grid size-full place-items-center bg-blush font-head text-4xl text-rose">{f.name[0]?.toUpperCase()}</span>} />
+          <PhotoField value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<span className="grid size-full place-items-center bg-blush font-head text-4xl font-bold text-rose">{f.name[0]?.toUpperCase()}</span>} />
           <TextF name="name" label="Name" max={60} autoComplete="name" value={f.name} onChange={(name) => setF({ ...f, name })} />
           <TextF name="bio" label="About you" optional rows={2} max={200} value={f.bio} onChange={(bio) => setF({ ...f, bio })} />
           <div className="grid gap-5 sm:grid-cols-2"><AreaF areas={areas.data ?? []} value={f.area_id} onChange={(area_id) => setF({ ...f, area_id })} />

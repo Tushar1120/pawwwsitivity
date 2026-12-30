@@ -81,7 +81,7 @@ function GuestHome() {
     <>
       <section className="bg-blush"><div className={`${wrap} grid gap-x-14 gap-y-8 pt-3 md:pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-end`}>
         <div className="lg:pb-[clamp(2rem,6vh,5rem)]">
-          <h1 className="text-[clamp(2.9rem,12.6vw,5.4rem)] leading-[.95] font-extrabold tracking-[-.035em] lg:text-[clamp(3.9rem,5.9vw,5.4rem)]">Who lives four doors down from you?</h1>
+          <h1 className="text-[clamp(2.4rem,12.4vw,5.4rem)] leading-none font-bold tracking-[-.02em] lg:text-[clamp(3.5rem,5.7vw,5rem)]">Who lives four doors down from you?</h1>
           <p className="mt-4 mb-5 max-w-[29rem] text-[18px] leading-snug md:mt-6 md:mb-7 md:text-[20px]">Meet the pets and street animals of your part of Indore, and the people who love them.</p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 max-sm:*:w-full"><Button href="/join/" variant="primary" size="lg" label="Join with an invite code" /><span className="text-[15px] max-sm:text-center">First 50 members are free for life.</span></div>
         </div>
@@ -136,7 +136,7 @@ function Feed() {
 
   return (
     <section aria-label="Photos">
-      {user && <div role="group" aria-label="Whose photos" className="mb-5 flex gap-5 font-head text-[23px] font-bold tracking-[-.02em] sm:mb-7 sm:gap-8 sm:text-[30px]">{SCOPES.map(([k, l]) => <button key={k} aria-pressed={scope === k} onClick={() => setScope(k)} className={`min-h-11 border-b-[5px] pb-0.5 leading-none transition-colors ${scope === k ? "border-marigold" : "border-transparent font-semibold text-soft hover:text-ink"}`}>{l}</button>)}</div>}
+      {user && <div role="group" aria-label="Whose photos" className="mb-5 flex gap-5 font-head text-[23px] font-bold tracking-[-.01em] sm:mb-7 sm:gap-8 sm:text-[30px]">{SCOPES.map(([k, l]) => <button key={k} aria-pressed={scope === k} onClick={() => setScope(k)} className={`min-h-11 border-b-[5px] pb-0.5 leading-none transition-colors ${scope === k ? "border-marigold" : "border-transparent font-semibold text-soft hover:text-ink"}`}>{l}</button>)}</div>}
       {!!posts?.length && <div className="flex items-start gap-x-7">{Array.from({ length: Math.min(cols, posts.length) }, (_, c) => <div key={c} className="grid min-w-0 flex-1 gap-9 md:gap-11">{posts.map((p, i) => i % cols === c && card(p, i))}</div>)}</div>}
       {err ? <Problem text={err} retry={() => { setErr(null); load(posts ?? []); }} /> : !posts || (user && !end && posts.length) ? <div className={posts ? "mt-9" : ""}><Loading as="feed" /></div> : null}
       {posts?.length === 0 && !err && <Empty title={scope === "following" ? "Follow people to fill this feed" : scope === "area" ? `No photos from ${user?.area} yet` : "No photos here yet"}><p className="mb-4">{scope === "following" ? "Open someone's profile and tap Follow." : "Be the first. A street dog counts."}</p>{user && (scope === "following" ? <Button href="/nearby/?show=people" variant="primary" label="Find people nearby" /> : <Button href="/create/" variant="primary" label="Post a photo" />)}</Empty>}

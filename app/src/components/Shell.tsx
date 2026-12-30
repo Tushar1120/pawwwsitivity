@@ -42,7 +42,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-card focus:p-3">Skip to content</a>
       <header className={`z-20 pt-[env(safe-area-inset-top)] ${top ? "" : "hidden md:block"} ${landing ? "bg-blush" : "bg-paper md:sticky md:top-0"}`}>
         <div className="mx-auto flex h-16 max-w-[1360px] items-center gap-2 px-4 sm:px-8 md:h-20 md:gap-3">
-          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-[21px] font-bold tracking-[-.02em] md:text-[24px]"><Logo className="size-8 md:size-9" />{APP}</Link>
+          <Link href="/" translate="no" className="mr-auto flex items-center gap-2 rounded-xl font-head text-[21px] font-bold tracking-[-.01em] md:text-[24px]"><Logo className="size-8 md:size-9" />{APP}</Link>
           {isLocal && <TestMark />}
           {!joining && <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
             {NAV.filter(([, l]) => l !== "Post").map(([h, l, I]) => <NavItem key={h} href={h} label={l} Icon={I} on={path === h} badge={h === "/activity/" ? user?.unread : 0} wide />)}

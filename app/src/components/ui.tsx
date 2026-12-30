@@ -43,7 +43,7 @@ export function PetGrid({ pets }: { pets: PetCard[] }) {
       {pets.map((p) => (
         <li key={p.id} className="min-w-0"><Link href={`/pet/?id=${p.id}`} className="group block rounded-2xl text-center">
           <PetPic pet={p} className="aspect-[4/5] w-full transition-transform group-hover:-translate-y-1 group-active:translate-y-0" />
-          <b className="mt-2 block truncate font-head text-[18px] leading-tight font-bold">{p.name}</b>
+          <b className="mt-2 -mb-1 block truncate pb-1 font-head text-[18px] leading-tight font-bold">{p.name}</b>
           <span className="note block truncate">{p.kind === "street" ? "Street friend" : p.breed || p.area}</span>
         </Link></li>
       ))}
@@ -78,7 +78,7 @@ export function PageHead({ title, back, right, quiet }: { title: string; back?: 
   return (
     <header className={`mb-4 flex min-h-16 items-center gap-1 ${back ? "sticky top-0 z-10 -mx-4 bg-paper px-4 pt-[env(safe-area-inset-top)] sm:-mx-8 sm:px-8 md:static md:mx-0 md:px-0" : ""}`}>
       {back && <button onClick={() => (history.length > 1 ? history.back() : location.assign("/"))} aria-label="Go back" className="icon-btn -ml-2.5"><ChevronLeft aria-hidden /></button>}
-      <h1 className={`min-w-0 flex-1 ${back ? `truncate text-[21px] md:text-[36px] md:whitespace-normal ${quiet ? "md:opacity-0" : ""}` : "h-page"}`}>{title}</h1>{right}
+      <h1 className={`min-w-0 flex-1 ${back ? `-my-2 truncate py-2 text-[21px] md:text-[36px] md:whitespace-normal ${quiet ? "md:opacity-0" : ""}` : "h-page"}`}>{title}</h1>{right}
     </header>
   );
 }

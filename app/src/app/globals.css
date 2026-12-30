@@ -45,7 +45,7 @@
   /* The theme colours every plain p and heading; ours take the colour and size of what they sit in. */
   :where(p, h1, h2, h3):not([class*="astryx-"]) { color: inherit; }
   :where(p):not([class*="astryx-"]) { font-size: inherit; line-height: inherit; }
-  :where(h1, h2, h3):not([class*="astryx-"]) { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+  :where(h1, h2, h3):not([class*="astryx-"]) { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
   .h-page { @apply text-[32px] sm:text-[44px]; }
   .h-sec { @apply text-[23px] sm:text-[26px]; }
   .note { @apply text-[15px] text-soft; }

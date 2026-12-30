@@ -1,10 +1,10 @@
 import "./globals.css"; // first: it sets the style layer order
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Figtree } from "next/font/google";
+import { Figtree, Laila } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { Shell } from "@/components/Shell";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display", axes: ["opsz"] });
+const display = Laila({ subsets: ["latin"], variable: "--font-display", weight: ["600", "700"] });
 const text = Figtree({ subsets: ["latin"], variable: "--font-body" });
 
 const title = "Pawsitivity: every animal on your lane";
