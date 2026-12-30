@@ -47,7 +47,7 @@ function Edit({ pet, areas, kind0, area0 }: { pet: Pet | null; areas: Area[]; ki
     <><PageHead title={pet ? `Edit ${pet.name}` : `Add a ${word}`} back />
       <Form button={pet ? "Save" : `Add ${word}`} sticky guard check={check} onSend={async () => { const id = await api<string>("save_pet", { p: { ...f, id: pet?.id, kind, care: street ? undefined : c } }); await refresh(); toast("Saved."); router.replace(`/pet/?id=${id}`); }}>
         {pet?.kind === "street" && <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-blush p-4"><p className="min-w-[14rem] flex-1">{street ? <><b className="font-semibold">Has {pet.name} come home with you?</b> Everyone who follows them will hear the good news.</> : `${pet.name} will be introduced as your new pet. This cannot be changed back after you save.`}</p><Button icon={street && <House size={18} aria-hidden />} label={street ? `Make ${pet.name} my pet` : "Undo"} onClick={() => setKind(street ? "pet" : "street")} /></div>}
-        <PhotoField value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<Face species={f.species} className="size-full p-2" />} />
+        <PhotoField animal value={f.photo} onChange={(photo) => setF((x) => ({ ...x, photo }))} fallback={<Face species={f.species} className="size-full p-2" />} />
         <TextF name="name" label="Name" max={40} autoCapitalize="words" value={f.name} onChange={set("name")} />
         <div className="grid gap-5 sm:grid-cols-2">
           <SelectF name="species" label="Animal" value={f.species} onChange={(v) => setF((x) => ({ ...x, species: v as Species }))} options={Object.entries(SPECIES).map(([value, v]) => ({ value, label: v.one }))} />

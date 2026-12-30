@@ -15,7 +15,7 @@ const Sheet = dynamic(() => import("./form").then((m) => m.Sheet), { ssr: false 
 const Tour = dynamic(() => import("./Tour").then((m) => m.Tour), { ssr: false });
 
 const NAV = [["/", "Home", House], ["/nearby/", "Nearby", MapPin], ["/create/", "Post", Plus], ["/activity/", "Activity", Bell], ["/you/", "You", UserRound]] as const;
-const WIDE = ["/nearby/", "/search/", "/you/", "/u/", "/pet/"];
+const WIDE = ["/nearby/", "/search/", "/you/", "/u/", "/pet/", "/post/"];
 const slash = (p: string) => (p.endsWith("/") ? p : p + "/");
 
 export function Shell({ children }: { children: ReactNode }) {

@@ -20,7 +20,7 @@ Four kinds of members:
 
 - The full MVP works on this computer with a local test backend and made-up data.
 - It is **not live**. Supabase, Google sign-in and Cloudflare are not set up yet. Tushar will give the Supabase and Google Cloud details later.
-- The project is not a git repository. Nothing is committed or backed up.
+- The code is on GitHub: `Tushar1120/pawwwsitivity`. The new design ("Four Doors") is on the branch `claude/four-doors-redesign`. Its rules are in `app/README.md`, under Design.
 
 ## Folders in `D:\WEB\pawsitivity`
 
@@ -109,7 +109,7 @@ With no Supabase values in `app/.env.local`, the app uses the local test backend
 
 ## Next steps
 
-1. Put the project in git and keep a private copy online.
+1. Look at the new design and merge `claude/four-doors-redesign` into `main`.
 2. Create the Supabase project and Google sign-in (SETUP.md, steps 1 and 2).
 3. Put the Project URL and publishable key in `app/.env.local`. Never share or paste the `service_role` key or the Google client secret.
 4. Test real sign-in, real uploads and the admin account.

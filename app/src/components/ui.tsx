@@ -64,8 +64,8 @@ export function PetStrip({ pets, add, label }: { pets: PetCard[]; add?: { href: 
 }
 export function PhotoGrid({ posts }: { posts: Thumb[] }) {
   return (
-    <ul className="grid grid-cols-3 gap-1.5 overflow-hidden rounded-3xl md:grid-cols-4 md:gap-2">
-      {posts.map((p, i) => <li key={p.id}><Link href={`/post/?id=${p.id}`} aria-label={`Open photo ${i + 1}`} className="block aspect-square overflow-hidden bg-petal transition-opacity hover:opacity-85 focus-visible:-outline-offset-4">
+    <ul className="grid grid-cols-3 gap-2 md:grid-cols-4 md:gap-3">
+      {posts.map((p, i) => <li key={p.id}><Link href={`/post/?id=${p.id}`} aria-label={`Open photo ${i + 1}`} className="block aspect-square overflow-hidden rounded-2xl bg-petal md:rounded-3xl transition-opacity hover:opacity-85 focus-visible:-outline-offset-4">
         <Pic path={p.photo} fallback={<span className="grid size-full place-items-center text-soft"><Camera aria-hidden /></span>} /></Link></li>)}
     </ul>
   );
@@ -74,11 +74,11 @@ export function PhotoGrid({ posts }: { posts: Thumb[] }) {
 /* ---------- Page parts ---------- */
 
 /** The page title. With `back` it becomes the top bar on phones. */
-export function PageHead({ title, back, right }: { title: string; back?: boolean; right?: ReactNode }) {
+export function PageHead({ title, back, right, quiet }: { title: string; back?: boolean; right?: ReactNode; /** The page shows the name in a bigger way itself, so larger screens hide this one. */ quiet?: boolean }) {
   return (
     <header className={`mb-4 flex min-h-16 items-center gap-1 ${back ? "sticky top-0 z-10 -mx-4 bg-paper px-4 pt-[env(safe-area-inset-top)] sm:-mx-8 sm:px-8 md:static md:mx-0 md:px-0" : ""}`}>
       {back && <button onClick={() => (history.length > 1 ? history.back() : location.assign("/"))} aria-label="Go back" className="icon-btn -ml-2.5"><ChevronLeft aria-hidden /></button>}
-      <h1 className={`min-w-0 flex-1 ${back ? "truncate text-[21px] md:text-[36px] md:whitespace-normal" : "h-page"}`}>{title}</h1>{right}
+      <h1 className={`min-w-0 flex-1 ${back ? `truncate text-[21px] md:text-[36px] md:whitespace-normal ${quiet ? "md:opacity-0" : ""}` : "h-page"}`}>{title}</h1>{right}
     </header>
   );
 }

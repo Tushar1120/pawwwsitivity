@@ -1,19 +1,25 @@
-// Draws public/og.png, the picture WhatsApp and Instagram show for a shared link. Run: node local/og.mjs
+// Draws public/og.png, the picture WhatsApp and Instagram show for a shared link, and the app icons. Run: node local/og.mjs
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
-const need = createRequire(import.meta.url);
-const ts = need("typescript"), sharp = need("sharp"), React = need("react"), { renderToStaticMarkup } = need("react-dom/server");
-const load = (file, deps) => {
-  const js = ts.transpileModule(readFileSync(new URL(file, import.meta.url), "utf8"), { compilerOptions: { module: "commonjs", jsx: "react", target: "es2022" } }).outputText;
-  const m = { exports: {} }; new Function("require", "module", "exports", "React", js)((n) => deps[n] ?? need(n), m, m.exports, React); return m.exports;
+import { fileURLToPath } from "node:url";
+const sharp = createRequire(import.meta.url)("sharp");
+const at = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
+const icon = readFileSync(at("public/icon.svg"), "utf8").trim();
+const mark = icon.replace(/^<svg[^>]*>|<\/svg>$/g, "");
+
+/* Link preview: the four doors, all open. */
+const W = 230, doors = [["bruno", 440, "bottom"], ["mishti", 520, "center"], ["tota", 400, "center"], ["sheru", 480, "center"]];
+const layers = await Promise.all(doors.map(async ([name, h, position], i) => ({
+  input: await sharp(at(`public/lane/${name}.webp`)).resize(W, h, { fit: "cover", position })
+    .composite([{ input: Buffer.from(`<svg width="${W}" height="${h}"><rect width="${W}" height="${h + W}" rx="${W / 2}"/></svg>`), blend: "dest-in" }]).png().toBuffer(),
+  left: 98 + i * (W + 28), top: 566 - h,
+})));
+const back = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#f7c8c0"/><rect y="566" width="1200" height="64" fill="#42182a"/></svg>`;
+await sharp(Buffer.from(back)).composite(layers).png({ palette: true, quality: 90 }).toFile(at("public/og.png"));
+
+/* App icons on cream. `pad` is the empty share of each side; the maskable one needs more. */
+const app = (size, pad, file, bg = "#fff2e4") => {
+  const s = 64 / (1 - 2 * pad), o = (s - 64) / 2;
+  return sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="${-o} ${-o} ${s} ${s}"><rect x="${-o}" y="${-o}" width="${s}" height="${s}" fill="${bg}"/>${mark}</svg>`)).png({ palette: true }).toFile(at(file));
 };
-const art = load("../src/components/art.tsx", {});
-const html = renderToStaticMarkup(React.createElement(load("../src/components/Lane.tsx", { "./art": art }).Lane));
-const fronts = [...html.matchAll(/<svg viewBox="0 0 100 200"[^>]*>(.*?)<\/svg><\/button>/gs)].map((m) => m[1].replace(/<g class="door">.*?<\/g>/gs, "").replace(/style="[^"]*"/g, ""));
-if (fronts.length !== 4) throw new Error("Lane drawing changed: update local/og.mjs");
-const faces = [["dog"], ["cat"], ["bird"], ["dog", ["#8a6244", "#5b3f2b"]]].map(([species, fur]) => renderToStaticMarkup(React.createElement(art.Face, { species, fur, inner: true })));
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#dcebe0"/>
-<path d="M0 60q300 50 600 16t600 6M0 78q330 44 630 18t570 0" fill="none" stroke="#54665b" stroke-width="2.5"/>
-${fronts.map((f, i) => `<g transform="translate(${60 + i * 272} 26) scale(2.64)">${f}<svg x="30" y="152" width="40" height="46" viewBox="0 0 100 114">${faces[i]}</svg></g>`).join("")}
-<rect y="554" width="1200" height="76" fill="#21352b"/></svg>`;
-await sharp(Buffer.from(svg)).png({ palette: true }).toFile(new URL("../public/og.png", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1"));
+await Promise.all([app(192, .1, "public/icon-192.png"), app(512, .1, "public/icon-512.png"), app(512, .2, "public/icon-mask.png"), app(180, .13, "src/app/apple-icon.png")]);

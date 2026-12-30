@@ -23,7 +23,10 @@ The browser cannot read any table. Every read and write goes through a function 
 
 Built with [Astryx](https://astryx.atmeta.com), Meta's open source components, plus Tailwind. Four design skills for Claude Code are in `../.claude/skills`.
 
-- Muted green with pink. Street friends are always pink, pets are yellow or green.
-- Only name tags are pill-shaped. Buttons and boxes have smaller corners.
-- Photos fill the full width on phones.
-- The lane drawing is `src/components/Lane.tsx`. After changing it, run `node local/og.mjs` to redraw the link preview picture.
+The direction is called "Four Doors". The three options it was picked from are in Figma: https://www.figma.com/design/9EwB2DbuzOCZcscVGf2R9K
+
+- Colours: cream `#fff2e4` and blush `#f7c8c0` are the base, berry `#a52843` is for buttons and links, marigold `#f6b95a` marks pets, plum ink `#42182a` is for text. They live in `src/theme/pawsitivity.ts` and `src/app/globals.css`; keep both the same.
+- Fonts: Bricolage Grotesque for headings, Figtree for text.
+- Animals always sit behind an arched door (`PetPic`, `.arch`). People are circles. Only name tags are pills: marigold for pets, cream for street friends.
+- The doors on the landing page are `src/components/Lane.tsx`, with photos in `public/lane`. After changing a photo there, or `public/icon.svg`, run `node local/og.mjs` to redraw the link preview picture and the app icons.
+- The photos in `public/lane` and `local/photos` are free to use (CC0, from iNaturalist). Swap in your own by keeping the file names.

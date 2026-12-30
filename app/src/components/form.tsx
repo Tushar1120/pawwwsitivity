@@ -123,13 +123,13 @@ export function Picks({ label, options, value, onChange, max = 6 }: { label: str
   );
 }
 
-export function PhotoField({ value, onChange, fallback }: { value: string | null; onChange: (p: string | null) => void; fallback: ReactNode }) {
+export function PhotoField({ value, onChange, fallback, animal }: { value: string | null; onChange: (p: string | null) => void; fallback: ReactNode; /** Animals get a door, people and places a circle. */ animal?: boolean }) {
   const { oops } = useMe();
   const [busy, setBusy] = useState(false);
   const input = useRef<HTMLInputElement>(null);
   return (
     <div className="flex items-center gap-4">
-      <span className="block size-24 shrink-0 overflow-hidden rounded-full bg-petal"><Pic path={value} fallback={fallback} /></span>
+      <span className={`shrink-0 bg-petal ${animal ? "arch h-30 w-24" : "block size-24 overflow-hidden rounded-full"}`}><Pic path={value} fallback={fallback} /></span>
       <div className="flex flex-wrap gap-2">
         <Button label={value ? "Change photo" : "Add photo"} icon={<Camera size={20} aria-hidden />} isLoading={busy} onClick={() => input.current?.click()} />
         <input ref={input} type="file" accept="image/*" className="hidden" aria-label="Photo" onChange={async (e) => {

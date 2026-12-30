@@ -20,7 +20,7 @@ export default function View() {
   const { me, user } = useMe();
   const share = useShare();
   const { data: p, error, reload } = useLoad(async () => (me === undefined ? undefined : api<Pet | null>("pet", { p_id: id })), [id, me === undefined, user?.id]);
-  const head = <PageHead title={p?.name ?? "Animal"} back right={p && user && <MoreMenu type="pet" id={p.id} mine={p.mine} onGone={() => location.assign("/you/")} />} />;
+  const head = <PageHead title={p?.name ?? "Animal"} back quiet={!!p} right={p && user && <MoreMenu type="pet" id={p.id} mine={p.mine} onGone={() => location.assign("/you/")} />} />;
   if (error) return <>{head}<Problem text={error} retry={reload} /></>;
   if (p === undefined) return <>{head}<Loading /></>;
   if (p === null) return <>{head}<Empty title="This profile is not available" /></>;
@@ -31,12 +31,12 @@ export default function View() {
   return (
     <>{head}
       <div className="grid gap-10 md:gap-12">
-        <header>
-          <div className={`-mx-4 -mt-4 px-4 pt-2 sm:-mx-8 md:mx-0 md:mt-0 md:rounded-t-[2rem] md:pt-10 ${street ? "bg-blush" : "bg-petal"}`}><div className="mx-auto aspect-[4/5] w-[min(70vw,17.5rem)] overflow-hidden rounded-t-full bg-card md:w-80"><Pic path={p.photo} eager alt={p.name} fallback={<Face species={p.species} className="mx-auto size-full p-[8%]" />} /></div></div>
-          <p aria-hidden className="relative z-[1] -mt-7 text-center"><span className={`tag swing min-h-14 px-6 text-[30px] leading-none ring-[5px] ring-paper before:size-4 ${street ? "tag-street" : ""}`}><span className="truncate pb-0.5">{p.name}</span></span></p>
-          <p className="mt-4 text-center text-[18px] font-semibold">{[street ? `Street ${SPECIES[p.species].one.toLowerCase()}` : p.breed || SPECIES[p.species].one, p.area].filter(Boolean).join(", ")}</p>
-          {!!facts.length && <p className="text-center text-soft">{facts.join(", ")}</p>}{p.bio && <p className="mx-auto mt-3 max-w-md text-center text-[17px] text-pretty [overflow-wrap:anywhere]">{p.bio}</p>}
-          <div className="mt-5 flex flex-wrap justify-center gap-2">{user && <Button href={`/create/?pet=${p.id}`} variant="primary" icon={<Camera size={20} aria-hidden />} label="Post a photo" />}{p.mine && <Button href={`/pet/edit/?id=${p.id}`} icon={<Pencil size={18} aria-hidden />} label="Edit" />}<Button icon={<Share2 size={18} aria-hidden />} label="Share" onClick={() => share(`/pet/?id=${p.id}`, `${p.name} on Pawsitivity`)} /></div>
+        <header className="md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-center md:gap-x-12">
+          <div className={`-mx-4 -mt-4 px-4 pt-2 sm:-mx-8 md:row-span-2 md:mx-0 md:mt-0 md:overflow-hidden md:rounded-[2rem] md:px-8 md:pt-10 ${street ? "bg-blush" : "bg-petal"}`}><div className="mx-auto aspect-[4/5] w-[min(70vw,17.5rem)] overflow-hidden rounded-t-full bg-card md:w-full md:max-w-88"><Pic path={p.photo} eager alt={p.name} fallback={<Face species={p.species} className="mx-auto size-full p-[8%]" />} /></div></div>
+          <p aria-hidden className="relative z-[1] -mt-7 text-center md:mt-0 md:self-end md:text-left"><span className={`tag swing min-h-14 px-6 text-[30px] leading-none ring-[5px] ring-paper before:size-4 md:min-h-20 md:px-9 md:text-[48px] md:before:size-6 md:before:border-4 ${street ? "tag-street" : ""}`}><span className="truncate pb-0.5">{p.name}</span></span></p>
+          <div className="text-center md:mt-1 md:self-start md:text-left"><p className="mt-4 text-[18px] md:text-[21px] font-semibold">{[street ? `Street ${SPECIES[p.species].one.toLowerCase()}` : p.breed || SPECIES[p.species].one, p.area].filter(Boolean).join(", ")}</p>
+          {!!facts.length && <p className="text-soft">{facts.join(", ")}</p>}{p.bio && <p className="mx-auto mt-3 max-w-md text-[17px] text-pretty md:mx-0 md:text-[19px] [overflow-wrap:anywhere]">{p.bio}</p>}
+          <div className="mt-5 flex flex-wrap justify-center gap-2 md:mt-7 md:justify-start">{user && <Button href={`/create/?pet=${p.id}`} variant="primary" icon={<Camera size={20} aria-hidden />} label="Post a photo" />}{p.mine && <Button href={`/pet/edit/?id=${p.id}`} icon={<Pencil size={18} aria-hidden />} label="Edit" />}<Button icon={<Share2 size={18} aria-hidden />} label="Share" onClick={() => share(`/pet/?id=${p.id}`, `${p.name} on Pawsitivity`)} /></div></div>
         </header>
         {(!!p.temperament.length || !!p.good_with.length) && <dl className="grid gap-5 rounded-3xl bg-petal p-5 sm:grid-cols-2 sm:p-6">{!!p.temperament.length && <div><dt className="note">Nature</dt><dd className="font-head text-[21px] leading-tight font-bold">{p.temperament.join(", ")}</dd></div>}{!!p.good_with.length && <div><dt className="note">Good with</dt><dd className="font-head text-[21px] leading-tight font-bold">{p.good_with.join(", ")}</dd></div>}</dl>}
         {p.mine && !street && <section className="panel"><div className="flex items-start justify-between gap-3"><div><h2 className="h-sec">Care notes</h2><p className="note mb-4 flex items-center gap-1.5"><Lock size={14} aria-hidden />Only you can see this.</p></div></div>

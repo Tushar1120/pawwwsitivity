@@ -16,7 +16,7 @@ export function Profile({ id, own }: { id: string; own?: boolean }) {
   const { user, oops } = useMe();
   const { data: p, error, reload, setData } = useLoad(() => api<P | null>("person", { p_id: id }), [id]);
   const [busy, setBusy] = useState(false);
-  const head = !own && <PageHead title={p?.name ?? "Profile"} back right={p && !p.mine && <MoreMenu type="user" id={p.id} mine={false} person={p} onGone={() => location.assign("/")} />} />;
+  const head = !own && <PageHead title={p?.name ?? "Profile"} back quiet={!!p} right={p && !p.mine && <MoreMenu type="user" id={p.id} mine={false} person={p} onGone={() => location.assign("/")} />} />;
   if (error) return <>{head}<Problem text={error} retry={reload} /></>;
   if (p === undefined) return <>{head}<Loading /></>;
   if (p === null) return <>{head}<Empty title="This profile is not available" /></>;
