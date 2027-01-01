@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('file:///tmp/claude-0/s/737347989414/scratchpad/v2/mascot/leo-and-luna.html');await p.waitForTimeout(500);
+const view=process.argv[2]||'sit',sts=(process.argv[3]||'idle,hover,wave,petted,curious,nod,celebrate,error,private,point,sleepy,sleep,wake,run').split(',');
+for(const key of(process.argv[4]||'leo,luna').split(',')){await p.evaluate(([k,v])=>{window.FREEZE=true;setPet(k);setView(v);PTR.t=1e9;const r=$('stage').getBoundingClientRect();PTR.x=r.left+430;PTR.y=r.top+300},[key,view]);
+const out=[];for(const s of sts){await p.evaluate(s=>{const m=view=='sit'?big:pk;m.sleepAfter=0;m.load(m.key);for(let i=0;i<40;i++)m.step(1/60);m.set(s,{target:s=='point'?$('pause'):null});m.fx.innerHTML=''},s);
+ const D=await p.evaluate(s=>DUR[view=='sit'?big.key:pk.key][s]||1.6,s);const fr=[];for(let i=0;i<10;i++){await p.evaluate(n=>{const m=view=='sit'?big:pk;for(let i=0;i<n;i++)m.step(1/60);m.fx.innerHTML=''},Math.max(1,Math.round((D+.35)*60/10)));fr.push((await p.locator('#stage').screenshot({type:'jpeg',quality:80})).toString('base64'))}out.push([s,fr])}
+const q=await b.newPage({viewport:{width:1700,height:800}});await q.setContent('<body style="margin:0;font:12px sans-serif">'+out.map(([s,f])=>`<div style="display:flex;align-items:center"><b style="width:50px">${s}</b>${f.map(x=>`<img width=164 src="data:image/jpeg;base64,${x}">`).join('')}</div>`).join(''));await q.screenshot({path:`fr-${view}-${key}.png`,fullPage:true});await q.close()}
+await b.close()})()

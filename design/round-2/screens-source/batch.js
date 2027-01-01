@@ -1,0 +1,6 @@
+const fs=require('fs');const L=require('./lib.js');const S1=require('./s1.js').S,S2=require('./s2.js').S,S3=require('./s3.js').S,{S:S4,TH}=require('./s4.js');
+const need=/^(01|02|04|D1 )|welcome/;const all=[...Object.entries(S1),...Object.entries(S2),...Object.entries(S3),...Object.entries(S4),...Object.entries(TH).map(([k,v])=>['T '+k,v])];
+const md=process.argv[2];const two=md==='roles';const rest=all.filter(([k])=>two===need.test(k.replace(/^T /,''))&&(two||(md==='themes')===k.startsWith('T ')));
+const size=(process.argv[3]|0)||16;const B=[];for(let i=0;i<rest.length;i+=size)B.push(rest.slice(i,i+size));
+const html=l=>`<!DOCTYPE html><html><head><meta charset="utf-8"><title>s</title><style>${L.fonts}${L.css}.wrap{display:flex;gap:40px;flex-wrap:wrap;width:3000px;align-items:flex-start}</style></head><body><div class="wrap">${l.map(([n,[c,h,t]])=>`<section class="f ${c} t-${t||'neutral'}" aria-label="${n.replace(/"/g,'')}">${h}</section>`).join('')}</div></body></html>`;
+const pre=two?'r':md==='themes'?'t':'p';B.forEach((l,i)=>{fs.writeFileSync(`${pre}${i+1}.html`,html(l));fs.writeFileSync(`${pre}${i+1}.json`,JSON.stringify(l.map(x=>x[0])));console.log(pre+(i+1),l.length,(fs.statSync(`${pre}${i+1}.html`).size/1e6).toFixed(1)+'MB',l[0][0],'->',l.at(-1)[0])})

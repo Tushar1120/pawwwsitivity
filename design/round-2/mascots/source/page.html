@@ -1,0 +1,83 @@
+<!doctype html><html lang="en" data-pet="leo" data-mode="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leo and Luna, interactive mascots</title>
+<style>
+@font-face{font-family:Baloo;src:url(data:font/woff2;base64,%BAL%);font-weight:400 800}
+@font-face{font-family:Mukta;src:url(data:font/woff2;base64,%MU4%);font-weight:400}
+@font-face{font-family:Mukta;src:url(data:font/woff2;base64,%MU6%);font-weight:600}
+:root{--bg:#fff8ee;--card:#fffdf9;--stage:#fbe0d8;--ground:#f7c8c0;--ink:#4a2433;--soft:#7a5160;--line:#f0d5c8;--btn:#c0455c;--btnT:#fffdf9;--chip:#fdeee4;--mark:#e98c8f;--h1:#f6b95a;--h2:#e98c8f;--h3:#fbd9a5;--err:#b23a50;--wall:#fffdf9}
+[data-pet=luna]{--bg:#f6f8f7;--card:#fffdf9;--stage:#d6e5ec;--ground:#b7cfdb;--ink:#2f3f4c;--soft:#566a78;--line:#d9e3e6;--btn:#3f7391;--chip:#e9f0f2;--mark:#6a9ab8;--h1:#f6b95a;--h2:#8fb4c8;--h3:#f3e2c9}
+[data-mode=dark]{--bg:#4a2f40;--card:#5b3c4e;--stage:#8a6173;--ground:#775063;--ink:#fff1e3;--soft:#e9cdc9;--line:#77536a;--btn:#f3a3a0;--btnT:#4a2433;--chip:#694759;--mark:#f3a3a0;--h1:#d99a4a;--h2:#b96a78;--h3:#a98a76;--err:#ffc2b8;--wall:#694759}
+[data-mode=dark][data-pet=luna]{--bg:#304757;--card:#3c5668;--stage:#7d9dae;--ground:#688a9c;--ink:#f6f1e6;--soft:#c9dae2;--line:#54717f;--btn:#a9d3e6;--btnT:#24394a;--chip:#48647500;--chip:#486475;--mark:#a9d3e6;--h1:#d8a558;--h2:#5d8399;--h3:#a8a79a;--err:#ffcbb8;--wall:#486475}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font:400 17px/1.5 Mukta,sans-serif;color:var(--ink);background:var(--bg);transition:background-color .35s;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+h1,h2,h3{font-family:Baloo;font-weight:700;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}h1{font-size:clamp(2.1rem,6vw,3.4rem)}h2{font-size:clamp(1.6rem,4vw,2.2rem)}h3{font-size:1.3rem}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--btn);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1.5px solid var(--line);transition:background-color .35s}.bar .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;padding-block:10px;flex-wrap:wrap}
+.seg{display:flex;background:var(--chip);border-radius:99px;padding:4px}.seg button{border:0;background:none;border-radius:99px;padding:6px 15px;font-weight:600;min-height:38px}.seg button[aria-pressed=true]{background:var(--btn);color:var(--btnT)}
+.pill{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:7px 16px;font-weight:600;min-height:44px}.pill:hover{border-color:var(--btn)}.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cta{border:0;background:var(--btn);color:var(--btnT);border-radius:16px;font-weight:600;min-height:50px;padding:10px 20px;width:100%;font-size:18px}.cta:active{transform:scale(.98)}.ghost{border:0;background:none;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:var(--soft)}
+section{padding:54px 0 10px}.lead{max-width:60ch;color:var(--soft);margin-top:8px}
+.play{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:stretch;margin-top:26px}
+.stage{position:relative;background:var(--stage);border-radius:32px;min-height:520px;overflow:hidden;isolation:isolate;transition:background-color .35s}.stage .floor{position:absolute;inset:auto 0 0;height:70px;background:var(--ground)}
+.mascot{position:relative}.mascot .rig,.mascot .alt,.mascot .fx,.mf .rig,.mf .fx{position:absolute;inset:0;pointer-events:none}.mascot .alt{inset:auto;transform-origin:50% 100%;will-change:transform,opacity;visibility:hidden}.mascot svg,.mf svg{display:block;width:100%;height:auto;overflow:visible}.rig svg{height:100%!important}
+.fx i{position:absolute;display:block}.fx svg{width:auto}.fx i svg{height:auto;width:attr(width)}
+.hit{position:absolute;z-index:6;border:0;background:none;border-radius:40px;cursor:grab}.hit:active{cursor:grabbing}
+.say{position:absolute;left:20px;top:18px;right:20px;z-index:7;font-weight:600;color:var(--ink)}
+#big{position:absolute;left:50%;bottom:22px;width:min(400px,88%);margin-left:calc(min(400px,88%)/-2);z-index:2}
+.wall{position:absolute;inset:auto 0 0;height:150px;background:var(--wall);border-top:8px solid var(--line);z-index:3}
+.pk{position:absolute;left:50%;bottom:150px;width:min(400px,84%);margin-left:calc(min(400px,84%)/-2)}.pk.b{z-index:2}.pk.f{z-index:4;pointer-events:none}
+.panel h3{margin-bottom:4px}.states{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:26px}
+.phone{background:var(--card);border:1.5px solid var(--line);border-radius:34px;overflow:hidden;position:relative;height:580px;display:flex;flex-direction:column;isolation:isolate;transition:background-color .35s}
+figure{min-width:0;margin:0}figcaption{margin:12px 4px 0;color:var(--soft);font-size:16px;line-height:1.4}figcaption b{color:var(--ink);display:block;font:700 19px/1.2 Baloo}
+.ph{padding:16px 18px 10px;display:flex;justify-content:space-between;align-items:center}.ph b{font:700 20px Baloo;color:var(--btn)}
+.on{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:48px;align-items:center;margin-top:26px}.on .phone{height:700px;background:var(--stage)}
+.lane{position:absolute;left:0;right:0;top:0;width:100%;z-index:0}
+.ob{position:relative;height:282px;flex:none}#obm{position:absolute;bottom:-9px;left:50%;width:236px;margin-left:-118px;z-index:2}
+.sheet{background:var(--card);flex:1;border-radius:28px 28px 0 0;padding:20px 22px 22px;display:flex;flex-direction:column;position:relative;z-index:1}
+.dots{display:flex;gap:6px;margin-bottom:12px}.dots i{height:6px;flex:1;border-radius:9px;background:var(--line)}.dots i.d{background:var(--btn)}
+.sheet h3{font-size:1.6rem}.sheet p{color:var(--soft);line-height:1.4;margin-top:4px}label{font-weight:600;display:block;margin:16px 0 6px}
+input[type=text],input[type=tel],textarea{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 14px;min-height:50px;font-size:18px}input.bad{border-color:var(--err)}.msg{color:var(--err)!important;font-weight:600;min-height:1.5em;font-size:16px}
+.sheet .foot{margin-top:auto;display:flex;gap:8px;align-items:center}.foot .ghost{flex:none;padding:0 10px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.roles button{text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:18px;padding:11px 13px;min-height:92px}.roles button b{font:700 18px/1.2 Baloo;display:block}.roles button span{color:var(--soft);font-size:15px;line-height:1.25;display:block;margin-top:3px}.roles button[aria-checked=true]{border-color:var(--btn);background:var(--chip);box-shadow:inset 0 0 0 1.5px var(--btn)}
+ol.what{padding:0;list-style:none;display:grid;gap:14px;max-width:46ch}ol.what li{border-top:1.5px solid var(--line);padding-top:12px}ol.what b{font:700 20px/1.2 Baloo;display:block}ol.what li[aria-current]{border-color:var(--btn)}ol.what li[aria-current] b{color:var(--btn)}
+.post{margin:0 14px 14px}.pic{height:236px;border-radius:22px;background:var(--stage);position:relative;overflow:hidden}.pic svg{position:absolute}.who{display:flex;gap:10px;align-items:center;margin-bottom:10px;line-height:1.2}.who i{width:40px;height:40px;border-radius:50%;background:var(--stage);overflow:hidden;flex:none;position:relative}.who small{color:var(--soft);font-size:14.5px;display:block}
+.like{display:inline-flex;gap:8px;align-items:center;border:0;background:var(--chip);border-radius:99px;padding:8px 16px;font-weight:600;margin-top:10px;min-height:44px}.like path{fill:none;stroke:var(--btn);stroke-width:2}.like[aria-pressed=true] path{fill:var(--btn)}
+.tabs{position:absolute;inset:auto 0 0;height:74px;background:var(--card);border-top:2px solid var(--line);z-index:3;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;text-align:center;font-size:14.5px;font-weight:600;color:var(--soft)}.tabs b{color:var(--btn)}
+.fk{position:absolute;right:16px;bottom:72px;width:150px}.fk.b{z-index:2}.fk.f{z-index:4;pointer-events:none}
+.fk[data-key=luna]{width:188px;right:-6px}.mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 22px 24px;text-align:center}.mid p{color:var(--soft);margin:4px 0 16px;line-height:1.4}
+.rel{position:relative;margin:0 auto}.disc{position:absolute;left:50%;bottom:0;width:250px;height:190px;margin-left:-125px;border-radius:125px 125px 26px 26px;background:var(--stage);z-index:-1}
+.track{position:relative;height:210px;background:var(--stage);border-radius:22px;overflow:hidden;margin:0 0 20px;isolation:isolate}.track .gr{position:absolute;inset:auto 0 0;height:34px;background:var(--ground)}.mv{position:absolute;bottom:30px;left:0;width:200%;display:flex;animation:mv 3.4s linear infinite;animation-play-state:paused}.mv svg{width:50%;flex:none}.run .mv{animation-play-state:running}@keyframes mv{to{transform:translateX(-50%)}}[data-pet=luna] .mv{animation-duration:8s}
+.prog{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:14px}.prog i{display:block;height:100%;background:var(--btn);transform-origin:0 50%;transform:scaleX(0)}
+footer{padding:44px 0 60px;color:var(--soft)}
+@media(max-width:1080px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .phone{max-width:390px}}
+@media(max-width:860px){.play,.on{grid-template-columns:minmax(0,1fr)}.on .phone{width:100%;max-width:390px;margin:auto}.stage{min-height:430px}#big{width:320px;margin-left:-160px}.pk{width:300px;margin-left:-150px}.wall{height:120px}.pk{bottom:120px}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}.grid .phone{margin:auto}section{padding-top:42px}.bar .wrap{gap:8px;padding-inline:12px}.seg button{padding:5px 12px}.pill.p{padding:6px 12px}.w{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.mv{animation:none}}
+.paused .mv{animation-play-state:paused!important}
+</style></head><body>
+<div class="bar"><div class="wrap"><div class="seg" role="group" aria-label="Mascot"><button data-pet-b="leo" aria-pressed="true">Leo</button><button data-pet-b="luna" aria-pressed="false">Luna</button></div><div class="seg" role="group" aria-label="Colours"><button data-mode-b="light" aria-pressed="true">Light</button><button data-mode-b="dark" aria-pressed="false">Dark</button></div><button class="pill p" id="pause" aria-pressed="false">Pause<span class="w"> mascot</span></button></div></div>
+<main class="wrap">
+<section style="padding-top:34px"><h1 id="ttl">Meet Leo</h1><p class="lead" id="intro"></p>
+<div class="play"><div class="stage" id="stage"><p class="say" id="say" aria-live="polite"></p><div class="floor"></div><div class="mascot" id="big"></div><button class="hit" id="bigHit" style="left:22%;right:22%;top:12%;bottom:8%" aria-label="Pet Leo"></button>
+<div id="pkw" hidden><div class="mascot pk b" id="pkb"></div><div class="wall"></div><div class="mf pk f" id="pkf"></div></div></div>
+<div class="panel"><h3>Every reaction</h3><p class="lead" style="margin-top:0">Move the pointer, tap the mascot, or press a button. Leave it alone for ten seconds and it falls asleep.</p><div class="states" id="states"></div><h3>View</h3><div class="states" style="margin-bottom:0"><button class="pill" data-view="sit" aria-pressed="true">Sitting</button><button class="pill" data-view="peek" aria-pressed="false">Peeking over an edge</button></div></div></div></section>
+<section><h2>Joining Pawsitivity</h2><p class="lead">Four steps. The mascot greets, looks away while private details are typed, points at the chosen role and celebrates at the end.</p>
+<div class="on"><div class="phone" id="onb"><div class="ob"><svg class="lane" viewBox="0 0 390 290" aria-hidden="true">%LANE%</svg><div class="mascot" id="obm"></div><button class="hit" id="obHit" style="left:30%;right:30%;top:22%;bottom:0"></button></div><form class="sheet" id="sheet" novalidate></form></div>
+<ol class="what" id="what"><li><b>Invite code</b>Waves first. Hides its eyes while the code is typed. A wrong code gets a sad face, a right one a hop.</li><li><b>Sign in</b>Hides its eyes again for the phone number.</li><li><b>Pick a role</b>Watches the options and points at the one you choose.</li><li><b>Add a pet</b>Tilts its head and follows the letters, then celebrates.</li></ol></div></section>
+<section><h2>Inside the app</h2><p class="lead">Small moments, one at a time. The mascot never covers a control and never blocks a tap.</p>
+<div class="grid">
+<figure><div class="phone"><div class="ph"><b>Pawsitivity</b></div><div class="post"><div class="who"><i id="av"></i><div><b>Moti</b><small>Vijay Nagar, 2 hours ago</small></div></div><div class="pic" id="pic"></div><button class="like" id="like" aria-pressed="false"><svg width="22" height="21" viewBox="0 0 24 22"><path d="M12 20.500C5 16 1.500 11.500 1.500 7A5.500 5.500 0 0 1 12 4.500A5.500 5.500 0 0 1 22.500 7C22.500 11.500 19 16 12 20.500Z"/></svg><span id="lc">24 likes</span></button></div><div class="mascot fk b" id="fkb"></div><div class="tabs"><b>Home</b><span>Nearby</span><span>Post</span><span>Profile</span></div><div class="mf fk f" id="fkf"></div><button class="hit" id="fkHit" style="right:22px;bottom:78px;width:138px;height:112px"></button></div><figcaption><b>Feed</b>Peeks over the bottom bar. Like the post to see it react.</figcaption></figure>
+<figure><div class="phone"><div class="ph"><b>Saved</b></div><div class="mid"><div class="rel" style="width:236px"><span class="disc"></span><div class="mascot" id="em"></div><button class="hit" id="emHit" style="inset:20% 0 0"></button></div><h3 style="margin-top:18px">Nothing saved yet</h3><p>Posts you save will wait for you here.</p><button class="cta" id="emB">Look around</button></div></div><figcaption><b>Empty page</b>Asleep until you come close or tap.</figcaption></figure>
+<figure><div class="phone"><div class="ph"><b>New post</b></div><div style="padding:0 18px" id="comp"><textarea id="txt" rows="4" aria-label="Post text">Evening walk at Meghdoot Garden. Two squirrels, no luck.</textarea></div><div class="mid" style="padding-top:0"><div class="rel" style="width:214px;margin-bottom:14px"><span class="disc"></span><div class="mascot" id="pb"></div><button class="hit" id="pbHit" style="inset:20% 10% 0"></button></div><h3 id="pbT" aria-live="polite" style="min-height:1.2em;margin-bottom:10px"></h3><button class="cta" id="pbB">Publish</button></div></div><figcaption><b>Post published</b>Celebrates once, then settles.</figcaption></figure>
+<figure><div class="phone"><div class="ph"><b>Nearby</b></div><div class="mid"><div class="track" id="trk"><div class="mv"><svg viewBox="0 0 390 180">%HOUSES%</svg><svg viewBox="0 0 390 180">%HOUSES%</svg></div><div class="gr"></div><div class="mascot" id="ld" style="position:absolute;bottom:4px;left:50%;width:190px;margin-left:-95px"></div></div><div class="prog"><i id="pi"></i></div><h3 id="ldT" aria-live="polite">Finding pets near you</h3><p id="ldS">This takes a few seconds.</p><button class="cta" id="ldB">Load again</button></div></div><figcaption><b>Loading</b>Leo gallops, Luna takes her time. Stops when the list is ready.</figcaption></figure>
+</div></section>
+<footer>Prototype. Character art follows the approved Leo and Luna sheets. Nothing typed here leaves this page.</footer>
+</main>
+<script>
+%ART%
+const POSES=%POSES%;
+%RIG%
+%ENGINE%
+%APP%
+</script></body></html>

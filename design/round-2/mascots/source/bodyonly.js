@@ -1,0 +1,3 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1500,height:1050}});const T=JSON.parse(fs.readFileSync('traced.json'))['leo-run'];console.log(T.w,T.h,T.pieces.map(x=>[x.n,x.jx,x.jy]));
+let g='';for(let i=0;i<T.w;i+=20)g+=`<path d="M${i} 0V${T.h}" stroke="#0006" stroke-width="${i%100?.3:.8}"/>`;for(let i=0;i<T.h;i+=20)g+=`<path d="M0 ${i}H${T.w}" stroke="#0006" stroke-width="${i%100?.3:.8}"/>`;
+await p.setContent(`<body style="margin:0;background:#1FA58A"><svg viewBox="0 0 ${T.w} ${T.h}" width=1480>${T.paths.map(([c,d])=>`<path fill="${c}" fill-rule="evenodd" d="${d}"/>`).join('')}${g}</svg>`);await p.screenshot({path:'bo.png'});await b.close()})()

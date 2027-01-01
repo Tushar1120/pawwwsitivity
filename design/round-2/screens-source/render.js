@@ -1,0 +1,7 @@
+// node render.js module prefix [theme]
+const fs=require('fs');const L=require('./lib.js');const {chromium}=require('playwright');
+const mods=process.argv[2].split(',').map(m=>require('./'+m+'.js').S);const all=Object.assign({},...mods);const pre=process.argv[3];const rg=process.argv[4]?new RegExp(process.argv[4]):/./;
+const list=Object.entries(all).filter(([k])=>rg.test(k));
+const html=(l,th)=>`<!DOCTYPE html><html><head><meta charset="utf-8"><title>s</title><style>${L.fonts}${L.css}.wrap{display:flex;gap:40px;flex-wrap:wrap;padding:30px;width:2400px;align-items:flex-start}</style></head><body><div class="wrap">${l.map(([n,[c,h,t]])=>`<section class="f ${c} t-${th||t||'neutral'}" aria-label="${n}" id="${n.replace(/[^a-z0-9]+/gi,'-')}">${h}</section>`).join('')}</div></body></html>`;
+(async()=>{const b=await chromium.launch();for(let i=0;i<list.length;i+=10){const p=await b.newPage({viewport:{width:2400,height:1200}});const f=`/tmp/claude-0/s/737347989414/scratchpad/v2/scr/${pre}${i/10+1}`;fs.writeFileSync(f+'.html',html(list.slice(i,i+10)));await p.goto('file://'+f+'.html');await p.waitForTimeout(500);await p.screenshot({path:f+'.png',fullPage:true});const o=await p.evaluate(()=>[...document.querySelectorAll('section.f')].map(s=>[s.ariaLabel,s.scrollWidth-s.clientWidth,s.scrollHeight-s.clientHeight]).filter(x=>x[1]>0||x[2]>2));console.log(f,JSON.stringify(o));await p.close()}await b.close()})();
+module.exports={html};
