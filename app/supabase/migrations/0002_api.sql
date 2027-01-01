@@ -1,6 +1,11 @@
 -- Pawsitivity: the only functions the browser may call.
 -- Each one decides who is asking (app.viewer / app.member / app.admin) before doing anything.
 
+-- Supabase lets everyone call any new function in "public". Turn that off, so a function added
+-- later stays private until it is listed in the grant block at the end of this file.
+alter default privileges in schema public revoke execute on functions from anon, authenticated;
+alter default privileges revoke execute on functions from public;
+
 create function public.areas() returns jsonb
 language sql stable security definer set search_path = app, pg_temp as $$
   select coalesce(jsonb_agg(jsonb_build_object('id', id, 'name', name) order by name), '[]') from areas where active
@@ -585,7 +590,8 @@ begin
   if p_type = 'invite' then
     update invites set active = (p_action = 'on') where id = p_id::uuid;
   elsif p_type = 'invite_required' then
-    update settings set invite_required = (p_action = 'on');
+    -- "where one" is the only row. Supabase refuses an update without a where.
+    update settings set invite_required = (p_action = 'on') where one;
   elsif p_type = 'area' then
     insert into areas (name) values (txt(p_id, 60, 'an area name')) on conflict (city, name) do update set active = true;
   elsif p_type = 'listing' then

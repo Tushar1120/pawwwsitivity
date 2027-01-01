@@ -19,7 +19,7 @@ Four kinds of members:
 ## Where it stands
 
 - The full MVP works on this computer with a local test backend and made-up data.
-- It is **not live**. Supabase, Google sign-in and Cloudflare are not set up yet. Tushar will give the Supabase and Google Cloud details later.
+- It is **not live**. The Supabase project exists, but its database is empty until `app/supabase/setup.sql` is run. Google sign-in and hosting are not set up yet. Next steps: `app/SETUP.md`.
 - The code is on GitHub: `Tushar1120/pawwwsitivity`. The new design ("Four Doors") is on the branch `claude/four-doors-redesign`. Its rules are in `app/README.md`, under Design.
 
 ## Folders in `D:\WEB\pawsitivity`
@@ -53,7 +53,8 @@ Other commands:
 
 | Command | What it does |
 |---|---|
-| `npm test` | 18 tests of database rules and photo upload |
+| `npm test` | 22 tests of database rules, setup file and photo upload |
+| `npm run db:setup-file` | Rebuilds `supabase/setup.sql` after a migration changes |
 | `npm run types` | Type check |
 | `npm run backend:reset` | Wipes local data and starts fresh. Stop the backend first |
 | `npm run build` | Makes the live website in `app/out`. Needs the Supabase values |
@@ -110,17 +111,17 @@ With no Supabase values in `app/.env.local`, the app uses the local test backend
 ## Next steps
 
 1. Look at the new design and merge `claude/four-doors-redesign` into `main`.
-2. Create the Supabase project and Google sign-in (SETUP.md, steps 1 and 2).
-3. Put the Project URL and publishable key in `app/.env.local`. Never share or paste the `service_role` key or the Google client secret.
+2. Run `setup.sql` and turn on Google sign-in (SETUP.md, steps 1 to 3).
+3. Put the Project URL and publishable key in `app/.env.local` on your own computer. Never share or paste the `service_role` key or the Google client secret.
 4. Test real sign-in, real uploads and the admin account.
-5. Put it online on Cloudflare Pages, then test on a real phone.
-6. Turn on the daily clean-up (SETUP.md, step 6) before real users join.
+5. Put it online on Vercel for testing or Cloudflare Pages for launch, then test on a real phone.
+6. Turn on the daily clean-up (SETUP.md, step 8) before real users join.
 
 ## Tested and not tested
 
 - **Tested on the local backend:** joining, posting with 2 photos, comments, likes, deleting, reporting, call-back requests, settings, admin numbers and invites. The production build passes.
-- **Last test run:** all 18 passed. Some page code changed after that run, but the database and photo code did not. Run `npm test` once at the start.
-- **Not tested:** real Supabase, real Google sign-in, uploads to Supabase or R2, the daily clean-up on Supabase, Cloudflare hosting, a real phone.
+- **Last test run (1 January 2027):** all 22 passed. `setup.sql` and the database tests also passed on the real Supabase database, API and storage software running on a test computer.
+- **Not tested:** the database on the live project, real Google sign-in, uploads to the live project or R2, the daily clean-up on Supabase, Vercel and Cloudflare hosting, a real phone.
 
 ## Good to know
 

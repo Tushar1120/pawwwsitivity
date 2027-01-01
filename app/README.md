@@ -13,10 +13,11 @@ Web app for pet parents and street-animal friends in Indore. Next.js (static exp
 | `src/theme` | Colours, shapes and sizes. Edit `pawsitivity.ts`, then run `npm run theme` |
 | `src/lib` | API client, signed-in member, shared text |
 | `supabase/migrations` | Tables, and the only functions the browser may call |
+| `supabase/setup.sql` | The migrations in one file, for the Supabase SQL Editor. Made by `npm run db:setup-file` |
 | `supabase/functions/photos` | Uploads to Cloudflare R2 and the daily clean-up |
 | `local` | Test backend with made-up data. Never goes live |
 
-The browser cannot read any table. Every read and write goes through a function in `0002_api.sql`, which checks who is asking. To add a feature, add a function there and list it in the grant block at the end of the file.
+The browser cannot read any table. Every read and write goes through a function in `0002_api.sql`, which checks who is asking. To add a feature, add a function there and list it in the grant block at the end of the file. Every `update` and `delete` needs a `where`: Supabase refuses the others.
 
 
 ## Design

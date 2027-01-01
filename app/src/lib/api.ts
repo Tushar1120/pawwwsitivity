@@ -19,12 +19,14 @@ const store = {
 export { store };
 
 const FALLBACK = "Something went wrong. Check your internet and try again.";
+const NOT_READY = "This site is not ready yet: its database still has to be set up.";
 
 /** Calls one database function. Messages we wrote ourselves (code P0001) are shown as they are. */
 export async function api<T = unknown>(name: string, args: Record<string, unknown> = {}): Promise<T> {
   if (!isLocal) {
     const { data, error } = await supa().rpc(name, args);
-    if (error) throw new Error(error.code === "P0001" ? error.message : FALLBACK);
+    // PGRST202: the function does not exist, so supabase/setup.sql has not been run on this project.
+    if (error) throw new Error(error.code === "P0001" ? error.message : error.code === "PGRST202" ? NOT_READY : FALLBACK);
     return data as T;
   }
   let r: Response;

@@ -1,7 +1,9 @@
 import { test, before } from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { openDb, rpc, addUser } from "../local/db.mjs";
+import { setupSql, setupPath } from "../supabase/setup-file.mjs";
 
 let db, admin, asha, ravi, guestCode, area;
 const call = (u, n, a) => rpc(db, u, n, a);
@@ -237,4 +239,22 @@ test("member 51 is not lifetime free", async () => {
   let id; const have = (await call(admin, "admin_home")).members;
   for (let i = have; i < 51; i++) id = await join(`m${i}@x.com`, "M");
   const m = await call(id, "me"); assert.deepEqual([m.member_no, m.lifetime_free], [51, false]);
+});
+
+test("the invite-only switch works, and a function added later is private", async () => {
+  const flip = (a) => call(admin, "admin_act", { p_type: "invite_required", p_id: "", p_action: a });
+  await flip("off"); assert.equal((await call(null, "check_invite", { p_code: "" })).ok, true);
+  await flip("on"); assert.equal((await call(null, "check_invite", { p_code: "" })).ok, false);
+  await db.exec("create function public.later() returns int language sql as 'select 1'");
+  assert.equal((await db.query("select has_function_privilege('anon', 'public.later()', 'execute') ok")).rows[0].ok, false);
+});
+
+test("setup.sql is up to date (npm run db:setup-file)", () => {
+  assert.equal(readFileSync(setupPath, "utf8").replace(/\r\n/g, "\n"), setupSql());
+});
+
+// Supabase blocks these for calls from the website (its "safeupdate" setting). The local database does not.
+test("no update or delete without a where", () => {
+  for (const s of setupSql().replace(/--.*$/gm, "").split(";"))
+    if (/\b(update\s+[\w.]+(\s+\w+)?\s+set|delete\s+from)\b/i.test(s) && !/on conflict/i.test(s)) assert.match(s, /\bwhere\b/i, s);
 });

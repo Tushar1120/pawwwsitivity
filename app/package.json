@@ -8,6 +8,7 @@
     "backend:reset": "node local/server.mjs --reset",
     "build": "next build && node local/fix-export.mjs",
     "test": "node --test tests/*.test.mjs",
+    "db:setup-file": "node supabase/setup-file.mjs",
     "types": "tsc --noEmit",
     "astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs",
     "theme": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs theme build src/theme/pawsitivity.ts"

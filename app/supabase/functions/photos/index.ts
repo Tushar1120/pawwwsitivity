@@ -3,7 +3,9 @@ import { AwsClient } from "npm:aws4fetch@1";
 import { handle } from "./handler.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
-const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
+// New projects get secret keys as JSON. The service_role key is the older kind, which Supabase is retiring.
+const secret = (JSON.parse(env("SUPABASE_SECRET_KEYS") || "{}").default as string) || env("SUPABASE_SERVICE_ROLE_KEY");
+const db = createClient(env("SUPABASE_URL"), secret, { auth: { persistSession: false } });
 const r2 = env("R2_ACCESS_KEY_ID")
   ? new AwsClient({ accessKeyId: env("R2_ACCESS_KEY_ID"), secretAccessKey: env("R2_SECRET_ACCESS_KEY"), service: "s3", region: "auto" })
   : null;
